@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="theorem theorem-like"><h2 class="heading">
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.2</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para">For each <span class="process-math">\(n \in \Z\)</span> with <span class="process-math">\(N \leq n \leq N + M\text{,}\)</span> the <span class="process-math">\(K\)</span>-module <span class="process-math">\(V_{(M,N,n)}\)</span> is irreducible.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-irred-MNn-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 4.2"><a tabindex="-1" href="#thm-irred-MNn" title="Copy heading and permalink for Theorem 4.2" aria-label="Copy heading and permalink for Theorem 4.2">🔗</a></div>
+</article>
+<article class="proof"><h2 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para">Set <span class="process-math">\(\vc = (M, N, n)\text{.}\)</span> If <span class="process-math">\(n = N\text{,}\)</span> then <span class="process-math">\(\cS_\vc = \varnothing\text{;}\)</span> otherwise, <span class="process-math">\(\cS_\vc\)</span> is a singleton corresponding to the triple <span class="process-math">\((M, N, n - 1)\text{.}\)</span> By <a href="sec-notation.html#cor-intertwining-V" class="xref" data-knowl="./knowl/xref/cor-intertwining-V.html" data-reveal-label="Reveal" data-close-label="Close" title="Corollary 2.4">Corollary 2.4</a> and induction, it thus suffices to show that <span class="process-math">\(|\vS_{\vc,\vc}| = n - N + 1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-irred-MNn-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">If <span class="process-math">\(M = 0\text{,}\)</span> then <span class="process-math">\(W_{\vc,\vc} = \{1, w_0\}\text{,}\)</span> so <span class="process-math">\(\vS^{s_1}_{\vc,\vc} = \vS^{s_2}_{\vc,\vc} = \varnothing\text{.}\)</span> If <span class="process-math">\(M \gt 0\text{,}\)</span> then <span class="process-math">\(\min\{c_2, c_3\} - M = N - M \lt N\)</span> and <span class="process-math">\(\min\{c_1, c_3\} - N = M - N \lt N\text{,}\)</span> so again <span class="process-math">\(\vS^{s_1}_{\vc,\vc} = \vS^{s_2}_{\vc,\vc} = \varnothing\text{,}\)</span> regardless of the value of <span class="process-math">\(n\text{.}\)</span> Thus <span class="process-math">\(\vS_{\vc,\vc} = \vS^1_{\vc,\vc}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-irred-MNn-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Now let <span class="process-math">\(t_{\va,x} \in \vS^1_{\vc,\vc}\text{,}\)</span> so one of <a href="sec-double-cosets.html#thm-supporting-cosets" class="xref" data-knowl="./knowl/xref/thm-supporting-cosets.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 3.1">Theorem 3.1</a>(i)(1), (2), or (3) applies. If it were (2), then <span class="process-math">\(a_1 \lt M\)</span> and <span class="process-math">\(a_2 \geq N\)</span> imply that <span class="process-math">\(M \gt 0\)</span> and <span class="process-math">\(a_2 = N\text{,}\)</span> so neither case (a) nor case (c) could apply, since <span class="process-math">\(M \gt c_2 - a_2 = 0\text{.}\)</span> Were case (b) to apply, then <span class="process-math">\(M \leq \min\{\vc - \va^\op\}\)</span> would imply that <span class="process-math">\(a_2 = a_3 = N\)</span> and so <span class="process-math">\(N - (a_3 - a_1) = a_1\text{,}\)</span> which is not greater than or equal to <span class="process-math">\(M\text{,}\)</span> a contradiction. We similarly deduce that case (3) cannot apply. This leaves case (1), which consists of the elements <span class="process-math">\(t_{\va,x}\)</span> with <span class="process-math">\(\va = (M, N, m)\text{,}\)</span> <span class="process-math">\(N \leq m \leq n\)</span> and <span class="process-math">\(x \in \vX^\va_{\vc,\vc}\text{,}\)</span> each of which support an intertwining operator. For each such <span class="process-math">\(\va\text{,}\)</span> we have <span class="process-math">\(\va(\vc, \vc) = \va(\vc, \vc)' = 0\text{,}\)</span> so in fact <span class="process-math">\(|\vX^\va_{\vc,\vc}| = 1\text{.}\)</span> The desired conclusion follows.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-irred-MNn-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 4.2.1"><a tabindex="-1" href="#thm-irred-MNn-2" title="Copy heading and permalink for Proof 4.2.1" aria-label="Copy heading and permalink for Proof 4.2.1">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec-irreducibility.html#thm-irred-MNn">In Context</a></span>
+</body>
+</html>

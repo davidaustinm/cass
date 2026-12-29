@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Determination of the Set of Double Cosets Supporting Intertwining Operators</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<style>
+@counter-style ptx-marker-1 { system: extends lower-roman; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-2 { system: extends decimal; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-3 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-4 { system: extends upper-alpha; prefix: '('; suffix: ') '; }
+</style>
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="principal series representations, branching rules, maximal compact subgroups, representations of p-adic groups, Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="article">
+<meta name="twitter:title" content="Branching Rules for Ramified Principal Series Representations of \mathrm{GL}(3) over a p-adic Field">
+<meta property="og:title" content="Branching Rules for Ramified Principal Series Representations of \mathrm{GL}(3) over a p-adic Field">
+<meta name="twitter:card" content="summary">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.59"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.59"></script><!--** eBookConfig configures Runestone components to run      **-->
+<!--** locally in the reader's browser                         **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.enableScratchAC = false;
+eBookConfig.runestone_version = '8.4.8';
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.192da8b8aa8af17e.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.e435badf01969432.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7bf230f34dbe9689.css">
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body id="campbell-nevins-GL3BranchingRules" class="pretext article ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner"><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="campbell-nevins.html"><span class="title">Branching Rules for Ramified Principal Series Representations of <span class="process-math">\(\mathrm{GL}(3)\)</span> over a <span class="process-math">\(p\)</span>-adic Field</span></a></div>
+<p class="byline">Peter S. Campbell, Monica Nevins</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="sec-notation.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="campbell-nevins.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec-irreducibility.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\kk}{\mathrm{k}}
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\cH}{\mathcal{H}}
+\newcommand{\cI}{\mathcal{I}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\cR}{\mathcal{R}}
+\newcommand{\cS}{\mathcal{S}}
+\newcommand{\cU}{\mathcal{U}}
+\newcommand{\va}{\mathtt{a}}
+\newcommand{\vc}{\mathtt{c}}
+\newcommand{\vd}{\mathtt{d}}
+\newcommand{\ve}{\mathtt{e}}
+\newcommand{\vm}{\mathtt{m}}
+\newcommand{\vR}{\mathtt{R}}
+\newcommand{\vS}{\mathtt{S}}
+\newcommand{\vT}{\mathtt{T}}
+\newcommand{\vX}{\mathtt{X}}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\Ind}{\operatorname{Ind}}
+\newcommand{\cond}{\operatorname{cond}}
+\newcommand{\val}{\operatorname{val}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter">
+<div class="toc-title-box"><a href="campbell-nevins-2.html" class="internal"><span class="title">Front Matter</span></a></div>
+<ul id="ptx-toc-group-campbell-nevins-2" class="structural toc-item-list"><li class="toc-item toc-abstract"><div class="toc-title-box"><a href="campbell-nevins-2.html#campbell-nevins-2-3" class="internal"><span class="title">Abstract</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-introduction.html" class="internal"><span class="codenumber">1</span> <span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-notation.html" class="internal"><span class="codenumber">2</span> <span class="title">Notation and Background</span></a></div>
+<ul id="ptx-toc-group-sec-notation" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-notation.html#subsec-principal-series-posets" class="internal"><span class="codenumber">2.1</span> <span class="title">Principal Series and Posets</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-notation.html#subsec-double-coset-reps" class="internal"><span class="codenumber">2.2</span> <span class="title">Distinguished Double Coset Representatives of <span class="process-math">\(C_\vc\backslash K/C_\vd\)</span></span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section active"><div class="toc-title-box"><a href="sec-double-cosets.html" class="internal"><span class="codenumber">3</span> <span class="title">Determination of the Set of Double Cosets Supporting Intertwining Operators</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-irreducibility.html" class="internal"><span class="codenumber">4</span> <span class="title">Irreducibility</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-examples.html" class="internal"><span class="codenumber">5</span> <span class="title">Examples</span></a></div></li>
+<li class="toc-item toc-backmatter">
+<div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Back Matter</span></a></div>
+<ul id="ptx-toc-group-backmatter" class="structural toc-item-list"><li class="toc-item toc-references"><div class="toc-title-box"><a href="references.html" class="internal"><span class="title">References</span></a></div></li></ul>
+</li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<section class="section" id="sec-double-cosets">
+<h1 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Determination of the Set of Double Cosets Supporting Intertwining Operators</span>
+</h1>
+<div class="para" id="sec-double-cosets-2">To understand the space of intertwining operators of the finite-dimensional representations <span class="process-math">\(U_\vc\)</span> given in <a href="sec-notation.html#def-U-c" class="xref" data-knowl="./knowl/xref/def-U-c.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 2.1">Definition 2.1</a>, we construct bases for the spaces <span class="process-math">\(\cH(\chi_\vc, \chi_\vd)\text{.}\)</span> That is, for any <span class="process-math">\(\vc, \vd \in \vT_\vm\)</span> we must identify among the double cosets enumerated in <a href="sec-notation.html#prop-coset-reps" class="xref" data-knowl="./knowl/xref/prop-coset-reps.html" data-reveal-label="Reveal" data-close-label="Close" title="Proposition 2.7">Proposition 2.7</a> those which support intertwining operators of <span class="process-math">\(U_\vc\)</span> with <span class="process-math">\(U_\vd\text{.}\)</span> Denote the subset of these cosets by <span class="process-math">\(\vS_{\vc,\vd} \subseteq \vR_{\vc,\vd}\text{,}\)</span> and write <span class="process-math">\(\cI(U_\vc, U_\vd) = \dim \cH(\chi_\vc, \chi_\vd) = |\vS_{\vc,\vd}|\text{.}\)</span> (Note that in the case that <span class="process-math">\(\chi = \one\text{,}\)</span> which we continue to exclude, <span class="process-math">\(\vR_{\vc,\vd} = \vS_{\vc,\vd}\)</span> and there is nothing to show.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-double-cosets-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-double-cosets-3">If <span class="process-math">\(\va \in \vT^1\text{,}\)</span> then define <span class="process-math">\(\va^\op = (a_3 - a_2, a_3 - a_1, (a_3 - a_1) + (a_3 - a_2))\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-double-cosets-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="theorem theorem-like" id="thm-supporting-cosets"><h2 class="heading">
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para logical" id="thm-supporting-cosets-1-1">
+<div class="para">Let <span class="process-math">\(\vc, \vd \in \vT_\vm\text{,}\)</span> with <span class="process-math">\(\vm = (M, N, N) \succ (0, 0, 0)\)</span> as before. Then a set of representatives for double cosets in <span class="process-math">\(C_\vc\backslash K/C_\vd\)</span> supporting elements of <span class="process-math">\(\cH(\chi_\vc, \chi_\vd)\)</span> is</div>
+<div class="displaymath process-math" id="thm-supporting-cosets-1-1-5">
+\begin{equation*}
+\vS_{\vc,\vd} = \bigcup_{w \in W_{\vc,\vd}} \vS^w_{\vc,\vd},
+\end{equation*}
+</div>
+<div class="para">where the subsets <span class="process-math">\(\vS^w_{\vc,\vd} \subseteq \vR^w_{\vc,\vd}\)</span> are defined as follows.</div>
+<ol class="lower-roman" style="list-style: ptx-marker-1;" id="thm-supporting-cosets-1-1-7">
+<li id="thm-supporting-cosets-1-1-7-1">
+<div class="para logical" id="thm-supporting-cosets-1-1-7-1-1">
+<div class="para">
+<span class="process-math">\(\vS^1_{\vc,\vd}\)</span> is the set of all <span class="process-math">\(t_{\va,x}\)</span> with <span class="process-math">\(\va \in \vT_{\vc,\vd}\)</span> and <span class="process-math">\(x \in \vX^\va_{\vc,\vd}\)</span> such that one of the following holds:</div>
+<ol class="decimal" style="list-style: ptx-marker-2;" id="thm-supporting-cosets-1-1-7-1-1-5">
+<li id="thm-supporting-cosets-1-1-7-1-1-5-1">
+<div class="para" id="thm-supporting-cosets-1-1-7-1-1-5-1-1">
+<span class="process-math">\(a_1 \geq M\)</span> and <span class="process-math">\(a_2 \geq N\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-supporting-cosets-1-1-7-1-1-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item i.1"><a tabindex="-1" href="#thm-supporting-cosets-1-1-7-1-1-5-1" title="Copy heading and permalink for Item i.1" aria-label="Copy heading and permalink for Item i.1">🔗</a></div>
+</li>
+<li id="thm-supporting-cosets-1-1-7-1-1-5-2">
+<div class="para logical" id="thm-supporting-cosets-1-1-7-1-1-5-2-1">
+<div class="para">
+<span class="process-math">\(a_1 \lt M\text{,}\)</span> <span class="process-math">\(a_2 \geq N\text{,}\)</span> and one of the following holds:</div>
+<ol class="lower-alpha" style="list-style: ptx-marker-3;" id="thm-supporting-cosets-1-1-7-1-1-5-2-1-3">
+<li id="thm-supporting-cosets-1-1-7-1-1-5-2-1-3-1">
+<div class="para" id="thm-supporting-cosets-1-1-7-1-1-5-2-1-3-1-1">
+<span class="process-math">\(a_1 + a_2 \lt a_3\)</span> and <span class="process-math">\(M \leq \min\{\vc - \va, \vd - \va, c_2 + a_1 - a_3,
+d_1 + a_2 - a_3\}\text{,}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-supporting-cosets-1-1-7-1-1-5-2-1-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item i.2.a"><a tabindex="-1" href="#thm-supporting-cosets-1-1-7-1-1-5-2-1-3-1" title="Copy heading and permalink for Item i.2.a" aria-label="Copy heading and permalink for Item i.2.a">🔗</a></div>
+</li>
+<li id="thm-supporting-cosets-1-1-7-1-1-5-2-1-3-2">
+<div class="para" id="thm-supporting-cosets-1-1-7-1-1-5-2-1-3-2-1">
+<span class="process-math">\(a_1 + a_2 \gt a_3\)</span> and <span class="process-math">\(M \leq \min\{\vc - \va^\op, \vd - \va^\op\}\text{,}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-supporting-cosets-1-1-7-1-1-5-2-1-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item i.2.b"><a tabindex="-1" href="#thm-supporting-cosets-1-1-7-1-1-5-2-1-3-2" title="Copy heading and permalink for Item i.2.b" aria-label="Copy heading and permalink for Item i.2.b">🔗</a></div>
+</li>
+<li id="thm-supporting-cosets-1-1-7-1-1-5-2-1-3-3">
+<div class="para" id="thm-supporting-cosets-1-1-7-1-1-5-2-1-3-3-1">
+<span class="process-math">\(a_1 + a_2 = a_3\)</span> and <span class="process-math">\(M \leq \min\{\vc - \va, \vd - \va\}\)</span> and <span class="process-math">\(\val(x - 1) \leq \va(\vc, \vd)' - M\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-supporting-cosets-1-1-7-1-1-5-2-1-3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item i.2.c"><a tabindex="-1" href="#thm-supporting-cosets-1-1-7-1-1-5-2-1-3-3" title="Copy heading and permalink for Item i.2.c" aria-label="Copy heading and permalink for Item i.2.c">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-supporting-cosets-1-1-7-1-1-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item i.2"><a tabindex="-1" href="#thm-supporting-cosets-1-1-7-1-1-5-2" title="Copy heading and permalink for Item i.2" aria-label="Copy heading and permalink for Item i.2">🔗</a></div>
+</li>
+<li id="thm-supporting-cosets-1-1-7-1-1-5-3">
+<div class="para" id="thm-supporting-cosets-1-1-7-1-1-5-3-1">
+<span class="process-math">\(a_1 \geq N\)</span> and <span class="process-math">\(a_2 \lt N\)</span> and the same conditions (a), (b), (c) with <span class="process-math">\(M\)</span> replaced by <span class="process-math">\(N\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-supporting-cosets-1-1-7-1-1-5-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item i.3"><a tabindex="-1" href="#thm-supporting-cosets-1-1-7-1-1-5-3" title="Copy heading and permalink for Item i.3" aria-label="Copy heading and permalink for Item i.3">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-supporting-cosets-1-1-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item i"><a tabindex="-1" href="#thm-supporting-cosets-1-1-7-1" title="Copy heading and permalink for Item i" aria-label="Copy heading and permalink for Item i">🔗</a></div>
+</li>
+<li id="thm-supporting-cosets-1-1-7-2">
+<div class="para logical" id="thm-supporting-cosets-1-1-7-2-1">
+<div class="para">
+<span class="process-math">\(\vS^{s_1}_{\vc,\vd}\)</span> is the set of all <span class="process-math">\(s_1^{(\alpha,\beta)}\)</span> such that</div>
+<div class="displaymath process-math" id="thm-supporting-cosets-1-1-7-2-1-3">
+\begin{align*}
+N \leq \alpha &amp;\leq \min\{d_2, c_3\} - M,\\
+N \leq \beta &amp;\leq \min\{c_2, d_3\} - M,\\
+M - c_1 \leq \beta - \alpha &amp;\leq d_1 - M;
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-supporting-cosets-1-1-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item ii"><a tabindex="-1" href="#thm-supporting-cosets-1-1-7-2" title="Copy heading and permalink for Item ii" aria-label="Copy heading and permalink for Item ii">🔗</a></div>
+</li>
+<li id="thm-supporting-cosets-1-1-7-3">
+<div class="para logical" id="thm-supporting-cosets-1-1-7-3-1">
+<div class="para">
+<span class="process-math">\(\vS^{s_2}_{\vc,\vd}\)</span> is the set of all <span class="process-math">\(s_2^{(\alpha,\beta)}\)</span> such that</div>
+<div class="displaymath process-math" id="thm-supporting-cosets-1-1-7-3-1-3">
+\begin{align*}
+N \leq \alpha &amp;\leq \min\{d_1, c_3\} - N,\\
+N \leq \beta &amp;\leq \min\{c_1, d_3\} - N,\\
+N - c_2 \leq \beta - \alpha &amp;\leq d_2 - N;
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-supporting-cosets-1-1-7-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item iii"><a tabindex="-1" href="#thm-supporting-cosets-1-1-7-3" title="Copy heading and permalink for Item iii" aria-label="Copy heading and permalink for Item iii">🔗</a></div>
+</li>
+<li id="thm-supporting-cosets-1-1-7-4">
+<div class="para" id="thm-supporting-cosets-1-1-7-4-1">
+<span class="process-math">\(\vS^w_{\vc,\vd} = \varnothing\)</span> for all other <span class="process-math">\(w \in W_{\vc,\vd}\)</span> and for any <span class="process-math">\(w \notin W_{\vc,\vd}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-supporting-cosets-1-1-7-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item iv"><a tabindex="-1" href="#thm-supporting-cosets-1-1-7-4" title="Copy heading and permalink for Item iv" aria-label="Copy heading and permalink for Item iv">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-supporting-cosets-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 3.1"><a tabindex="-1" href="#thm-supporting-cosets" title="Copy heading and permalink for Theorem 3.1" aria-label="Copy heading and permalink for Theorem 3.1">🔗</a></div>
+</article>
+<article class="proof" id="thm-supporting-cosets-2"><h2 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para" id="thm-supporting-cosets-2-1">Let us first show that none of the cosets represented by elements of <span class="process-math">\(\vR^{s_1s_2}_{\vc,\vd} \cup \vR^{s_2s_1}_{\vc,\vd} \cup
+\vR^{w_0}_{\vc,\vd}\)</span> can support intertwining operators. Choose an element <span class="process-math">\(b \in \cR^\times\)</span> such that <span class="process-math">\(\chi_3(b) \neq 1\text{.}\)</span> Set <span class="process-math">\(g = \diag(b, 1, 1)\)</span> and <span class="process-math">\(g' = \diag(1, 1, b)\text{.}\)</span> These are elements of <span class="process-math">\(C_\vc\)</span> and <span class="process-math">\(C_\vd\)</span> for any <span class="process-math">\(\vc, \vd \in \vT_\vm\text{.}\)</span> One verifies that <span class="process-math">\(g s_1s_2^{(\alpha)} = s_1s_2^{(\alpha)} g'\text{,}\)</span> <span class="process-math">\(gw_0 = w_0g'\text{,}\)</span> and <span class="process-math">\(s_2s_1^{(\alpha)} g = g' s_2s_1^{(\alpha)}\text{,}\)</span> but that <span class="process-math">\(\chi(g) \neq \chi(g')\text{.}\)</span> Consequently none of these representatives are in <span class="process-math">\(\vS_{\vc,\vd}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-supporting-cosets-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="thm-supporting-cosets-2-2">From now on, let us adopt the notational convention that if <span class="process-math">\(g = (g_{ij}) \in C_\vc\text{,}\)</span> then <span class="process-math">\(g_{21} = \gamma_{21}\pi^{c_1}\text{,}\)</span> <span class="process-math">\(g_{32} = \gamma_{32}\pi^{c_2}\text{,}\)</span> and <span class="process-math">\(g_{31} = \gamma_{31}\pi^{c_3}\text{.}\)</span> So <span class="process-math">\(g' \in C_\vd\)</span> would have <span class="process-math">\(g'_{21} = \gamma'_{21}\pi^{d_1}\text{,}\)</span> and so forth. Moreover, given a coset representative <span class="process-math">\(h \in \vR_{\vc,\vd}\)</span> and a pair of elements <span class="process-math">\(g \in C_\vc\)</span> and <span class="process-math">\(g' \in C_\vd\)</span> such that <span class="process-math">\(gh = hg'\text{,}\)</span> we will call <span class="process-math">\((g, g')\)</span> a <dfn class="terminology">coset pair</dfn>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-supporting-cosets-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="thm-supporting-cosets-2-3">
+<div class="para">Suppose now that <span class="process-math">\((g, g') \in C_\vc \times C_\vd\)</span> are a coset pair for the representative <span class="process-math">\(s_1^{(\alpha,\beta)}\text{.}\)</span> We determine directly that the matrix coefficients of <span class="process-math">\(g\)</span> and <span class="process-math">\(g'\)</span> satisfy</div>
+<div class="displaymath process-math" id="thm-supporting-cosets-2-3-5">
+\begin{align*}
+g_{22} &amp;= g_{33} - g_{23}\pi^\beta
+- \gamma'_{21}\pi^{d_1 + \alpha - \beta}
++ \gamma_{32}\pi^{c_2 - \beta}
+- \gamma'_{31}\pi^{d_3 - \beta},\\
+g'_{22} &amp;= g_{33} - g_{23}\pi^\beta
+- \gamma_{21}\pi^{c_1 + \beta - \alpha}
+- \gamma'_{32}\pi^{d_2 - \alpha}
++ \gamma_{31}\pi^{c_3 - \alpha},\\
+g'_{33} &amp;= g_{33} - g_{23}\pi^\beta - g'_{23}\pi^\alpha,
+\end{align*}
+</div>
+<div class="para">with the remaining coefficients given by</div>
+<div class="displaymath process-math" id="thm-supporting-cosets-2-3-6">
+\begin{align*}
+g_{11} &amp;= g'_{22} - g'_{23}\pi^\alpha, &amp;
+g'_{11} &amp;= g_{22} + g_{23}\pi^\beta,\\
+g_{12} &amp;= \gamma'_{21}\pi^{d_1} - g'_{23}\pi^\beta, &amp;
+g'_{12} &amp;= g_{23}\pi^\alpha + \gamma_{21}\pi^{c_1},\\
+g_{13} &amp;= g'_{23}, &amp; g'_{13} &amp;= g_{23}.
+\end{align*}
+</div>
+<div class="para">This allows us to compare</div>
+<div class="displaymath process-math" id="thm-supporting-cosets-2-3-7">
+\begin{equation*}
+\chi_\vc(g) = \chi_2(g_{22})\chi_3(g_{33})
+= \chi_2(g_{33} - g_{23}\pi^\beta
+- \gamma'_{21}\pi^{d_1 + \alpha - \beta}
++ \gamma_{32}\pi^{c_2 - \beta}
+- \gamma'_{31}\pi^{d_3 - \beta})\chi_3(g_{33})
+\end{equation*}
+</div>
+<div class="para">with</div>
+<div class="displaymath process-math" id="thm-supporting-cosets-2-3-8">
+\begin{align*}
+\chi_\vd(g') &amp;= \chi_2(g'_{22})\chi_3(g'_{33})\\
+&amp;= \chi_2(g_{33} - g_{23}\pi^\beta
+- \gamma_{21}\pi^{c_1 + \beta - \alpha}
+- \gamma'_{32}\pi^{d_2 - \alpha}
++ \gamma_{31}\pi^{c_3 - \alpha}) \cdot\\
+&amp;\qquad \chi_3(g_{33} - g_{23}\pi^\beta - g'_{23}\pi^\alpha).
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-supporting-cosets-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="thm-supporting-cosets-2-4">It follows that whenever <span class="process-math">\(M \leq \min\{c_1 - \alpha + \beta, d_1 + \alpha - \beta,
+c_2 - \beta, d_2 - \alpha, c_3 - \alpha, d_3 - \beta\}\)</span> and <span class="process-math">\(N \leq \min\{\alpha, \beta\}\text{,}\)</span> then <span class="process-math">\(\chi_\vc(g) = \chi_\vd(g')\text{,}\)</span> and so <span class="process-math">\(s_1^{(\alpha,\beta)} \in \vS_{\vc,\vd}\text{.}\)</span> Conversely, when these inequalities are not satisfied, and additionally <span class="process-math">\(\alpha, \beta \geq 1\text{,}\)</span> then we can use the relations above to construct a coset pair <span class="process-math">\((g, g')\)</span> on which the characters do not agree. This proves part (ii); the proof of part (iii) is analogous and is omitted.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-supporting-cosets-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="thm-supporting-cosets-2-5">
+<div class="para">To prove part (i) of the theorem, suppose <span class="process-math">\(t_{\va,x} \in \vR^1_{\vc,\vd}\)</span> and let <span class="process-math">\((g, g') \in C_\vc \times C_\vd\)</span> be a coset pair such that <span class="process-math">\(gt_{\va,x} = t_{\va,x}g'\text{.}\)</span> To simplify notation, set <span class="process-math">\(r_x = \pi^{a_1 + a_2} - x\pi^{a_3}\text{.}\)</span> One calculates directly that the matrix coefficients of <span class="process-math">\(g\)</span> and <span class="process-math">\(g'\)</span> satisfy the relation</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-coset-relation.html" id="eq-coset-relation">
+\begin{equation}
+\begin{aligned}
+(g_{12}\pi^{a_1} + g_{13}\pi^{a_1 + a_2} - g_{23}\pi^{a_2})xr_x
+= &amp;-\gamma_{21}x\pi^{c_1 + a_2}
+- \gamma'_{21}r_x\pi^{d_1 + a_2 - a_3}\\
+&amp;+ \gamma_{32}r_x\pi^{a_1 + c_2 - a_3}
++ \gamma'_{32}x\pi^{a_1 + d_2}\\
+&amp;+ \gamma_{31}\pi^{c_3 - a_3 + a_1 + a_2}
+- \gamma'_{31}\pi^{d_3 - a_3 + a_1 + a_2},
+\end{aligned}\tag{3.1}
+\end{equation}
+</div>
+<div class="para">and all other matrix coefficients are determined by the equations</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-coset-relation.html" id="thm-supporting-cosets-2-5-8">
+\begin{align*}
+g'_{11} &amp;= g_{22} + g_{23}x\pi^{a_3 - a_1}
++ \gamma_{21}\pi^{c_1 - a_1} - \gamma'_{21}\pi^{d_1 - a_1},\\
+g_{11} &amp;= g'_{11} - g_{12}\pi^{a_1} - g_{13}x\pi^{a_3},\\
+g'_{22} &amp;= g_{22} - g_{12}\pi^{a_1} - g_{13}\pi^{a_1 + a_2}
++ g_{23}\pi^{a_2},\\
+g'_{33} &amp;= g_{22} - g_{12}r_x\pi^{-a_2}
+- \gamma_{32}\pi^{c_2 - a_2} + \gamma'_{32}\pi^{d_2 - a_2},\\
+g_{33} &amp;= g'_{33} - g_{13}r_x + g_{23}\pi^{a_2},
+\end{align*}
+</div>
+<div class="para">together with <span class="process-math">\(g'_{12} = g_{12} + g_{13}\pi^{a_2}\text{,}\)</span> <span class="process-math">\(g'_{13} = g_{13}\)</span> and <span class="process-math">\(g'_{23} = g_{23} - g_{13}\pi^{a_1}\text{.}\)</span> Note that in this case, as opposed to the one for <span class="process-math">\(s_1^{(\alpha,\beta)}\)</span> above, although any solution (with coefficients in <span class="process-math">\(\cR\)</span>) of <a href="sec-double-cosets.html#eq-coset-relation" class="xref" data-knowl="./knowl/xref/eq-coset-relation.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 3.1">(3.1)</a> gives a pair of matrices <span class="process-math">\((g, g')\)</span> satisfying the relation <span class="process-math">\(gt_{\va,x} = t_{\va,x}g'\text{,}\)</span> it must be additionally verified that <span class="process-math">\(g\)</span> and <span class="process-math">\(g'\)</span> are invertible in <span class="process-math">\(K\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-supporting-cosets-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="thm-supporting-cosets-2-6">
+<div class="para">Now, given a coset pair <span class="process-math">\((g, g')\text{,}\)</span> we have</div>
+<div class="displaymath process-math" id="eq-chi-c">
+\begin{equation}
+\chi_\vc(g) = \chi_2(g_{22})\chi_3(g_{33})
+= \chi_2(g_{22})\chi_3(g'_{33} - g_{13}r_x + g_{23}\pi^{a_2}),\tag{3.2}
+\end{equation}
+</div>
+<div class="para">while</div>
+<div class="displaymath process-math" id="eq-chi-d">
+\begin{equation}
+\chi_\vd(g') = \chi_2(g_{22} - g_{12}\pi^{a_1}
+- g_{13}\pi^{a_1 + a_2} + g_{23}\pi^{a_2})\chi_3(g'_{33}).\tag{3.3}
+\end{equation}
+</div>
+<div class="para">Hence these characters agree whenever <span class="process-math">\(a_1 \geq M\)</span> and <span class="process-math">\(a_2 \geq N\text{,}\)</span> proving part (i)(1).</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-supporting-cosets-2-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="thm-supporting-cosets-2-7">
+<div class="para">Now suppose <span class="process-math">\(a_1\)</span> and <span class="process-math">\(a_2\)</span> are both less than <span class="process-math">\(N\text{.}\)</span> Choose a pair <span class="process-math">\((g_{12}, g_{23}) \in \cR \times \cR\)</span> of minimum valuation satisfying <span class="process-math">\(g_{23}\pi^{a_2} = g_{12}\pi^{a_1}\text{.}\)</span> Set</div>
+<div class="displaymath process-math" id="thm-supporting-cosets-2-7-6">
+\begin{equation*}
+g_{13} = \gamma_{21} = \gamma'_{21} = \gamma_{31} = \gamma'_{31}
+= \gamma_{32} = \gamma'_{32} = 0
+\end{equation*}
+</div>
+<div class="para">and set <span class="process-math">\(g_{22} = 1\text{.}\)</span> These are easily seen to define a coset pair <span class="process-math">\((g, g') \in C_\vc \times C_\vd\text{.}\)</span> Since <span class="process-math">\(\val(g_{12}\pi^{a_1}) = \val(g_{23}\pi^{a_2}) = \max\{a_1, a_2\}
+\lt N = \cond(\chi_3)\text{,}\)</span> we have <span class="process-math">\(\chi_\vc(g) \neq \chi_\vd(g')\)</span> and it follows that <span class="process-math">\(t_{\va,x} \notin \vS^1_{\vc,\vd}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-supporting-cosets-2-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="thm-supporting-cosets-2-8">
+<div class="para">There are exactly two cases left to consider: when <span class="process-math">\(a_1 \lt M\)</span> and <span class="process-math">\(a_2 \geq N\text{,}\)</span> or when <span class="process-math">\(a_1 \geq N\)</span> and <span class="process-math">\(a_2 \lt N\text{.}\)</span> Comparing <a href="sec-double-cosets.html#eq-chi-c" class="xref" data-knowl="./knowl/xref/eq-chi-c.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 3.2">(3.2)</a> and <a href="sec-double-cosets.html#eq-chi-d" class="xref" data-knowl="./knowl/xref/eq-chi-d.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 3.3">(3.3)</a>, and noting that <span class="process-math">\(\max\{a_1, a_2\} \leq \min\{a_3, \val(r_x)\}\text{,}\)</span> we deduce the following.</div>
+<ol class="upper-alpha" style="list-style: ptx-marker-4;" id="thm-supporting-cosets-2-8-8">
+<li id="thm-supporting-cosets-2-8-8-1">
+<div class="para" id="thm-supporting-cosets-2-8-8-1-1">If <span class="process-math">\(a_1 \lt M\)</span> and <span class="process-math">\(a_2 \geq N\text{,}\)</span> then <span class="process-math">\(t_{\va,x} \in \vS^1_{\vc,\vd}\)</span> if and only if <span class="process-math">\(\val(g_{12}\pi^{a_1}) \geq M\)</span> for all coset pairs <span class="process-math">\((g, g')\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-supporting-cosets-2-8-8-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item A"><a tabindex="-1" href="#thm-supporting-cosets-2-8-8-1" title="Copy heading and permalink for Item A" aria-label="Copy heading and permalink for Item A">🔗</a></div>
+</li>
+<li id="thm-supporting-cosets-2-8-8-2">
+<div class="para" id="thm-supporting-cosets-2-8-8-2-1">If <span class="process-math">\(a_1 \geq N\)</span> and <span class="process-math">\(a_2 \lt N\text{,}\)</span> then <span class="process-math">\(t_{\va,x} \in \vS^1_{\vc,\vd}\)</span> if and only if <span class="process-math">\(\val(g_{23}\pi^{a_2}) \geq N\)</span> for all coset pairs <span class="process-math">\((g, g')\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-supporting-cosets-2-8-8-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item B"><a tabindex="-1" href="#thm-supporting-cosets-2-8-8-2" title="Copy heading and permalink for Item B" aria-label="Copy heading and permalink for Item B">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-supporting-cosets-2-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="thm-supporting-cosets-2-9">
+<div class="para">Consider case (A), that is, assume that <span class="process-math">\(a_1 \lt M\)</span> and <span class="process-math">\(a_2 \geq N\text{.}\)</span> If <span class="process-math">\(\val(g_{12}\pi^{a_1}) \geq a_2 \geq N\text{,}\)</span> then we are done; otherwise, the term with least valuation on the left-hand side of <a href="sec-double-cosets.html#eq-coset-relation" class="xref" data-knowl="./knowl/xref/eq-coset-relation.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 3.1">(3.1)</a> is <span class="process-math">\(g_{12}\pi^{a_1}xr_x\text{.}\)</span> Comparing with the right-hand side, we deduce <span class="process-math">\(\val(g_{12}\pi^{a_1}) + \val(r_x) \geq \alpha\)</span> where</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-coset-relation.html" id="thm-supporting-cosets-2-9-7">
+\begin{align*}
+\alpha = \min\bigl\{&amp;c_1 + a_2, d_1 + a_2 - a_3 + \val(r_x),
+a_1 + c_2 - a_3 + \val(r_x), a_1 + d_2,\\
+&amp;c_3 - a_3 + a_1 + a_2, d_3 - a_3 + a_1 + a_2\bigr\}.
+\end{align*}
+</div>
+<div class="para">It follows that if <span class="process-math">\(\alpha \geq M + \val(r_x)\text{,}\)</span> then <span class="process-math">\(t_{\va,x} \in \vS_{\vc,\vd}\)</span> by (A) above. Restating this condition in the three cases <span class="process-math">\(a_1 + a_2 \lt a_3\text{,}\)</span> <span class="process-math">\(a_1 + a_2 \gt a_3\text{,}\)</span> and <span class="process-math">\(a_1 + a_2 = a_3\)</span> yields the conditions described in part (i)(2)(a,b,c) of the theorem.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-supporting-cosets-2-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="thm-supporting-cosets-2-10">Conversely, suppose <span class="process-math">\(\alpha \lt M + \val(r_x)\)</span> and set <span class="process-math">\(g_{13} = g_{23} = 0\text{.}\)</span> Choose a term of least possible valuation on the right-hand side of <a href="sec-double-cosets.html#eq-coset-relation" class="xref" data-knowl="./knowl/xref/eq-coset-relation.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 3.1">(3.1)</a>; set its coefficient (either <span class="process-math">\(\gamma_{ij}\)</span> or <span class="process-math">\(\gamma'_{ij}\text{,}\)</span> for some <span class="process-math">\(i \gt j\)</span>) to be <span class="process-math">\(\pi^{a_1 - \alpha}\)</span> if <span class="process-math">\(\alpha \lt a_1 + \val(r_x)\)</span> and <span class="process-math">\(1\)</span> otherwise. Then set the remaining coefficients of the right-hand side of <a href="sec-double-cosets.html#eq-coset-relation" class="xref" data-knowl="./knowl/xref/eq-coset-relation.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 3.1">(3.1)</a> equal to zero and solve for <span class="process-math">\(g_{12}\text{,}\)</span> which is now necessarily in <span class="process-math">\(\cR^\times\text{.}\)</span> Take <span class="process-math">\(g_{22} = 1\)</span> and solve for the remaining coefficients. This results in a coset pair <span class="process-math">\((g, g') \in C_\vc \times C_\vd\)</span> such that <span class="process-math">\(\val(g_{12}\pi^{a_1}) \lt M\text{,}\)</span> so by (A) we conclude <span class="process-math">\(t_{\va,x} \notin \vS_{\vc,\vd}\text{,}\)</span> as required.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-supporting-cosets-2-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="thm-supporting-cosets-2-11">A similar argument establishes condition (i)(3) of the Theorem, following case (B) above.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-supporting-cosets-2-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 3.1.1"><a tabindex="-1" href="#thm-supporting-cosets-2" title="Copy heading and permalink for Proof 3.1.1" aria-label="Copy heading and permalink for Proof 3.1.1">🔗</a></div>
+</article>
+<div class="para logical" id="sec-double-cosets-5">
+<div class="para">Let us conclude this section by deriving some consequences of <a href="sec-double-cosets.html#thm-supporting-cosets" class="xref" data-knowl="./knowl/xref/thm-supporting-cosets.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 3.1">Theorem 3.1</a>. The first, which is immediate, is a convenient restatement of the theorem in a special case. Note that when <span class="process-math">\(\vc = \vd = (n, n, n)\text{,}\)</span> we have simply</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-supporting-cosets.html" id="sec-double-cosets-5-3">
+\begin{equation*}
+\va(\vc, \vd) = \min\{a_1, a_2, a_3 - a_1, a_3 - a_2, n - a_3\}
+\quad\text{and}\quad \va(\vc, \vd)' = n - a_3.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-double-cosets-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="corollary theorem-like" id="cor-self-intertwining-n"><h2 class="heading">
+<span class="type">Corollary</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para logical" id="cor-self-intertwining-n-1-1">
+<div class="para">Set <span class="process-math">\(\vc = (n, n, n)\)</span> for <span class="process-math">\(n \geq N\text{.}\)</span> The space of intertwining operators of <span class="process-math">\(U_\vc = V_\chi^{K_n}\)</span> with itself has a basis parametrized by <span class="process-math">\(\vS_n = \bigcup_{w \in W} \vS^w_n\text{,}\)</span> where</div>
+<ol class="lower-roman" style="list-style: ptx-marker-1;" id="cor-self-intertwining-n-1-1-5">
+<li id="cor-self-intertwining-n-1-1-5-1">
+<div class="para logical" id="cor-self-intertwining-n-1-1-5-1-1">
+<div class="para">
+<span class="process-math">\(\vS^1_n\)</span> is the set of all <span class="process-math">\(t_{\va,x}\)</span> such that <span class="process-math">\(1 \leq a_1, a_2 \leq a_3 \leq n\text{,}\)</span> <span class="process-math">\(x \in \vX^\va_{\vc,\vc}\)</span> and one of conditions (a), (b), or (c) is met:</div>
+<ol class="decimal" style="list-style: ptx-marker-2;" id="cor-self-intertwining-n-1-1-5-1-1-5">
+<li id="cor-self-intertwining-n-1-1-5-1-1-5-1">
+<div class="para" id="cor-self-intertwining-n-1-1-5-1-1-5-1-1">
+<span class="process-math">\(\va \succeq \vm\text{;}\)</span> or<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cor-self-intertwining-n-1-1-5-1-1-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item i.1"><a tabindex="-1" href="#cor-self-intertwining-n-1-1-5-1-1-5-1" title="Copy heading and permalink for Item i.1" aria-label="Copy heading and permalink for Item i.1">🔗</a></div>
+</li>
+<li id="cor-self-intertwining-n-1-1-5-1-1-5-2">
+<div class="para logical" id="cor-self-intertwining-n-1-1-5-1-1-5-2-1">
+<div class="para">
+<span class="process-math">\(a_1 \lt M\)</span> and <span class="process-math">\(a_2 \geq N\)</span> and:</div>
+<ol class="lower-alpha" style="list-style: ptx-marker-3;" id="cor-self-intertwining-n-1-1-5-1-1-5-2-1-3">
+<li id="cor-self-intertwining-n-1-1-5-1-1-5-2-1-3-1">
+<div class="para" id="cor-self-intertwining-n-1-1-5-1-1-5-2-1-3-1-1">
+<span class="process-math">\(a_1 + a_2 \lt a_3 \leq n - M\text{,}\)</span> or<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cor-self-intertwining-n-1-1-5-1-1-5-2-1-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item i.2.a"><a tabindex="-1" href="#cor-self-intertwining-n-1-1-5-1-1-5-2-1-3-1" title="Copy heading and permalink for Item i.2.a" aria-label="Copy heading and permalink for Item i.2.a">🔗</a></div>
+</li>
+<li id="cor-self-intertwining-n-1-1-5-1-1-5-2-1-3-2">
+<div class="para" id="cor-self-intertwining-n-1-1-5-1-1-5-2-1-3-2-1">
+<span class="process-math">\(a_1 + a_2 \gt a_3\)</span> and <span class="process-math">\(a_1 + a_2 \geq M - n + 2a_3\text{,}\)</span> or<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cor-self-intertwining-n-1-1-5-1-1-5-2-1-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item i.2.b"><a tabindex="-1" href="#cor-self-intertwining-n-1-1-5-1-1-5-2-1-3-2" title="Copy heading and permalink for Item i.2.b" aria-label="Copy heading and permalink for Item i.2.b">🔗</a></div>
+</li>
+<li id="cor-self-intertwining-n-1-1-5-1-1-5-2-1-3-3">
+<div class="para" id="cor-self-intertwining-n-1-1-5-1-1-5-2-1-3-3-1">
+<span class="process-math">\(a_1 + a_2 = a_3 \leq n - M\)</span> and <span class="process-math">\(\val(r_x) \leq n - M\text{;}\)</span> or<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cor-self-intertwining-n-1-1-5-1-1-5-2-1-3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item i.2.c"><a tabindex="-1" href="#cor-self-intertwining-n-1-1-5-1-1-5-2-1-3-3" title="Copy heading and permalink for Item i.2.c" aria-label="Copy heading and permalink for Item i.2.c">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cor-self-intertwining-n-1-1-5-1-1-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item i.2"><a tabindex="-1" href="#cor-self-intertwining-n-1-1-5-1-1-5-2" title="Copy heading and permalink for Item i.2" aria-label="Copy heading and permalink for Item i.2">🔗</a></div>
+</li>
+<li id="cor-self-intertwining-n-1-1-5-1-1-5-3">
+<div class="para" id="cor-self-intertwining-n-1-1-5-1-1-5-3-1">
+<span class="process-math">\(a_1 \geq N\text{,}\)</span> <span class="process-math">\(a_2 \lt N\)</span> and the same conditions (a), (b), (c), with <span class="process-math">\(M\)</span> replaced by <span class="process-math">\(N\text{,}\)</span> are satisfied;<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cor-self-intertwining-n-1-1-5-1-1-5-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item i.3"><a tabindex="-1" href="#cor-self-intertwining-n-1-1-5-1-1-5-3" title="Copy heading and permalink for Item i.3" aria-label="Copy heading and permalink for Item i.3">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cor-self-intertwining-n-1-1-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item i"><a tabindex="-1" href="#cor-self-intertwining-n-1-1-5-1" title="Copy heading and permalink for Item i" aria-label="Copy heading and permalink for Item i">🔗</a></div>
+</li>
+<li id="cor-self-intertwining-n-1-1-5-2">
+<div class="para" id="cor-self-intertwining-n-1-1-5-2-1">
+<span class="process-math">\(\vS^{s_1}_n = \{s_1^{(\alpha,\beta)} \mid
+N \leq \alpha, \beta \leq n - M\}\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cor-self-intertwining-n-1-1-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item ii"><a tabindex="-1" href="#cor-self-intertwining-n-1-1-5-2" title="Copy heading and permalink for Item ii" aria-label="Copy heading and permalink for Item ii">🔗</a></div>
+</li>
+<li id="cor-self-intertwining-n-1-1-5-3">
+<div class="para" id="cor-self-intertwining-n-1-1-5-3-1">
+<span class="process-math">\(\vS^{s_2}_n = \{s_2^{(\alpha,\beta)} \mid
+N \leq \alpha, \beta \leq n - N\}\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cor-self-intertwining-n-1-1-5-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item iii"><a tabindex="-1" href="#cor-self-intertwining-n-1-1-5-3" title="Copy heading and permalink for Item iii" aria-label="Copy heading and permalink for Item iii">🔗</a></div>
+</li>
+<li id="cor-self-intertwining-n-1-1-5-4">
+<div class="para" id="cor-self-intertwining-n-1-1-5-4-1">
+<span class="process-math">\(\vS^{s_1s_2}_n = \vS^{s_2s_1}_n = \vS^{w_0}_n = \varnothing\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cor-self-intertwining-n-1-1-5-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item iv"><a tabindex="-1" href="#cor-self-intertwining-n-1-1-5-4" title="Copy heading and permalink for Item iv" aria-label="Copy heading and permalink for Item iv">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cor-self-intertwining-n-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Corollary 3.2"><a tabindex="-1" href="#cor-self-intertwining-n" title="Copy heading and permalink for Corollary 3.2" aria-label="Copy heading and permalink for Corollary 3.2">🔗</a></div>
+</article>
+<div class="para" id="sec-double-cosets-7">Our second corollary will be relevant for the purposes of calculating <span class="process-math">\(\cI(V_\vc, V_\vd)\)</span> in <a href="sec-irreducibility.html" class="internal" title="Section 4: Irreducibility">Section 4</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-double-cosets-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="corollary theorem-like" id="cor-monotone"><h2 class="heading">
+<span class="type">Corollary</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.3</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para" id="cor-monotone-1-1">Suppose that <span class="process-math">\(\vc, \vd, \vc', \vd' \in \vT_\vm\)</span> with <span class="process-math">\(\vc \preceq \vc'\)</span> and <span class="process-math">\(\vd \preceq \vd'\text{.}\)</span> Then <span class="process-math">\(\vS_{\vc,\vd} \subseteq \vS_{\vc',\vd'}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cor-monotone-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Corollary 3.3"><a tabindex="-1" href="#cor-monotone" title="Copy heading and permalink for Corollary 3.3" aria-label="Copy heading and permalink for Corollary 3.3">🔗</a></div>
+</article>
+<article class="proof" id="cor-monotone-2"><h2 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para" id="cor-monotone-2-1">Recall that we have identified elements of <span class="process-math">\(\vX^\va_{\vc,\vd}\)</span> with a set of representatives in <span class="process-math">\(\cR^\times\)</span> in such a way that if <span class="process-math">\(\va(\vc, \vd) \leq \va(\vc', \vd')\)</span> and <span class="process-math">\(\va(\vc, \vd)' \leq \va(\vc', \vd')'\text{,}\)</span> then <span class="process-math">\(\vX^\va_{\vc,\vd} \subseteq \vX^\va_{\vc',\vd'}\text{.}\)</span> It now easily follows that <span class="process-math">\(\vR_{\vc,\vd} \subseteq \vR_{\vc',\vd'}\text{.}\)</span> Furthermore, it is clear that the list of constraints on elements of <span class="process-math">\(\vS\)</span> in <a href="sec-double-cosets.html#thm-supporting-cosets" class="xref" data-knowl="./knowl/xref/thm-supporting-cosets.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 3.1">Theorem 3.1</a> can only become less constrictive as <span class="process-math">\(\vc\)</span> or <span class="process-math">\(\vd\)</span> increases.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cor-monotone-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 3.3.1"><a tabindex="-1" href="#cor-monotone-2" title="Copy heading and permalink for Proof 3.3.1" aria-label="Copy heading and permalink for Proof 3.3.1">🔗</a></div>
+</article>
+<div class="para" id="sec-double-cosets-9">In particular, it makes sense to ask, for a given distinguished double coset representative <span class="process-math">\(g \in \bigcup_{\vc,\vd} \vR_{\vc,\vd}\text{,}\)</span> whether there exist <span class="process-math">\(\vc, \vd \in \vT_\vm\)</span> for which <span class="process-math">\(g \in \vS_{\vc,\vd}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-double-cosets-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="theorem theorem-like" id="thm-self-intertwining"><h2 class="heading">
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para logical" id="thm-self-intertwining-1-1">
+<div class="para">The double cosets which support self-intertwining operators of <span class="process-math">\(U_\vc\)</span> for some <span class="process-math">\(\vc \in \vT_\vm\text{,}\)</span> are represented by <span class="process-math">\(\vS = \vS_{\vc,\vd} = \bigcup_{w \in W} \vS^w\text{,}\)</span> where</div>
+<ol class="lower-roman" style="list-style: ptx-marker-1;" id="thm-self-intertwining-1-1-4">
+<li id="thm-self-intertwining-1-1-4-1">
+<div class="para" id="thm-self-intertwining-1-1-4-1-1">
+<span class="process-math">\(\vS^1 = \{t_{\va,x} \mid a_3 \geq \max\{a_1, a_2\} \geq N,
+x \in \cR^\times\}\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-self-intertwining-1-1-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item i"><a tabindex="-1" href="#thm-self-intertwining-1-1-4-1" title="Copy heading and permalink for Item i" aria-label="Copy heading and permalink for Item i">🔗</a></div>
+</li>
+<li id="thm-self-intertwining-1-1-4-2">
+<div class="para" id="thm-self-intertwining-1-1-4-2-1">
+<span class="process-math">\(\vS^{s_1} = \{s_1^{(\alpha,\beta)} \mid \alpha, \beta \geq N\}\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-self-intertwining-1-1-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item ii"><a tabindex="-1" href="#thm-self-intertwining-1-1-4-2" title="Copy heading and permalink for Item ii" aria-label="Copy heading and permalink for Item ii">🔗</a></div>
+</li>
+<li id="thm-self-intertwining-1-1-4-3">
+<div class="para" id="thm-self-intertwining-1-1-4-3-1">
+<span class="process-math">\(\vS^{s_2} = \{s_2^{(\alpha,\beta)} \mid \alpha, \beta \geq N\}\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-self-intertwining-1-1-4-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item iii"><a tabindex="-1" href="#thm-self-intertwining-1-1-4-3" title="Copy heading and permalink for Item iii" aria-label="Copy heading and permalink for Item iii">🔗</a></div>
+</li>
+<li id="thm-self-intertwining-1-1-4-4">
+<div class="para" id="thm-self-intertwining-1-1-4-4-1">
+<span class="process-math">\(\vS^{s_1s_2} = \vS^{s_2s_1} = \vS^{w_0} = \varnothing\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-self-intertwining-1-1-4-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item iv"><a tabindex="-1" href="#thm-self-intertwining-1-1-4-4" title="Copy heading and permalink for Item iv" aria-label="Copy heading and permalink for Item iv">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-self-intertwining-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="thm-self-intertwining-1-2">Moreover, up to identifying <span class="process-math">\(t_{\va,x}\)</span> and <span class="process-math">\(t_{\va,y}\)</span> whenever <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> have the same image in <span class="process-math">\(\vX^\va_{\vc,\vd}\)</span> for <span class="process-math">\(\vc\text{,}\)</span> <span class="process-math">\(\vd\)</span> sufficiently large, these elements all represent distinct cosets.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-self-intertwining-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 3.4"><a tabindex="-1" href="#thm-self-intertwining" title="Copy heading and permalink for Theorem 3.4" aria-label="Copy heading and permalink for Theorem 3.4">🔗</a></div>
+</article>
+<article class="proof" id="thm-self-intertwining-2"><h2 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2>
+<div class="para" id="thm-self-intertwining-2-1">This follows from <a href="sec-double-cosets.html#cor-self-intertwining-n" class="xref" data-knowl="./knowl/xref/cor-self-intertwining-n.html" data-reveal-label="Reveal" data-close-label="Close" title="Corollary 3.2">Corollary 3.2</a> by allowing <span class="process-math">\(n\)</span> to grow without bound.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-self-intertwining-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 3.4.1"><a tabindex="-1" href="#thm-self-intertwining-2" title="Copy heading and permalink for Proof 3.4.1" aria-label="Copy heading and permalink for Proof 3.4.1">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Section 3: Determination of the Set of Double Cosets Supporting Intertwining Operators"><a tabindex="-1" href="#sec-double-cosets" title="Copy heading and permalink for Section 3: Determination of the Set of Double Cosets Supporting Intertwining Operators" aria-label="Copy heading and permalink for Section 3: Determination of the Set of Double Cosets Supporting Intertwining Operators">🔗</a></div>
+</section>
+</div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="sec-notation.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="sec-irreducibility.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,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"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABgFBMVEUZlkYjHiBJpFaJu4h1s3cmIySYwpZnrGstmUvW5dOqy6ZGRkZaqWIAAAAhHB2307McFxk4oFA4NzfJ3MVRV1GIiYl2eHbl7eKhxp3B2L1HmVTh6t2qq6oVoUtpaGlOZ1G0tbSSl5M7RTowiUtNdlN+t4BwlnEUmkaNqYwAfwEIp09riGwVl0gUmkcUmkctnErr8ec5dEc8V0FOh1fExcMAf383VTo5ZkZdsWVAPj9BPkBdg2FammFVqlUUmkciIB9/f38Afz8A/wA+P0A+SEFIpllJpVpPqWYDhSUOm0YVqj8A/38A//8pnEYomkc6oVA6oE9gXV9ps3V//3////8QCw0AXAAAagAAfBAAixcAghQLiy4NjC4AjUYVlD8RkCwckjgqYDk/fz8qlTwillE8n1A2pFJAQT9fX2BAn1NCo1ZEq2Z/gYBnrW9rtHZ3wIaAf4CAin+BnX+eoKCAtn+/4b3//wDj8d8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACl+HKkAAAAgHRSTlP+//7+/v/+/v7+///+AP/+//7//v////7////+//7///////////9o/wMH/yyzzWn+/////wL/////////A0v/AgQB//+0y60pEgwCATFLssT/zQIB/wsMLwszFkwSDEps/wRtFr1j///cZMn/3Ln0////////Af8AAAAAAAAAADN3ZZgAAAl5SURBVHjatZqJd9q4FodtjMAgbIyQHSDYxkCAhJC1aSZtX+fNTJeZebMvb9/3fV/+/XclL5JsmfacSe85aU5S5/fdTVeSD4aT27cc57s//OPLL5qWZEdHR02ttSXrFdZovHj+249/wMUyM7LvN45z/Ku/tv7Tubg4YHbYyWzIbTwe97l1cxuNWqkVvuTsxvPzn3BBGQDE8y/6/wP1Q7COZKp+jmiV1C05uOZbL86LIIxM//3nfaZ+kJkKyePISYX7UjKV5DV7n546JwLwX+dnzc6BsHIUhT4A+nJ6BOGoVJ1m4xPn3RzwS2dtHQjvq/oFYdzX578K6LUb5847KeBL58cWFFUJQKs/zmusAZT7i7XUJyANgG877zdBcJ//KUC0UDVDVrl/edOegjgDvOgcdg6Ful5+LOm/JqD32TEAbpzzLkge5tapWuq+BiD0/62NAMpwY3z1o790Cv1OR68/VtdY63VKAPqNP/z6K8P5eb8keHjB/5UAr1jDuiZKARCC8b2XJf2LYRJR6s8K/bGqrwXURND4zU+N7/+tM1QACfE8jyCPTmX9/QHUAhofG+d9FRB4LkL+NAmQGQ3z9CgBiAq0rE17tdHoC8C58bJf0kfI+/1sOp1Nyde40NcF0LK2GIHhbW0JGo1PjT8NZcDGNJHp4SnYDHse7tcGYLU2GBGMCTiEV0c1ATQ+M3rDsdB/QDxkmibkfzYLkIu8oLbCrRWTxzhI/hWYaFsHGBhNEcGQJcg0OcGnkCtAbPpdvb5FmD6hLJuBZ271+gwwFhEMcQZA0EiIhe9FAOjqEkQR0/cCDjBdtNoDyId9Z5bpAwGcBwHkEUvxP99oWgnXh2aeQTvceVCHekC/ACQFABAu4YStdom1Yo/9L3geBQF24WlIUrvSQxzQ1wNMkxGI9zutPq8AqJouJNPjScXKIH0dACcgb8MyPxopS6y18ggmbppMhDiAtDUZKgE2KsCERnxk0n4rU5YAAQCgTNKjAiDrq4BhF5dCAAJCSXFIEYAYQYUVXwpArwrI22jc+UcpBMgSJFdMt2LKYQAoz0I/6QIAQBsAwmiJ4EKDeEFXGp/pkIMJRFylI8zHdYCuDIAkmWnVhG+muR2p07n1T0RUAA+ALwRVnwMkQn/cjWEVuwoDujFQpz8rAVa88DD4vl0uV3qAZN3+hpKUIQjIiy15A7aICoBFuQxgLn2OyfVbir4GAD9aq5gqDDaRk4LQbAVuvgpELyDqJwE2l68A8PUKvxhtthS5ouLIQ7GV52mLhD6bFqybYej5lJikreqXAWycpQMB/t0ESCIALVgx+fZS6DN5aKgomU0D/B6Ese1VAL2RAJRX1EbqWsQQmFJKvEd8CqUrERE4gMwSSnhbPS4lqAToVhYsDE2llmyyMZ9dPs/ZsAqmD8B58h6bixp9Bmh1a/Q5gW9sIgo+2lyXfyESJQ9mPsV868z0dYBROvH7o7I863gLe65bmh8QCshjf8adx9ygXI+bVX0OaKX63ao8I2yIOnUQ00d30ZQ5TzJ5VpRls7cX0NWoc8IqYluWcD6t64NpxDPP7Q55ZqzVlwHZKFNmAreAEZCY4OD81MeF82xrduv0GcBKAVXh3DZxEGRZgpkQzIazCAt10Hdz/X2Aen3LWtEg4J0P+aEHF8NU/lEWA/zSpb0afQGw9lkcBZ97KD1p+NA53G9FH6S0+gVgXwBNa4XTJCG21Wdpz7/n+kCoA1j7AuCn2qM48mmaokwWZemHonuZ/qChBzQYoCaA/FWLRSEENvn44AT5YnVBUPMnqRJYHWA0qneeW2yiIFsMsAw8VKwu+GHeK/TtQR2gtU+92aQYu1EQpY3Ej2N590NRhP82mB7Qspr73kFhGiGTZgDI0l3W/fwwNCn0OaASBACaVqu5x9owGEBaApBsuKn6XN42jIEGYO3Vj3zWinmK+IGSsPSwil+X/DfA7Cpgv34CznokkOcRWNq0k6p+icAA9epNWGFMn98CiHQ7ye9Bc0U/AyiEfQDQJ/6G6UMFAmpWDRaxRl8h7AFw/YQXk+mjyr6WE+yBKq8QagFtpp9wfU/VR6VDdcO2KwBB0AP4Wz3Q97k+Tm9h0gFJPlW6lGfIKJktAG2tsfxwfZf4Un3ZEY8oxwDkzieDin5BqANAfwZc33RhHcsHPHI9WWJTIaDYDsMaQg0gX1/5lVm6VPHWXypMhOa3i0GoJdRFMKd+riHSzxIUp5FP5nkQbJH4sMnNf7Eox2FzwEAXAMU+8pCmK7PhMxk0aEaAVe77fvLnCDa5+e3SNiTIoAbQXD4KdPog9jAbPvZgEBcxUJ8h/Igd+Nz5pSETGKBXtieZPhJXwXSQvm0uxfAUBA/7qUE7wLNzqacGAKjot9kRHbHiisMWctPx/2QgZsNgWWQpDcJP/o7ZCzOFUAU0nhCXH9G9Yj6L/SuVz2aPILgedB03ynoiDpU0la1HPZddA6Iof3uUHc+hxg1b6EM9CwIg7lJEZIJni72AxiSmNEbRrHixkL6bA9eu8smWDYcwNt8u7okI1iYvBHKvBnsBzK7xLCoaCcLmJywzLuTzNM9daUi5mEUBNwqykAGTyaQKuPKnyrWAFVkCiMUk70MmIIIELkXeZSgtt8mkipjMpwkp7wAFQMpweJsnKUsUYZPdjY0yoMRY0qkaQQpYViezrfrBEmXWAARj0niIpzNaAaDr6mBWQ0g3bNgkbD0gYwwYYOqXJ4WLNHPfWCC3OlJiGWBXjQOmpfdfyH1m6OxZ9RZqXkqAgQYweEgA4KsbPfgVavTDZTmVUGmpTbUAe4mS6VRaCenEWWgjWJQPHMi8lf9fC7Dn7KV0gpSt8SrUAux5KZXKtDPO9IAF3FZnMgDitg29XcqbR2manhk7PQAIhGLlvdpljb5hXxWHADbj53Imd8a6BgAErxh2iF3l6wJgBMRfwiD27VZZ6GvjNDSq4uLP+G4GX+iyXh8evZzDHGKPPSw1wqnx4S6s/bMFJdwvQuPFPn2OiOmzymPh7kPDWYd7/sxeXF8vFob9Cvn02eoJMlw7xkcnZ6Hxhiw8O/nIuNkbwjcErJ0bwzk+flMhhGfHxw4AnFPjjRBC49RhAOc7ztM3E8FTkOYfGnjHWd9/DKGxzj804DjvQgzhfes/FR97cJwT53QX3iMiDHfKBzcY4Xh9dl+IMDxbH2f6xYdnjh3ng/XuPhIVGrv1B1xQAbAgnJPT9e7sm8mf7danJ07uPtj/AWFeRaMe9pxOAAAAAElFTkSuQmCC"></a>
+</div>
+</body>
+</html>

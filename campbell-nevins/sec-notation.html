@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Notation and Background</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<style>
+@counter-style ptx-marker-1 { system: extends lower-roman; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-2 { system: extends decimal; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-3 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-4 { system: extends upper-alpha; prefix: '('; suffix: ') '; }
+</style>
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="principal series representations, branching rules, maximal compact subgroups, representations of p-adic groups, Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="article">
+<meta name="twitter:title" content="Branching Rules for Ramified Principal Series Representations of \mathrm{GL}(3) over a p-adic Field">
+<meta property="og:title" content="Branching Rules for Ramified Principal Series Representations of \mathrm{GL}(3) over a p-adic Field">
+<meta name="twitter:card" content="summary">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.59"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.59"></script><!--** eBookConfig configures Runestone components to run      **-->
+<!--** locally in the reader's browser                         **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.enableScratchAC = false;
+eBookConfig.runestone_version = '8.4.8';
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.192da8b8aa8af17e.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.e435badf01969432.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7bf230f34dbe9689.css">
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body id="campbell-nevins-GL3BranchingRules" class="pretext article ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner"><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="campbell-nevins.html"><span class="title">Branching Rules for Ramified Principal Series Representations of <span class="process-math">\(\mathrm{GL}(3)\)</span> over a <span class="process-math">\(p\)</span>-adic Field</span></a></div>
+<p class="byline">Peter S. Campbell, Monica Nevins</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="sec-introduction.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="campbell-nevins.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec-double-cosets.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\kk}{\mathrm{k}}
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\cH}{\mathcal{H}}
+\newcommand{\cI}{\mathcal{I}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\cR}{\mathcal{R}}
+\newcommand{\cS}{\mathcal{S}}
+\newcommand{\cU}{\mathcal{U}}
+\newcommand{\va}{\mathtt{a}}
+\newcommand{\vc}{\mathtt{c}}
+\newcommand{\vd}{\mathtt{d}}
+\newcommand{\ve}{\mathtt{e}}
+\newcommand{\vm}{\mathtt{m}}
+\newcommand{\vR}{\mathtt{R}}
+\newcommand{\vS}{\mathtt{S}}
+\newcommand{\vT}{\mathtt{T}}
+\newcommand{\vX}{\mathtt{X}}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\Ind}{\operatorname{Ind}}
+\newcommand{\cond}{\operatorname{cond}}
+\newcommand{\val}{\operatorname{val}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter">
+<div class="toc-title-box"><a href="campbell-nevins-2.html" class="internal"><span class="title">Front Matter</span></a></div>
+<ul id="ptx-toc-group-campbell-nevins-2" class="structural toc-item-list"><li class="toc-item toc-abstract"><div class="toc-title-box"><a href="campbell-nevins-2.html#campbell-nevins-2-3" class="internal"><span class="title">Abstract</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-introduction.html" class="internal"><span class="codenumber">1</span> <span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section contains-active">
+<div class="toc-title-box"><a href="sec-notation.html" class="internal"><span class="codenumber">2</span> <span class="title">Notation and Background</span></a></div>
+<ul class="structural toc-item-list active" id="ptx-toc-group-sec-notation">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-notation.html#subsec-principal-series-posets" class="internal"><span class="codenumber">2.1</span> <span class="title">Principal Series and Posets</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-notation.html#subsec-double-coset-reps" class="internal"><span class="codenumber">2.2</span> <span class="title">Distinguished Double Coset Representatives of <span class="process-math">\(C_\vc\backslash K/C_\vd\)</span></span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-double-cosets.html" class="internal"><span class="codenumber">3</span> <span class="title">Determination of the Set of Double Cosets Supporting Intertwining Operators</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-irreducibility.html" class="internal"><span class="codenumber">4</span> <span class="title">Irreducibility</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-examples.html" class="internal"><span class="codenumber">5</span> <span class="title">Examples</span></a></div></li>
+<li class="toc-item toc-backmatter">
+<div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Back Matter</span></a></div>
+<ul id="ptx-toc-group-backmatter" class="structural toc-item-list"><li class="toc-item toc-references"><div class="toc-title-box"><a href="references.html" class="internal"><span class="title">References</span></a></div></li></ul>
+</li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<section class="section" id="sec-notation">
+<h1 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Notation and Background</span>
+</h1>
+<section class="introduction" id="sec-notation-2">
+<div class="para" id="sec-notation-2-1">Let <span class="process-math">\(\kk\)</span> be a local non-archimedean field of residual characteristic <span class="process-math">\(p\text{.}\)</span> Let <span class="process-math">\(q\)</span> denote the number of elements in the residue field of <span class="process-math">\(\kk\text{.}\)</span> We assume throughout that <span class="process-math">\(p \gt 2\)</span> and <span class="process-math">\(q \gt 3\text{.}\)</span> Denote the integer ring of <span class="process-math">\(\kk\)</span> by <span class="process-math">\(\cR\)</span> and the maximal ideal of <span class="process-math">\(\cR\)</span> by <span class="process-math">\(\cP\text{.}\)</span> Choose a uniformizer <span class="process-math">\(\pi\)</span> and normalize the discrete valuation on <span class="process-math">\(\kk\)</span> so that <span class="process-math">\(\val(\pi) = 1\text{.}\)</span> Define <span class="process-math">\(\cU^0 = \cR^\times\)</span> and <span class="process-math">\(\cU^i = 1 + \cP^i\)</span> for <span class="process-math">\(i \gt 0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-notation-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-notation-2-2">Let <span class="process-math">\(G = \GL(3, \kk)\)</span> and let <span class="process-math">\(K = \GL(3, \cR)\text{.}\)</span> Write <span class="process-math">\(T_G\)</span> for the diagonal torus in <span class="process-math">\(G\)</span> and <span class="process-math">\(B_G\)</span> for the upper triangular Borel subgroup. Write <span class="process-math">\(T = T_G \cap K\)</span> and <span class="process-math">\(B = B_G \cap K\)</span> for their intersections with <span class="process-math">\(K\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-notation-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section>
+<section class="subsection" id="subsec-principal-series-posets">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Principal Series and Posets</span>
+</h2>
+<div class="para" id="subsec-principal-series-posets-2">Let <span class="process-math">\(\chi_G\)</span> be a character, not necessarily unitary, of the torus <span class="process-math">\(T_G\)</span> and extend it trivially over the subgroup <span class="process-math">\(B_G\text{.}\)</span> Then the (normalized) induced representation <span class="process-math">\(\phi_G = \Ind_{B_G}^G \chi_G\)</span> is a principal series representation of <span class="process-math">\(G\text{.}\)</span> We consider its restriction to <span class="process-math">\(K\text{.}\)</span> Writing <span class="process-math">\(\chi = \chi_G|_T\)</span> and <span class="process-math">\(\phi = \phi_G|_K\text{,}\)</span> we have that <span class="process-math">\(\phi = \Ind_B^K \chi\text{,}\)</span> since <span class="process-math">\(K\)</span> is a good maximal compact subgroup. The principal series representation is called <dfn class="terminology">ramified</dfn> if <span class="process-math">\(\chi \neq \one\text{.}\)</span> The unramified case was considered in <a href="references.html#bib-CN" class="xref" data-knowl="./knowl/xref/bib-CN.html" data-reveal-label="Reveal" data-close-label="Close" title="Bibliographic Entry 2: Branching rules for unramified principal series representations of \GL(3) over a p-adic field">[2]</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-principal-series-posets-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-principal-series-posets-3">Given a ramified character <span class="process-math">\(\chi_G\)</span> of <span class="process-math">\(T_G\text{,}\)</span> we may write it as <span class="process-math">\(\chi_G = (\chi_1, \chi_2, \chi_3)\)</span> for characters <span class="process-math">\(\chi_i \colon \kk^\times \to \C^\times\text{.}\)</span> Recall that the <dfn class="terminology">conductor</dfn> of a character <span class="process-math">\(\chi_i\)</span> of <span class="process-math">\(\kk^\times\)</span> is the least <span class="process-math">\(m \geq 0\)</span> such that <span class="process-math">\(\cU^m \subseteq \ker(\chi_i)\text{;}\)</span> thus we make the convention that <span class="process-math">\(\cond(\chi_i) = 0\)</span> if and only if <span class="process-math">\(\chi_i|_{\cR^\times} = \one\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-principal-series-posets-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-principal-series-posets-4">
+<div class="para">The use of normalized induction implies that <span class="process-math">\(\Ind_{B_G}^G \chi \simeq \Ind_{B_G}^G \chi^w\)</span> for any <span class="process-math">\(w\)</span> in the Weyl group of <span class="process-math">\(G\text{,}\)</span> so we may reorder the characters <span class="process-math">\(\chi_i\)</span> in a convenient way. Moreover, if <span class="process-math">\(\psi\)</span> is a character of <span class="process-math">\(\kk^\times\)</span> and <span class="process-math">\(\psi \cdot \chi = (\psi\chi_1, \psi\chi_2, \psi\chi_3)\text{,}\)</span> then</div>
+<div class="displaymath process-math" id="subsec-principal-series-posets-4-8">
+\begin{equation*}
+\Ind_{B_G}^G \psi \cdot \chi = (\psi \circ \det) \Ind_{B_G}^G \chi.
+\end{equation*}
+</div>
+<div class="para">It follows that we may assume that <span class="process-math">\(\chi_1 = \one\)</span> and that</div>
+<div class="displaymath process-math" id="subsec-principal-series-posets-4-10">
+\begin{equation*}
+0 \leq M = \cond(\chi_2) \leq \cond(\chi_3) = N.
+\end{equation*}
+</div>
+<div class="para">Then <span class="process-math">\(\cond(\chi_1\chi_2^{-1}) = M\)</span> and we may furthermore assume that <span class="process-math">\(\cond(\chi_2\chi_3^{-1}) = \cond(\chi_1\chi_3^{-1}) = N\text{.}\)</span> Define <span class="process-math">\(\vm = (M, N, N)\text{.}\)</span> We will assume throughout that <span class="process-math">\(\chi \neq \one\text{,}\)</span> so in particular <span class="process-math">\(\chi_3 \neq \one\)</span> and <span class="process-math">\(N \gt 0\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-principal-series-posets-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-principal-series-posets-5">Let <span class="process-math">\(\vT = \{\vc = (c_1, c_2, c_3) \in \Z^3 \mid
+0 \leq c_1, c_2 \leq c_3 \leq c_1 + c_2\}\)</span> and note that <span class="process-math">\(\vm = (M, N, N) \in \vT\text{.}\)</span> Then <span class="process-math">\(\vT\)</span> is a poset with <span class="process-math">\(\vc \preceq \vd\)</span> if <span class="process-math">\(c_i \leq d_i\)</span> for all <span class="process-math">\(i\text{.}\)</span> Define the subposet <span class="process-math">\(\vT_\vm = \{\vc \in \vT \mid \vc \succeq \vm\}\text{.}\)</span> Then for any <span class="process-math">\(\vc, \vd \in \vT_\vm\text{,}\)</span> their greatest common descendant <span class="process-math">\(\gcd\{\vc, \vd\}\)</span> exists and is unique. It is defined as the maximal element of the set <span class="process-math">\(\{\ve \in \vT_\vm \mid \ve \preceq \vc, \vd\}\)</span> and is given explicitly by <span class="process-math">\(e_i = \min\{c_i, d_i\}\)</span> for <span class="process-math">\(i = 1, 2\)</span> and <span class="process-math">\(e_3 = \min\{c_3, d_3, e_1 + e_2\}\text{.}\)</span> For example, if <span class="process-math">\(\vc = (1, 3, 4)\)</span> and <span class="process-math">\(\vd = (2, 2, 4)\text{,}\)</span> then <span class="process-math">\(\gcd\{\vc, \vd\} = (1, 2, 3) \neq \min\{\vc, \vd\}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-principal-series-posets-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-principal-series-posets-6">
+<div class="para">Given <span class="process-math">\(\vc \in \vT\text{,}\)</span> we define a subgroup <span class="process-math">\(C_\vc\)</span> by</div>
+<div class="displaymath process-math" id="subsec-principal-series-posets-6-3">
+\begin{equation*}
+C_\vc =
+\begin{bmatrix}
+\cR &amp; \cR &amp; \cR \\
+\cP^{c_1} &amp; \cR &amp; \cR \\
+\cP^{c_3} &amp; \cP^{c_2} &amp; \cR
+\end{bmatrix} \cap K.
+\end{equation*}
+</div>
+<div class="para">Then <span class="process-math">\(C_\vc \subseteq C_\vd\)</span> if and only if <span class="process-math">\(\vc \succeq \vd\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-principal-series-posets-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-principal-series-posets-7">Let <span class="process-math">\(K_n\)</span> denote the <span class="process-math">\(n\)</span>-th principal congruence subgroup of <span class="process-math">\(K\text{,}\)</span> that is, the normal subgroup of <span class="process-math">\(K\)</span> consisting of all those matrices which are equivalent to the identity matrix modulo <span class="process-math">\(\cP^n\text{.}\)</span> Then for all <span class="process-math">\(\vc \in \vT\)</span> we have <span class="process-math">\(C_\vc \supset K_{c_3}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-principal-series-posets-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<section class="paragraphs" id="par-subrepresentations"><h3 class="heading"><span class="title">Subrepresentations.</span></h3>
+<div class="para" id="par-subrepresentations-2">Let <span class="process-math">\(\chi\)</span> be the restriction to <span class="process-math">\(T\)</span> of a character of <span class="process-math">\(T_G\text{,}\)</span> with the above conventions. Then, in particular, <span class="process-math">\(\chi_1 = \one\text{.}\)</span> If <span class="process-math">\(\vc \in \vT_\vm\text{,}\)</span> then we can extend <span class="process-math">\(\chi\)</span> to a character of <span class="process-math">\(C_\vc\text{,}\)</span> denoted <span class="process-math">\(\chi_\vc\)</span> or simply <span class="process-math">\(\chi\)</span> if there is no possibility of confusion. Namely, given <span class="process-math">\(g = (g_{ij}) \in C_\vc\text{,}\)</span> we define <span class="process-math">\(\chi_\vc(g) = \chi_2(g_{22})\chi_3(g_{33})\text{.}\)</span> One verifies directly that this is multiplicative exactly when <span class="process-math">\(c_1 \geq M\)</span> and <span class="process-math">\(c_2, c_3 \geq N\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#par-subrepresentations-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-U-c"><h4 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h4>
+<div class="para" id="def-U-c-1-1">For each <span class="process-math">\(\vc \in \vT_\vm\text{,}\)</span> set <span class="process-math">\(U_\vc = \Ind_{C_\vc}^K \chi_\vc\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-U-c-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 2.1"><a tabindex="-1" href="#def-U-c" title="Copy heading and permalink for Definition 2.1" aria-label="Copy heading and permalink for Definition 2.1">🔗</a></div>
+</article>
+<div class="para" id="par-subrepresentations-4">We have from <a href="references.html#bib-CN" class="xref" data-knowl="./knowl/xref/bib-CN.html" data-reveal-label="Reveal" data-close-label="Close" title="Bibliographic Entry 2: Branching rules for unramified principal series representations of \GL(3) over a p-adic field">[2]</a> that <span class="process-math">\(\dim U_\vc = (q + 1)(q^2 + q + 1)q^{c_1 + c_2 + c_3 - 3}\)</span> if <span class="process-math">\(c_1c_2 \gt 0\)</span> and <span class="process-math">\(\dim U_\vc = (q^2 + q + 1)q^{2(c_1 + c_2 - 1)}\)</span> if exactly one of <span class="process-math">\(c_1\)</span> or <span class="process-math">\(c_2\)</span> is zero. The representation <span class="process-math">\(U_\vc\)</span> is naturally a subrepresentation of <span class="process-math">\(\phi\text{.}\)</span> In fact, it is contained in the subspace of <span class="process-math">\(K_{c_3}\)</span>-fixed vectors of <span class="process-math">\(\phi\text{,}\)</span> a space which itself can be identified with <span class="process-math">\(U_\vd\text{,}\)</span> where <span class="process-math">\(\vd = (c_3, c_3, c_3)\text{.}\)</span> Consequently, one may also view <span class="process-math">\(U_\vc\)</span> as a representation of the finite group <span class="process-math">\(K/K_{c_3}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#par-subrepresentations-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="par-subrepresentations-5">Note that <span class="process-math">\(U_\vd \subseteq U_\vc\)</span> if and only if <span class="process-math">\(\vd \preceq \vc\text{.}\)</span> In fact, we can say slightly more.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#par-subrepresentations-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="lemma theorem-like" id="lem-intersection"><h4 class="heading">
+<span class="type">Lemma</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.2</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h4>
+<div class="para" id="lem-intersection-1-1">Let <span class="process-math">\(\vc, \vd \in \vT_\vm\)</span> and set <span class="process-math">\(\ve = \gcd\{\vc, \vd\}\text{.}\)</span> Then <span class="process-math">\(U_\vc \cap U_\vd = U_\ve\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#lem-intersection-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Lemma 2.2"><a tabindex="-1" href="#lem-intersection" title="Copy heading and permalink for Lemma 2.2" aria-label="Copy heading and permalink for Lemma 2.2">🔗</a></div>
+</article>
+<article class="proof" id="lem-intersection-2"><h4 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4>
+<div class="para" id="lem-intersection-2-1">Since <span class="process-math">\(\ve \preceq \vc, \vd\text{,}\)</span> we immediately have <span class="process-math">\(U_\ve \subset U_\vc \cap U_\vd\text{.}\)</span> The opposite inclusion follows because <span class="process-math">\(C_\ve\)</span> is the subgroup generated by <span class="process-math">\(C_\vc\)</span> and <span class="process-math">\(C_\vd\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#lem-intersection-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 2.2.1"><a tabindex="-1" href="#lem-intersection-2" title="Copy heading and permalink for Proof 2.2.1" aria-label="Copy heading and permalink for Proof 2.2.1">🔗</a></div>
+</article>
+<div class="para logical" id="par-subrepresentations-7">
+<div class="para">Now consider the quotient</div>
+<div class="displaymath process-math" id="par-subrepresentations-7-1">
+\begin{equation*}
+V_\vc = U_\vc \Big/ \sum_{\vd \in \vT_\vm, \vd \prec \vc} U_\vd.
+\end{equation*}
+</div>
+<div class="para">This quotient can be identified with a summand of <span class="process-math">\(\phi\text{.}\)</span> These summands are the building blocks of the decomposition of <span class="process-math">\(\phi\)</span> that we wish to study, so let us refine our description of <span class="process-math">\(V_\vc\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#par-subrepresentations-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="par-subrepresentations-8">
+<div class="para">Let <span class="process-math">\(\vc \in \vT_\vm\text{.}\)</span> If <span class="process-math">\(c_1c_2 \neq 0\text{,}\)</span> define for each <span class="process-math">\(i \in \{1, 2, 3\}\)</span> the triple</div>
+<div class="displaymath process-math" id="par-subrepresentations-8-4">
+\begin{equation*}
+\vc_{\{i\}} = (c_1 - \delta_{i1}, c_2 - \delta_{i2}, c_3 - \delta_{i3})
+\in \Z^3.
+\end{equation*}
+</div>
+<div class="para">If <span class="process-math">\(c_1 = 0\text{,}\)</span> then only consider <span class="process-math">\(\vc_{\{3\}} = (0, c_2 - 1, c_2 - 1)\)</span> and if <span class="process-math">\(c_2 = 0\text{,}\)</span> then only consider <span class="process-math">\(\vc_{\{3\}} = (c_1 - 1, 0, c_1 - 1)\text{.}\)</span> Set <span class="process-math">\(\cS_\vc = \{i \mid \vc_{\{i\}} \in \vT_\vm\}\text{.}\)</span> Then for all <span class="process-math">\(\vd \prec \vc\)</span> such that <span class="process-math">\(\vd \in \vT_\vm\text{,}\)</span> there is some <span class="process-math">\(i \in \cS_\vc\)</span> such that <span class="process-math">\(\vd \preceq \vc_{\{i\}}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#par-subrepresentations-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="par-subrepresentations-9">Further, let <span class="process-math">\(\vc_\varnothing = \vc\)</span> and for each non-empty <span class="process-math">\(I \subseteq \cS_\vc\)</span> set <span class="process-math">\(\vc_I = \gcd\{\vc_{\{i\}} \mid i \in I\}\text{.}\)</span> Thus <span class="process-math">\(\cS_\vc\)</span> defines a poset <span class="process-math">\(\{U_{\vc_I} \mid I \subseteq \cS_\vc\}\)</span> of subrepresentations of <span class="process-math">\(U_\vc\)</span> with the property that, for all <span class="process-math">\(\vd \in \vT_\vm\)</span> such that <span class="process-math">\(U_\vd \subseteq U_\vc\text{,}\)</span> if <span class="process-math">\(U_\vd \neq U_{\vc_I}\)</span> for any <span class="process-math">\(I \subseteq \cS_\vc\text{,}\)</span> then <span class="process-math">\(U_\vd \subsetneq U_{\vc_{\cS_\vc}}\text{.}\)</span> The argument of <a href="references.html#bib-CN" class="xref" data-knowl="./knowl/xref/bib-CN.html" data-reveal-label="Reveal" data-close-label="Close" title="Bibliographic Entry 2: Branching rules for unramified principal series representations of \GL(3) over a p-adic field">[2, Proposition 3.3]</a> therefore applies to give the following result in the Grothendieck group of <span class="process-math">\(K\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#par-subrepresentations-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="theorem theorem-like" id="thm-grothendieck"><h4 class="heading">
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.3</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h4>
+<div class="para logical" id="thm-grothendieck-1-1">
+<div class="para">For any <span class="process-math">\(\vc \in \vT_\vm\)</span> we have</div>
+<div class="displaymath process-math" id="thm-grothendieck-1-1-2">
+\begin{equation*}
+[V_\vc] = \sum_{I \subseteq \cS_\vc} (-1)^{|I|} [U_{\vc_I}],
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\([V]\)</span> denotes the equivalence class of <span class="process-math">\(V\)</span> in the Grothendieck group of <span class="process-math">\(K\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-grothendieck-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 2.3"><a tabindex="-1" href="#thm-grothendieck" title="Copy heading and permalink for Theorem 2.3" aria-label="Copy heading and permalink for Theorem 2.3">🔗</a></div>
+</article>
+<div class="para logical" id="par-subrepresentations-11">
+<div class="para">Since the <span class="process-math">\(U_\vc\)</span> are essentially induced representations of finite groups, the dimension <span class="process-math">\(\cI(U_\vc, U_\vd)\)</span> of the space of intertwining operators between <span class="process-math">\(U_\vc\)</span> and <span class="process-math">\(U_\vd\)</span> is equal to <span class="process-math">\(\dim \cH(\chi_\vc, \chi_\vd)\text{,}\)</span> where</div>
+<div class="displaymath process-math" id="par-subrepresentations-11-6">
+\begin{equation*}
+\cH(\chi_\vc, \chi_\vd) = \{f \colon K \to \C \mid
+f(gkg') = \chi_\vc(g)f(k)\chi_\vd(g') \quad
+\forall g \in C_\vc, g' \in C_\vd\}.
+\end{equation*}
+</div>
+<div class="para">As an immediate corollary of the above theorem we therefore have an effective means of determining the number of intertwining operators between the various quotients <span class="process-math">\(V_\vc\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#par-subrepresentations-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="corollary theorem-like" id="cor-intertwining-V"><h4 class="heading">
+<span class="type">Corollary</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.4</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h4>
+<div class="para logical" id="cor-intertwining-V-1-1">
+<div class="para">Let <span class="process-math">\(\vc, \vd \in \vT_\vm\text{.}\)</span> Then the dimension of the space of intertwining operators between <span class="process-math">\(V_\vc\)</span> and <span class="process-math">\(V_\vd\)</span> is</div>
+<div class="displaymath process-math" id="cor-intertwining-V-1-1-4">
+\begin{equation*}
+\cI(V_\vc, V_\vd) =
+\sum_{\substack{I \subseteq \cS_\vc \\ J \subseteq \cS_\vd}}
+(-1)^{|I| + |J|} \, \cI(U_{\vc_I}, U_{\vd_J}).
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cor-intertwining-V-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Corollary 2.4"><a tabindex="-1" href="#cor-intertwining-V" title="Copy heading and permalink for Corollary 2.4" aria-label="Copy heading and permalink for Corollary 2.4">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Subrepresentations"><a tabindex="-1" href="#par-subrepresentations" title="Copy heading and permalink for Paragraphs: Subrepresentations" aria-label="Copy heading and permalink for Paragraphs: Subrepresentations">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Subsection 2.1: Principal Series and Posets"><a tabindex="-1" href="#subsec-principal-series-posets" title="Copy heading and permalink for Subsection 2.1: Principal Series and Posets" aria-label="Copy heading and permalink for Subsection 2.1: Principal Series and Posets">🔗</a></div>
+</section>
+<section class="subsection" id="subsec-double-coset-reps">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Distinguished Double Coset Representatives of <span class="process-math">\(C_\vc\backslash K/C_\vd\)</span></span>
+</h2>
+<div class="para" id="subsec-double-coset-reps-2">We recall the parametrization of representatives for the double coset space <span class="process-math">\(C_\vc\backslash K/C_\vd\)</span> as given in <a href="references.html#bib-CN" class="xref" data-knowl="./knowl/xref/bib-CN.html" data-reveal-label="Reveal" data-close-label="Close" title="Bibliographic Entry 2: Branching rules for unramified principal series representations of \GL(3) over a p-adic field">[2]</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-double-coset-reps-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-double-coset-reps-3">Let <span class="process-math">\(\vT^1 = \{\va = (a_1, a_2, a_3) \in \Z^3 \mid 1 \leq a_1, a_2 \leq a_3\}\text{.}\)</span> Given <span class="process-math">\(\vc \in \vT\text{,}\)</span> define <span class="process-math">\(\underline{\vc} \in \vT \cap \vT^1\)</span> by <span class="process-math">\(\underline{c}_i = \max\{c_i, 1\}\)</span> for each <span class="process-math">\(i\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-double-coset-reps-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-T-cd"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.5</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="def-T-cd-1-1">
+<div class="para">For any <span class="process-math">\(\vc, \vd \in \vT\text{,}\)</span> set</div>
+<div class="displaymath process-math" id="def-T-cd-1-1-2">
+\begin{equation*}
+\vT_{\vc,\vd} = \bigl\{\va \in \vT^1 \mid
+\va \preceq \underline{\vc}, \va \preceq \underline{\vd}
+\text{ and } a_3 \leq \min\{a_1 + \underline{c}_2,
+\underline{d}_1 + a_2\}\bigr\}
+\end{equation*}
+</div>
+<div class="para">with the following exceptions:</div>
+<div class="displaymath process-math" id="def-T-cd-1-1-3">
+\begin{equation*}
+\vT_{\vc,\vd} =
+\begin{cases}
+\{(1, 1, 1)\} &amp; \text{if } \vc \text{ or } \vd
+\text{ equals } (0, 0, 0),\\
+\{(1, a, a) \mid a \leq \min\{c_2, d_2\}\} &amp;
+\text{if } c_2d_2 \gt 0 \text{ and } c_1 = d_1 = 0,\\
+\{(a, 1, a) \mid a \leq \min\{c_1, d_1\}\} &amp;
+\text{if } c_1d_1 \gt 0 \text{ and } c_2 = d_2 = 0.
+\end{cases}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-T-cd-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 2.5"><a tabindex="-1" href="#def-T-cd" title="Copy heading and permalink for Definition 2.5" aria-label="Copy heading and permalink for Definition 2.5">🔗</a></div>
+</article>
+<div class="para logical" id="subsec-double-coset-reps-5">
+<div class="para">Next, for <span class="process-math">\(\va \in \vT_{\vc,\vd}\)</span> set <span class="process-math">\(\min\{\va\} = \min\{a_1, a_2, a_3\}\text{.}\)</span> Then we define</div>
+<div class="displaymath process-math" id="subsec-double-coset-reps-5-3">
+\begin{align*}
+\va(\vc, \vd) = \max\bigl\{0, \min\{
+&amp;a_1, a_2, a_3 - a_1, a_3 - a_2, \vc - \va, \vd - \va,\\
+&amp;a_1 + c_2 - a_3, d_1 + a_2 - a_3\}\bigr\}
+\end{align*}
+</div>
+<div class="para">and</div>
+<div class="displaymath process-math" id="subsec-double-coset-reps-5-4">
+\begin{equation*}
+\va(\vc, \vd)' = \max\{0, \min\{d_3 - a_3, c_3 - a_3, c_1 - a_1,
+d_2 - a_2\}\} \geq \va(\vc, \vd).
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-double-coset-reps-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-double-coset-reps-6">
+<div class="para">Now identify <span class="process-math">\(\cR/\cP^i\)</span> with a set of representatives in <span class="process-math">\(\cR\)</span> chosen so that they contain the representatives corresponding to <span class="process-math">\(\cR/\cP^j\)</span> for all <span class="process-math">\(j \lt i\text{,}\)</span> and so that the representative of the zero element of <span class="process-math">\(\cR/\cP^i\)</span> has valuation <span class="process-math">\(i\text{.}\)</span> Set <span class="process-math">\(\cR/\cP^0 = \{1\}\text{,}\)</span> and for <span class="process-math">\(i \gt 0\)</span> set <span class="process-math">\((\cR/\cP^i)^\times = \{x \in \cR/\cP^i \mid \val(x) = 0\}\text{.}\)</span> With these conventions, define</div>
+<div class="displaymath process-math" id="subsec-double-coset-reps-6-10">
+\begin{equation*}
+\vX^\va_{\vc,\vd} =
+\begin{cases}
+(\cR/\cP^{\va(\vc,\vd)})^\times &amp; \text{if } a_1 + a_2 \neq a_3,\\
+\bigcup_{i=0}^{\va(\vc,\vd)'} (\cU^i \setminus \cU^{i+1}) \cap
+(\cR/\cP^{\va(\vc,\vd)+i})^\times \cap
+(\cR/\cP^{\va(\vc,\vd)'})^\times &amp;
+\text{if } a_1 + a_2 = a_3.
+\end{cases}
+\end{equation*}
+</div>
+<div class="para">In other words, in this latter case, any two elements <span class="process-math">\(x, y \in \cU^i \setminus \cU^{i+1}\)</span> represent the same element of <span class="process-math">\(\vX^\va_{\vc,\vd}\)</span> if and only if <span class="process-math">\(\val(x - y) \geq \min\{i + \va(\vc, \vd), \va(\vc, \vd)'\}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-double-coset-reps-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-W-cd"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.6</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="def-W-cd-1-1">
+<div class="para">Let <span class="process-math">\(\vc, \vd \in \vT\text{.}\)</span> Enumerate the elements of <span class="process-math">\(W \simeq S^3\)</span> as</div>
+<div class="displaymath process-math" id="def-W-cd-1-1-3">
+\begin{equation*}
+W = \{1, s_1, s_2, s_1s_2, s_2s_1, w_0\},
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(s_i\)</span> is the transposition <span class="process-math">\((i \enspace i + 1)\)</span> and <span class="process-math">\(w_0\)</span> is the longest element. Define a subset <span class="process-math">\(W_{\vc,\vd}\)</span> of <span class="process-math">\(W\)</span> as</div>
+<div class="displaymath process-math" id="def-W-cd-1-1-9">
+\begin{equation*}
+W_{\vc,\vd} =
+\begin{cases}
+W &amp; \text{if } \vc, \vd \succeq (1, 1, 1),\\
+\{1, s_1, w_0\} &amp; \text{if } c_1d_1(c_2 + d_2) \gt 0
+\text{ and } c_2d_2 = 0,\\
+\{1, s_2, w_0\} &amp; \text{if } c_1d_1 = 0
+\text{ and } (c_1 + d_1)c_2d_2 \gt 0,\\
+\{1, w_0\} &amp; \text{if } c_1c_2 = 0 \text{ and } d_1d_2 = 0
+\text{ but } (c_1 + c_2)(d_1 + d_2) \gt 0,\\
+\{1\} &amp; \text{if } \vc = (0, 0, 0) \text{ or }
+\vd = (0, 0, 0).
+\end{cases}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-W-cd-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 2.6"><a tabindex="-1" href="#def-W-cd" title="Copy heading and permalink for Definition 2.6" aria-label="Copy heading and permalink for Definition 2.6">🔗</a></div>
+</article>
+<div class="para" id="subsec-double-coset-reps-8">The following theorem is proved in <a href="references.html#bib-CN" class="xref" data-knowl="./knowl/xref/bib-CN.html" data-reveal-label="Reveal" data-close-label="Close" title="Bibliographic Entry 2: Branching rules for unramified principal series representations of \GL(3) over a p-adic field">[2]</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-double-coset-reps-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="proposition theorem-like" id="prop-coset-reps"><h3 class="heading">
+<span class="type">Proposition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.7</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="prop-coset-reps-1-1">
+<div class="para">Let <span class="process-math">\(\vc, \vd \in \vT\text{.}\)</span> A complete set of distinct double coset representatives <span class="process-math">\(\vR_{\vc,\vd}\)</span> of <span class="process-math">\(C_\vc\backslash K/C_\vd\)</span> is <span class="process-math">\(\vR_{\vc,\vd} = \bigcup_{w \in W_{\vc,\vd}} \vR^w_{\vc,\vd}\text{,}\)</span> where for <span class="process-math">\(w \in W_{\vc,\vd}\)</span> we define <span class="process-math">\(\vR^w_{\vc,\vd}\)</span> as follows.</div>
+<ol class="lower-roman" style="list-style: ptx-marker-1;" id="prop-coset-reps-1-1-7">
+<li id="prop-coset-reps-1-1-7-1">
+<div class="para logical" id="prop-coset-reps-1-1-7-1-1">
+<div class="displaymath process-math" id="prop-coset-reps-1-1-7-1-1-1">
+\begin{equation*}
+\vR^1_{\vc,\vd} = \left\{ t_{\va,x} =
+\begin{bmatrix}
+1 &amp; 0 &amp; 0 \\
+\pi^{a_1} &amp; 1 &amp; 0 \\
+x\pi^{a_3} &amp; \pi^{a_2} &amp; 1
+\end{bmatrix}
+\;\middle|\; \va \in \vT_{\vc,\vd}, x \in \vX^\va_{\vc,\vd}
+\right\};
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-coset-reps-1-1-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item i"><a tabindex="-1" href="#prop-coset-reps-1-1-7-1" title="Copy heading and permalink for Item i" aria-label="Copy heading and permalink for Item i">🔗</a></div>
+</li>
+<li id="prop-coset-reps-1-1-7-2">
+<div class="para logical" id="prop-coset-reps-1-1-7-2-1">
+<div class="displaymath process-math" id="prop-coset-reps-1-1-7-2-1-1">
+\begin{equation*}
+\vR^{s_1}_{\vc,\vd} = \left\{ s_1^{(\alpha,\beta)} =
+\begin{bmatrix}
+0 &amp; 1 &amp; 0 \\
+1 &amp; 0 &amp; 0 \\
+\pi^\beta &amp; \pi^\alpha &amp; 1
+\end{bmatrix}
+\;\middle|\;
+\begin{matrix}
+1 \leq \alpha \leq \min\{\underline{d}_2, c_3\} \\
+1 \leq \beta \leq \min\{\underline{c}_2, d_3\} \\
+-c_1 \leq \beta - \alpha \leq d_1
+\end{matrix}
+\right\};
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-coset-reps-1-1-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item ii"><a tabindex="-1" href="#prop-coset-reps-1-1-7-2" title="Copy heading and permalink for Item ii" aria-label="Copy heading and permalink for Item ii">🔗</a></div>
+</li>
+<li id="prop-coset-reps-1-1-7-3">
+<div class="para logical" id="prop-coset-reps-1-1-7-3-1">
+<div class="displaymath process-math" id="prop-coset-reps-1-1-7-3-1-1">
+\begin{equation*}
+\vR^{s_2}_{\vc,\vd} = \left\{ s_2^{(\alpha,\beta)} =
+\begin{bmatrix}
+1 &amp; 0 &amp; 0 \\
+\pi^\beta &amp; 0 &amp; 1 \\
+\pi^\alpha &amp; 1 &amp; 0
+\end{bmatrix}
+\;\middle|\;
+\begin{matrix}
+1 \leq \alpha \leq \min\{\underline{d}_1, c_3\} \\
+1 \leq \beta \leq \min\{\underline{c}_1, d_3\} \\
+-c_2 \leq \beta - \alpha \leq d_2
+\end{matrix}
+\right\};
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-coset-reps-1-1-7-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item iii"><a tabindex="-1" href="#prop-coset-reps-1-1-7-3" title="Copy heading and permalink for Item iii" aria-label="Copy heading and permalink for Item iii">🔗</a></div>
+</li>
+<li id="prop-coset-reps-1-1-7-4">
+<div class="para logical" id="prop-coset-reps-1-1-7-4-1">
+<div class="displaymath process-math" id="prop-coset-reps-1-1-7-4-1-1">
+\begin{equation*}
+\vR^{s_1s_2}_{\vc,\vd} = \left\{ s_1s_2^{(\alpha)} =
+\begin{bmatrix}
+0 &amp; 0 &amp; 1 \\
+1 &amp; 0 &amp; 0 \\
+\pi^\alpha &amp; 1 &amp; 0
+\end{bmatrix}
+\;\middle|\; 1 \leq \alpha \leq \min\{d_1, c_2\} \right\};
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-coset-reps-1-1-7-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item iv"><a tabindex="-1" href="#prop-coset-reps-1-1-7-4" title="Copy heading and permalink for Item iv" aria-label="Copy heading and permalink for Item iv">🔗</a></div>
+</li>
+<li id="prop-coset-reps-1-1-7-5">
+<div class="para logical" id="prop-coset-reps-1-1-7-5-1">
+<div class="displaymath process-math" id="prop-coset-reps-1-1-7-5-1-1">
+\begin{equation*}
+\vR^{s_2s_1}_{\vc,\vd} = \left\{ s_2s_1^{(\alpha)} =
+\begin{bmatrix}
+0 &amp; 1 &amp; 0 \\
+0 &amp; \pi^\alpha &amp; 1 \\
+1 &amp; 0 &amp; 0
+\end{bmatrix}
+\;\middle|\; 1 \leq \alpha \leq \min\{c_1, d_2\} \right\};
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-coset-reps-1-1-7-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item v"><a tabindex="-1" href="#prop-coset-reps-1-1-7-5" title="Copy heading and permalink for Item v" aria-label="Copy heading and permalink for Item v">🔗</a></div>
+</li>
+<li id="prop-coset-reps-1-1-7-6">
+<div class="para logical" id="prop-coset-reps-1-1-7-6-1">
+<div class="displaymath process-math" id="prop-coset-reps-1-1-7-6-1-1">
+\begin{equation*}
+\vR^{w_0}_{\vc,\vd} = \left\{ w_0 =
+\begin{bmatrix}
+0 &amp; 0 &amp; 1 \\
+0 &amp; 1 &amp; 0 \\
+1 &amp; 0 &amp; 0
+\end{bmatrix}
+\right\}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-coset-reps-1-1-7-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item vi"><a tabindex="-1" href="#prop-coset-reps-1-1-7-6" title="Copy heading and permalink for Item vi" aria-label="Copy heading and permalink for Item vi">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-coset-reps-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proposition 2.7"><a tabindex="-1" href="#prop-coset-reps" title="Copy heading and permalink for Proposition 2.7" aria-label="Copy heading and permalink for Proposition 2.7">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Subsection 2.2: Distinguished Double Coset Representatives of C_\vc\backslash K/C_\vd"><a tabindex="-1" href="#subsec-double-coset-reps" title="Copy heading and permalink for Subsection 2.2: Distinguished Double Coset Representatives of C_\vc\backslash K/C_\vd" aria-label="Copy heading and permalink for Subsection 2.2: Distinguished Double Coset Representatives of C_\vc\backslash K/C_\vd">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Section 2: Notation and Background"><a tabindex="-1" href="#sec-notation" title="Copy heading and permalink for Section 2: Notation and Background" aria-label="Copy heading and permalink for Section 2: Notation and Background">🔗</a></div>
+</section>
+</div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="sec-introduction.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="sec-double-cosets.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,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"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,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"></a>
+</div>
+</body>
+</html>
