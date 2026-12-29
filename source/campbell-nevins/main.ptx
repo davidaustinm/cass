@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+
+  <docinfo>
+    <directories external="../../assets"/>
+    <document-id>campbell-nevins-GL3BranchingRules</document-id>
+
+    <macros>
+      \newcommand{\kk}{\mathrm{k}}
+      \newcommand{\cA}{\mathcal{A}}
+      \newcommand{\cH}{\mathcal{H}}
+      \newcommand{\cI}{\mathcal{I}}
+      \newcommand{\cP}{\mathcal{P}}
+      \newcommand{\cR}{\mathcal{R}}
+      \newcommand{\cS}{\mathcal{S}}
+      \newcommand{\cU}{\mathcal{U}}
+      \newcommand{\va}{\mathtt{a}}
+      \newcommand{\vc}{\mathtt{c}}
+      \newcommand{\vd}{\mathtt{d}}
+      \newcommand{\ve}{\mathtt{e}}
+      \newcommand{\vm}{\mathtt{m}}
+      \newcommand{\vR}{\mathtt{R}}
+      \newcommand{\vS}{\mathtt{S}}
+      \newcommand{\vT}{\mathtt{T}}
+      \newcommand{\vX}{\mathtt{X}}
+      \newcommand{\GL}{\mathrm{GL}}
+      \newcommand{\SL}{\mathrm{SL}}
+      \newcommand{\C}{\mathbb{C}}
+      \newcommand{\Z}{\mathbb{Z}}
+      \newcommand{\one}{\mathbf{1}}
+      \newcommand{\Ind}{\operatorname{Ind}}
+      \newcommand{\cond}{\operatorname{cond}}
+      \newcommand{\val}{\operatorname{val}}
+      \newcommand{\diag}{\operatorname{diag}}
+      \newcommand{\op}{\mathrm{op}}
+    </macros>
+  </docinfo>
+
+  <article xml:id="campbell-nevins">
+    <title>Branching Rules for Ramified Principal Series Representations of <m>\mathrm{GL}(3)</m> over a <m>p</m>-adic Field</title>
+
+    <xi:include href="./frontmatter.ptx" />
+
+    <xi:include href="./sec-introduction.ptx" />
+    <xi:include href="./sec-notation.ptx" />
+    <xi:include href="./sec-double-cosets.ptx" />
+    <xi:include href="./sec-irreducibility.ptx" />
+    <xi:include href="./sec-examples.ptx" />
+    <xi:include href="./backmatter.ptx" />
+  </article>
+
+</pretext>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<frontmatter>
+  <bibinfo>
+    <author>
+      <personname>Peter S. Campbell</personname>
+      <department>Department of Mathematics</department>
+      <institution>University of Bristol, UK</institution>
+      <support>
+        The first author would also like to acknowledge the support of the
+        Centre de Recherches en Mathématiques (CRM) while at the University
+        of Ottawa.
+      </support>
+    </author>
+    <author>
+      <personname>Monica Nevins</personname>
+      <department>Department of Mathematics and Statistics</department>
+      <institution>University of Ottawa</institution>
+    </author>
+    <date>
+      Received by the editors August 15, 2005; revised August 9, 2007.
+      Published in Canadian Journal of Mathematics, Volume 62 (1), 2010,
+      pages 34<ndash/>51, doi:10.4153/CJM-2010-003-5.
+    </date>
+    <keywords authority="msc" variant="2000">
+      <keyword primary="yes">20G25</keyword>
+      <keyword>20G05</keyword>
+    </keywords>
+    <keywords>
+      <keyword>principal series representations</keyword>
+      <keyword>branching rules</keyword>
+      <keyword>maximal compact subgroups</keyword>
+      <keyword>representations of p-adic groups</keyword>
+    </keywords>
+    <support>
+      This research is supported by grants from NSERC and from the Faculty
+      of Science of the University of Ottawa.
+    </support>
+  </bibinfo>
+
+  <titlepage>
+    <titlepage-items/>
+  </titlepage>
+
+  <abstract>
+    <p>
+      We decompose the restriction of ramified principal series
+      representations of the <m>p</m>-adic group <m>\GL(3, \kk)</m> to its
+      maximal compact subgroup <m>K = \GL(3, \cR)</m>. Its decomposition is
+      dependent on the degree of ramification of the inducing characters and
+      can be characterized in terms of filtrations of the Iwahori subgroup in
+      <m>K</m>. We establish several irreducibility results and illustrate
+      the decomposition with some examples.
+    </p>
+  </abstract>
+</frontmatter>

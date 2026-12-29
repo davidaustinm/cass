@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<backmatter xml:id="backmatter">
+  <references xml:id="references">
+    <title>References</title>
+
+    <biblio type="raw" xml:id="bib-BO">
+      U. Bader and U. Onn, <title>On some geometric representations of
+      <m>\GL_n(\mathcal{O})</m></title>. arXiv:math/0404408v1.
+    </biblio>
+
+    <biblio type="raw" xml:id="bib-CN">
+      P. S. Campbell and M. Nevins, <title>Branching rules for unramified
+      principal series representations of <m>\GL(3)</m> over a
+      <m>p</m>-adic field</title>. <journal>J. Algebra</journal>
+      <volume>321</volume><year>2009</year>, no. 9, 2422<ndash/>2444.
+      <url href="https://doi.org/10.1016/j.jalgebra.2009.01.013" visual="doi.org/10.1016/j.jalgebra.2009.01.013">doi:10.1016/j.jalgebra.2009.01.013</url>
+    </biblio>
+
+    <biblio type="raw" xml:id="bib-GAP">
+      The GAP Group, <title>GAP <mdash/> Groups, Algorithms, and
+      Programming</title>. Version 4.4, 2004.
+      <url href="http://www.gap-system.org" visual="www.gap-system.org">http://www.gap-system.org</url>.
+    </biblio>
+
+    <biblio type="raw" xml:id="bib-Hi">
+      G. Hill, <title>On the nilpotent representations of
+      <m>\GL_n(\mathcal{O})</m></title>. <journal>Manuscripta Math.</journal>
+      <volume>82</volume><year>1994</year>, no. 3-4, 293<ndash/>311.
+      <url href="https://doi.org/10.1007/BF02567703" visual="doi.org/10.1007/BF02567703">doi:10.1007/BF02567703</url>
+    </biblio>
+
+    <biblio type="raw" xml:id="bib-H1">
+      R. E. Howe, <title>On the principal series of <m>\GL_n</m> over
+      <m>p</m>-adic fields</title>. <journal>Trans. Amer. Math.
+      Soc.</journal> <volume>177</volume><year>1973</year>,
+      275<ndash/>286.
+      <url href="https://doi.org/10.2307/1996596" visual="doi.org/10.2307/1996596">doi:10.2307/1996596</url>
+    </biblio>
+
+    <biblio type="raw" xml:id="bib-H2">
+      R. E. Howe, <title>Kirillov theory for compact <m>p</m>-adic
+      groups</title>. <journal>Pacific J. Math.</journal>
+      <volume>73</volume><year>1977</year>, no. 2, 365<ndash/>381.
+    </biblio>
+
+    <biblio type="raw" xml:id="bib-L">
+      G. Lusztig, <title>Representations of reductive groups over finite
+      rings</title>. <journal>Represent. Theory</journal>
+      <volume>8</volume><year>2004</year>, 1<ndash/>14.
+      <url href="https://doi.org/10.1090/S1088-4165-04-00232-8" visual="doi.org/10.1090/S1088-4165-04-00232-8">doi:10.1090/S1088-4165-04-00232-8</url>
+    </biblio>
+
+    <biblio type="raw" xml:id="bib-N">
+      M. Nevins, <title>Branching rules for principal series
+      representations of <m>\SL(2)</m> over a <m>p</m>-adic field</title>.
+      <journal>Canad. J. Math.</journal> <volume>57</volume><year>2005</year>,
+      no. 3, 648<ndash/>672.
+    </biblio>
+
+    <biblio type="raw" xml:id="bib-OPV">
+      U. Onn, A. Prasad, and L. Vaserstein, <title>A note on Bruhat
+      decomposition of <m>\GL(n)</m> over local principal ideal
+      rings</title>. <journal>Comm. Algebra</journal>
+      <volume>34</volume><year>2006</year>, no. 11, 4119<ndash/>4130.
+      <url href="https://doi.org/10.1080/00927870600876250" visual="doi.org/10.1080/00927870600876250">doi:10.1080/00927870600876250</url>
+    </biblio>
+
+    <biblio type="raw" xml:id="bib-P">
+      V. Paskunas, <title>Unicity of types for supercuspidal representations
+      of <m>\GL_N</m></title>. <journal>Proc. London Math. Soc.</journal>
+      <volume>91</volume><year>2005</year>, no. 3, 623<ndash/>654.
+      <url href="https://doi.org/10.1112/S0024611505015340" visual="doi.org/10.1112/S0024611505015340">doi:10.1112/S0024611505015340</url>
+    </biblio>
+
+    <biblio type="raw" xml:id="bib-Si">
+      A. J. Silberger, <title>Irreducible representations of a maximal
+      compact subgroup of <m>\mathrm{pgl}_2</m> over the
+      <m>p</m>-adics</title>. <journal>Math. Ann.</journal>
+      <volume>229</volume><year>1977</year>, no. 1, 1<ndash/>12.
+      <url href="https://doi.org/10.1007/BF01420533" visual="doi.org/10.1007/BF01420533">doi:10.1007/BF01420533</url>
+    </biblio>
+  </references>
+</backmatter>

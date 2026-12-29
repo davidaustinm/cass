@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<section xml:id="sec-examples">
+  <title>Examples</title>
+
+  <p>
+    We conclude the paper with two examples meant to illustrate the results
+    in <xref ref="sec-irreducibility"/>.
+  </p>
+
+  <example xml:id="ex-M2-N2">
+    <p>
+      Suppose that <m>M = N = 2</m> and let us consider the decomposition of
+      <m>V_\chi^{K_4}</m> under <m>K</m>. The values of
+      <m>\cI(V_\vc, V_\vd)</m> are calculated using
+      <xref ref="cor-intertwining-V"/> and <xref ref="thm-supporting-cosets"/>,
+      with several values identified by <xref ref="thm-irred-MNn"/>,
+      <xref ref="thm-irred-mn"/>, and <xref ref="thm-irred-mnmax"/> and
+      <xref ref="prop-reducible"/>. The remaining computations were
+      implemented in GAP <xref ref="bib-GAP"/> and the results are
+      represented schematically in <xref ref="fig-M2-N2"/>, as follows.
+    </p>
+
+    <p>
+      Each triple <m>\vc</m> in <xref ref="fig-M2-N2"/> corresponds to the
+      induced representation <m>U_\vc</m>, and the number beneath it is the
+      value of <m>\cI(V_\vc, V_\vc)</m>. The arrows imply the partial order
+      <m>\succeq</m> on <m>\vT</m>; hence the set of all components of the
+      diagram below and including <m>\vc</m> may be identified with the whole
+      of <m>U_\vc</m>. For reference, we list in <xref ref="tab-dims-M2-N2"/>
+      the dimensions of the quotients <m>V_\vc</m> occuring in
+      <xref ref="fig-M2-N2"/>. These are calculated using
+      <xref ref="thm-grothendieck"/>. We abbreviate
+      <m>\alpha = (q + 1)(q^2 + q + 1)</m>.
+    </p>
+
+    <p>
+      <xref ref="fig-M2-N2"/> reveals several typical features of the
+      <m>K</m>-representations <m>V_\vc</m>. For example, we note that while
+      many <m>V_\vc</m> are irreducible, several are not. Besides those
+      identified by <xref ref="prop-reducible"/>, for which the number of
+      intertwining operators grows at most linearly with <m>c_3</m>, there
+      exist components such as <m>V_{(3,3,4)}</m>, for which the number of
+      intertwining operators is a polynomial function of <m>q</m>. Such
+      components occur more frequently in <m>V_\chi^{K_n}</m> as <m>n</m>
+      increases, since they come into existence only when
+      <m>|\vX^\va_{\vc,\vc}|</m> is a polynomial in <m>q</m>, that is, when
+      <m>\va(\vc, \vc) \gt 0</m>.
+    </p>
+  </example>
+
+  <figure xml:id="fig-M2-N2">
+    <caption>Reducibility of <m>V_\vc</m> for <m>V_\chi</m> with <m>M = 2</m> and <m>N = 2</m>.</caption>
+    <image width="55%">
+      <shortdescription>Hasse diagram of the triples from (4,4,4) down to (2,2,2), each marked with I(V_c, V_c).</shortdescription>
+      <prefigure xmlns="https://prefigure.org" label="fig-reducibility-M2-N2">
+        <diagram dimensions="(340,530)" margins="5">
+          <coordinates bbox="(-3.35,-10.15,3.35,0.3)">
+            <!-- arrows from each triple to its immediate descendants -->
+            <line endpoints="((-0.39,-0.48),(-1.105,-1.36))" arrows="1" thickness="1"/>
+            <line endpoints="((0.39,-0.48),(1.105,-1.36))" arrows="1" thickness="1"/>
+            <line endpoints="((-1.69,-2.08),(-2.405,-2.96))" arrows="1" thickness="1"/>
+            <line endpoints="((-0.91,-2.08),(-0.195,-2.96))" arrows="1" thickness="1"/>
+            <line endpoints="((0.91,-2.08),(0.195,-2.96))" arrows="1" thickness="1"/>
+            <line endpoints="((1.69,-2.08),(2.405,-2.96))" arrows="1" thickness="1"/>
+            <line endpoints="((-2.6,-3.68),(-2.6,-4.56))" arrows="1" thickness="1"/>
+            <line endpoints="((-0.78,-3.68),(-2.21,-4.56))" arrows="1" thickness="1"/>
+            <line endpoints="((0,-3.68),(0,-4.56))" arrows="1" thickness="1"/>
+            <line endpoints="((0.78,-3.68),(2.21,-4.56))" arrows="1" thickness="1"/>
+            <line endpoints="((2.6,-3.68),(2.6,-4.56))" arrows="1" thickness="1"/>
+            <line endpoints="((-2.6,-5.28),(-2.6,-6.16))" arrows="1" thickness="1"/>
+            <line endpoints="((-1.82,-5.28),(-0.39,-6.16))" arrows="1" thickness="1"/>
+            <line endpoints="((-0.78,-5.28),(-2.21,-6.16))" arrows="1" thickness="1"/>
+            <line endpoints="((0.78,-5.28),(2.21,-6.16))" arrows="1" thickness="1"/>
+            <line endpoints="((1.82,-5.28),(0.39,-6.16))" arrows="1" thickness="1"/>
+            <line endpoints="((2.6,-5.28),(2.6,-6.16))" arrows="1" thickness="1"/>
+            <line endpoints="((-1.82,-6.88),(-0.39,-7.76))" arrows="1" thickness="1"/>
+            <line endpoints="((0,-6.88),(0,-7.76))" arrows="1" thickness="1"/>
+            <line endpoints="((1.82,-6.88),(0.39,-7.76))" arrows="1" thickness="1"/>
+            <line endpoints="((0,-8.48),(0,-9.36))" arrows="1" thickness="1"/>
+            <!-- each triple c with the value of I(V_c, V_c) beneath it -->
+            <label anchor="(0,0)" alignment="center"><m>(4,4,4)</m></label>
+            <label anchor="(0,-0.27)" alignment="center" scale="0.75"><m>1</m></label>
+            <label anchor="(-1.3,-1.6)" alignment="center"><m>(3,4,4)</m></label>
+            <label anchor="(-1.3,-1.87)" alignment="center" scale="0.75"><m>1</m></label>
+            <label anchor="(1.3,-1.6)" alignment="center"><m>(4,3,4)</m></label>
+            <label anchor="(1.3,-1.87)" alignment="center" scale="0.75"><m>1</m></label>
+            <label anchor="(-2.6,-3.2)" alignment="center"><m>(2,4,4)</m></label>
+            <label anchor="(-2.6,-3.47)" alignment="center" scale="0.75"><m>3</m></label>
+            <label anchor="(0,-3.2)" alignment="center"><m>(3,3,4)</m></label>
+            <label anchor="(0,-3.47)" alignment="center" scale="0.75"><m>q-1</m></label>
+            <label anchor="(2.6,-3.2)" alignment="center"><m>(4,2,4)</m></label>
+            <label anchor="(2.6,-3.47)" alignment="center" scale="0.75"><m>3</m></label>
+            <label anchor="(-2.6,-4.8)" alignment="center"><m>(2,3,4)</m></label>
+            <label anchor="(-2.6,-5.07)" alignment="center" scale="0.75"><m>1</m></label>
+            <label anchor="(0,-4.8)" alignment="center"><m>(3,3,3)</m></label>
+            <label anchor="(0,-5.07)" alignment="center" scale="0.75"><m>1</m></label>
+            <label anchor="(2.6,-4.8)" alignment="center"><m>(3,2,4)</m></label>
+            <label anchor="(2.6,-5.07)" alignment="center" scale="0.75"><m>1</m></label>
+            <label anchor="(-2.6,-6.4)" alignment="center"><m>(2,3,3)</m></label>
+            <label anchor="(-2.6,-6.67)" alignment="center" scale="0.75"><m>2</m></label>
+            <label anchor="(0,-6.4)" alignment="center"><m>(2,2,4)</m></label>
+            <label anchor="(0,-6.67)" alignment="center" scale="0.75"><m>1</m></label>
+            <label anchor="(2.6,-6.4)" alignment="center"><m>(3,2,3)</m></label>
+            <label anchor="(2.6,-6.67)" alignment="center" scale="0.75"><m>2</m></label>
+            <label anchor="(0,-8)" alignment="center"><m>(2,2,3)</m></label>
+            <label anchor="(0,-8.27)" alignment="center" scale="0.75"><m>1</m></label>
+            <label anchor="(0,-9.6)" alignment="center"><m>(2,2,2)</m></label>
+            <label anchor="(0,-9.87)" alignment="center" scale="0.75"><m>1</m></label>
+          </coordinates>
+        </diagram>
+      </prefigure>
+    </image>
+  </figure>
+
+  <table xml:id="tab-dims-M2-N2">
+    <title>Dimensions of <m>V_\vc</m> for <m>V_\chi</m> with <m>M = 2</m> and <m>N = 2</m>.</title>
+    <tabular top="major" bottom="major" left="major" right="major">
+      <col halign="left"/>
+      <col halign="left"/>
+      <row header="yes" bottom="minor">
+        <cell>Quotient</cell>
+        <cell>Dimension</cell>
+      </row>
+      <row>
+        <cell><m>V_{(4,4,4)}</m></cell>
+        <cell><m>q^7(q-1)^2\alpha</m></cell>
+      </row>
+      <row>
+        <cell><m>V_{(3,4,4)}, V_{(4,3,4)}</m></cell>
+        <cell><m>q^6(q-1)^2\alpha</m></cell>
+      </row>
+      <row>
+        <cell><m>V_{(3,3,4)}</m></cell>
+        <cell><m>q^4(q-1)^3\alpha</m></cell>
+      </row>
+      <row>
+        <cell><m>V_{(2,4,4)}, V_{(4,2,4)}</m></cell>
+        <cell><m>q^6(q-1)\alpha</m></cell>
+      </row>
+      <row>
+        <cell><m>V_{(2,3,4)}, V_{(3,3,3)}, V_{(3,2,4)}</m></cell>
+        <cell><m>q^4(q-1)^2\alpha</m></cell>
+      </row>
+      <row>
+        <cell><m>V_{(2,3,3)}, V_{(2,2,4)}, V_{(3,2,3)}</m></cell>
+        <cell><m>q^4(q-1)\alpha</m></cell>
+      </row>
+      <row>
+        <cell><m>V_{(2,2,3)}</m></cell>
+        <cell><m>q^3(q-1)\alpha</m></cell>
+      </row>
+      <row>
+        <cell><m>V_{(2,2,2)}</m></cell>
+        <cell><m>q^3\alpha</m></cell>
+      </row>
+    </tabular>
+  </table>
+
+  <example xml:id="ex-M1-N2">
+    <p>
+      Consider a character <m>\chi</m> for which <m>M = 1</m> and
+      <m>N = 2</m>. <xref ref="fig-M1-N2"/> describes a portion of the
+      restriction to <m>K</m> of <m>V_\chi</m>, namely, the
+      subrepresentations <m>U_\vc</m> for which
+      <m>\dim U_\vc \leq \alpha q^9</m>. In terms of triples, this implies
+      that we consider the elements <m>\vc \in \vT_\vm</m> for which
+      <m>c_1 + c_2 + c_3 \leq 9</m>. Again, the number of intertwining
+      operators between each pair of quotients is determined by
+      <xref ref="cor-intertwining-V"/>.
+    </p>
+
+    <p>
+      This example illustrates a phenomenon not present in
+      <xref ref="ex-M2-N2"/>. There are two pairs of isomorphic irreducible
+      representations: <m>V_{(1,3,4)} \simeq V_{(2,2,4)}</m> (indicated by
+      <m>\ast</m> in <xref ref="fig-M1-N2"/>) and one of the two inequivalent
+      irreducible summands of <m>V_{(1,4,4)}</m> is isomorphic to exactly
+      one of the irreducible summands of <m>V_{(2,3,4)}</m> (indicated by
+      <m>\dagger</m> in <xref ref="fig-M1-N2"/>). By
+      <xref ref="lem-c3-differ"/>, such pairs of isomorphic irreducible
+      summands, for distinct triples <m>\vc, \vd \in \vT_\vm</m>, can occur
+      only when <m>c_3 = d_3</m>.
+    </p>
+
+    <p>
+      The dimensions of the representations in <xref ref="fig-M1-N2"/> are
+      given in <xref ref="tab-dims-M1-N2"/>. We have again abbreviated
+      <m>\alpha = (q + 1)(q^2 + q + 1)</m>. We conjecture that
+      <m>V_{(2,3,4)}</m> in fact decomposes as a sum of <m>q - 2</m> distinct
+      irreducible summands, each of dimension equal to that of
+      <m>V_{(1,3,4)}</m>, <m>V_{(2,2,4)}</m>, and <m>V_{(3,2,3)}</m>. This
+      would be consistent with the remaining irreducible summand in
+      <m>V_{(1,4,4)}</m> having dimension equal to that of
+      <m>V_{(3,3,3)}</m> and <m>V_{(3,2,4)}</m>.
+    </p>
+  </example>
+
+  <figure xml:id="fig-M1-N2">
+    <caption>Reducibility of and equivalences between <m>V_\vc</m> for <m>V_\chi</m> with <m>M = 1</m> and <m>N = 2</m>.</caption>
+    <image width="55%">
+      <shortdescription>Hasse diagram of the triples with c1 + c2 + c3 at most 9, each marked with I(V_c, V_c).</shortdescription>
+      <prefigure xmlns="https://prefigure.org" label="fig-reducibility-M1-N2">
+        <diagram dimensions="(340,456)" margins="5">
+          <coordinates bbox="(-2.7,-6.95,2.7,0.3)">
+            <!-- arrows from each triple to its immediate descendants -->
+            <line endpoints="((-1.95,-0.48),(-1.95,-1.36))" arrows="1" thickness="1"/>
+            <line endpoints="((-1.04,-0.48),(-1.755,-1.36))" arrows="1" thickness="1"/>
+            <line endpoints="((-0.65,-0.48),(-0.65,-1.36))" arrows="1" thickness="1"/>
+            <line endpoints="((-0.26,-0.48),(0.455,-1.36))" arrows="1" thickness="1"/>
+            <line endpoints="((0.26,-0.48),(-0.455,-1.36))" arrows="1" thickness="1"/>
+            <line endpoints="((1.04,-0.48),(1.755,-1.36))" arrows="1" thickness="1"/>
+            <line endpoints="((1.56,-0.48),(0.845,-1.36))" arrows="1" thickness="1"/>
+            <line endpoints="((1.95,-0.48),(1.95,-1.36))" arrows="1" thickness="1"/>
+            <line endpoints="((-1.95,-2.08),(-1.95,-2.96))" arrows="1" thickness="1"/>
+            <line endpoints="((-1.04,-2.08),(-1.755,-2.96))" arrows="1" thickness="1"/>
+            <line endpoints="((-0.26,-2.08),(0.455,-2.96))" arrows="1" thickness="1"/>
+            <line endpoints="((0.65,-2.08),(0.65,-2.96))" arrows="1" thickness="1"/>
+            <line endpoints="((1.56,-2.08),(0.845,-2.96))" arrows="1" thickness="1"/>
+            <line endpoints="((-1.95,-3.68),(-1.95,-4.56))" arrows="1" thickness="1"/>
+            <line endpoints="((-0.13,-3.68),(-1.56,-4.56))" arrows="1" thickness="1"/>
+            <line endpoints="((0.65,-3.68),(0.65,-4.56))" arrows="1" thickness="1"/>
+            <line endpoints="((-1.56,-5.28),(-0.845,-6.16))" arrows="1" thickness="1"/>
+            <line endpoints="((0.26,-5.28),(-0.455,-6.16))" arrows="1" thickness="1"/>
+            <!-- each triple c with the value of I(V_c, V_c) beneath it -->
+            <label anchor="(-1.95,0)" alignment="center"><m>(1,4,4)</m></label>
+            <label anchor="(-1.95,-0.27)" alignment="center" scale="0.75"><m>2\;\dagger</m></label>
+            <label anchor="(-0.65,0)" alignment="center"><m>(2,3,4)</m></label>
+            <label anchor="(-0.65,-0.27)" alignment="center" scale="0.75"><m>q-2\;\dagger</m></label>
+            <label anchor="(0.65,0)" alignment="center"><m>(3,3,3)</m></label>
+            <label anchor="(0.65,-0.27)" alignment="center" scale="0.75"><m>1</m></label>
+            <label anchor="(1.95,0)" alignment="center"><m>(3,2,4)</m></label>
+            <label anchor="(1.95,-0.27)" alignment="center" scale="0.75"><m>1</m></label>
+            <label anchor="(-1.95,-1.6)" alignment="center"><m>(1,3,4)</m></label>
+            <label anchor="(-1.95,-1.87)" alignment="center" scale="0.75"><m>1\;\ast</m></label>
+            <label anchor="(-0.65,-1.6)" alignment="center"><m>(2,3,3)</m></label>
+            <label anchor="(-0.65,-1.87)" alignment="center" scale="0.75"><m>1</m></label>
+            <label anchor="(0.65,-1.6)" alignment="center"><m>(2,2,4)</m></label>
+            <label anchor="(0.65,-1.87)" alignment="center" scale="0.75"><m>1\;\ast</m></label>
+            <label anchor="(1.95,-1.6)" alignment="center"><m>(3,2,3)</m></label>
+            <label anchor="(1.95,-1.87)" alignment="center" scale="0.75"><m>2</m></label>
+            <label anchor="(-1.95,-3.2)" alignment="center"><m>(1,3,3)</m></label>
+            <label anchor="(-1.95,-3.47)" alignment="center" scale="0.75"><m>2</m></label>
+            <label anchor="(0.65,-3.2)" alignment="center"><m>(2,2,3)</m></label>
+            <label anchor="(0.65,-3.47)" alignment="center" scale="0.75"><m>1</m></label>
+            <label anchor="(-1.95,-4.8)" alignment="center"><m>(1,2,3)</m></label>
+            <label anchor="(-1.95,-5.07)" alignment="center" scale="0.75"><m>1</m></label>
+            <label anchor="(0.65,-4.8)" alignment="center"><m>(2,2,2)</m></label>
+            <label anchor="(0.65,-5.07)" alignment="center" scale="0.75"><m>1</m></label>
+            <label anchor="(-0.65,-6.4)" alignment="center"><m>(1,2,2)</m></label>
+            <label anchor="(-0.65,-6.67)" alignment="center" scale="0.75"><m>1</m></label>
+          </coordinates>
+        </diagram>
+      </prefigure>
+    </image>
+  </figure>
+
+  <table xml:id="tab-dims-M1-N2">
+    <title>Dimensions of <m>V_\vc</m> for <m>V_\chi</m> with <m>M = 1</m> and <m>N = 2</m>.</title>
+    <tabular top="major" bottom="major" left="major" right="major">
+      <col halign="left"/>
+      <col halign="left"/>
+      <row header="yes" bottom="minor">
+        <cell>Quotient</cell>
+        <cell>Dimension</cell>
+      </row>
+      <row>
+        <cell><m>V_{(1,4,4)}</m></cell>
+        <cell><m>q^5(q-1)\alpha</m></cell>
+      </row>
+      <row>
+        <cell><m>V_{(3,3,3)}, V_{(3,2,4)}</m></cell>
+        <cell><m>q^4(q-1)^2\alpha</m></cell>
+      </row>
+      <row>
+        <cell><m>V_{(2,3,4)}</m></cell>
+        <cell><m>q^4(q-1)(q-2)\alpha</m></cell>
+      </row>
+      <row>
+        <cell><m>V_{(1,3,4)}, V_{(2,2,4)}, V_{(3,2,3)}</m></cell>
+        <cell><m>q^4(q-1)\alpha</m></cell>
+      </row>
+      <row>
+        <cell><m>V_{(2,3,3)}</m></cell>
+        <cell><m>q^3(q-1)^2\alpha</m></cell>
+      </row>
+      <row>
+        <cell><m>V_{(1,3,3)}</m></cell>
+        <cell><m>q^3(q-1)\alpha</m></cell>
+      </row>
+      <row>
+        <cell><m>V_{(2,2,3)}</m></cell>
+        <cell><m>q^2(q-1)^2\alpha</m></cell>
+      </row>
+      <row>
+        <cell><m>V_{(1,2,3)}, V_{(2,2,2)}</m></cell>
+        <cell><m>q^2(q-1)\alpha</m></cell>
+      </row>
+      <row>
+        <cell><m>V_{(1,2,2)}</m></cell>
+        <cell><m>q^2\alpha</m></cell>
+      </row>
+    </tabular>
+  </table>
+</section>

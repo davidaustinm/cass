@@ -1,0 +1,510 @@
+<?xml version="1.0" encoding="utf-8"?>
+<section xml:id="sec-double-cosets">
+  <title>Determination of the Set of Double Cosets Supporting Intertwining Operators</title>
+
+  <p>
+    To understand the space of intertwining operators of the
+    finite-dimensional representations <m>U_\vc</m> given in
+    <xref ref="def-U-c"/>, we construct bases for the spaces
+    <m>\cH(\chi_\vc, \chi_\vd)</m>. That is, for any
+    <m>\vc, \vd \in \vT_\vm</m> we must identify among the double cosets
+    enumerated in <xref ref="prop-coset-reps"/> those which support
+    intertwining operators of <m>U_\vc</m> with <m>U_\vd</m>. Denote the
+    subset of these cosets by <m>\vS_{\vc,\vd} \subseteq \vR_{\vc,\vd}</m>,
+    and write
+    <m>\cI(U_\vc, U_\vd) = \dim \cH(\chi_\vc, \chi_\vd) = |\vS_{\vc,\vd}|</m>.
+    (Note that in the case that <m>\chi = \one</m>, which we continue to
+    exclude, <m>\vR_{\vc,\vd} = \vS_{\vc,\vd}</m> and there is nothing to
+    show.)
+  </p>
+
+  <p>
+    If <m>\va \in \vT^1</m>, then define
+    <m>\va^\op = (a_3 - a_2, a_3 - a_1, (a_3 - a_1) + (a_3 - a_2))</m>.
+  </p>
+
+  <theorem xml:id="thm-supporting-cosets">
+    <statement>
+      <p>
+        Let <m>\vc, \vd \in \vT_\vm</m>, with
+        <m>\vm = (M, N, N) \succ (0, 0, 0)</m> as before. Then a set of
+        representatives for double cosets in <m>C_\vc\backslash K/C_\vd</m>
+        supporting elements of <m>\cH(\chi_\vc, \chi_\vd)</m> is
+        <md>
+          \vS_{\vc,\vd} = \bigcup_{w \in W_{\vc,\vd}} \vS^w_{\vc,\vd},
+        </md>
+        where the subsets <m>\vS^w_{\vc,\vd} \subseteq \vR^w_{\vc,\vd}</m> are
+        defined as follows.
+        <ol marker="(i)">
+          <li>
+            <p>
+              <m>\vS^1_{\vc,\vd}</m> is the set of all <m>t_{\va,x}</m> with
+              <m>\va \in \vT_{\vc,\vd}</m> and
+              <m>x \in \vX^\va_{\vc,\vd}</m> such that one of the following
+              holds:
+              <ol marker="(1)">
+                <li>
+                  <p>
+                    <m>a_1 \geq M</m> and <m>a_2 \geq N</m>;
+                  </p>
+                </li>
+                <li>
+                  <p>
+                    <m>a_1 \lt M</m>, <m>a_2 \geq N</m>, and one of the following
+                    holds:
+                    <ol marker="(a)">
+                      <li>
+                        <p>
+                          <m>a_1 + a_2 \lt a_3</m> and
+                          <m>M \leq \min\{\vc - \va, \vd - \va, c_2 + a_1 - a_3,
+                    d_1 + a_2 - a_3\}</m>,
+                        </p>
+                      </li>
+                      <li>
+                        <p>
+                          <m>a_1 + a_2 \gt a_3</m> and
+                          <m>M \leq \min\{\vc - \va^\op, \vd - \va^\op\}</m>,
+                        </p>
+                      </li>
+                      <li>
+                        <p>
+                          <m>a_1 + a_2 = a_3</m> and
+                          <m>M \leq \min\{\vc - \va, \vd - \va\}</m> and
+                          <m>\val(x - 1) \leq \va(\vc, \vd)' - M</m>;
+                        </p>
+                      </li>
+                    </ol>
+                  </p>
+                </li>
+                <li>
+                  <p>
+                    <m>a_1 \geq N</m> and <m>a_2 \lt N</m> and the same conditions
+                    (a), (b), (c) with <m>M</m> replaced by <m>N</m>;
+                  </p>
+                </li>
+              </ol>
+            </p>
+          </li>
+          <li>
+            <p>
+              <m>\vS^{s_1}_{\vc,\vd}</m> is the set of all
+              <m>s_1^{(\alpha,\beta)}</m> such that
+              <md>
+                <mrow>N \leq \alpha &amp;\leq \min\{d_2, c_3\} - M,</mrow>
+                <mrow>N \leq \beta &amp;\leq \min\{c_2, d_3\} - M,</mrow>
+                <mrow>M - c_1 \leq \beta - \alpha &amp;\leq d_1 - M;</mrow>
+              </md>
+            </p>
+          </li>
+          <li>
+            <p>
+              <m>\vS^{s_2}_{\vc,\vd}</m> is the set of all
+              <m>s_2^{(\alpha,\beta)}</m> such that
+              <md>
+                <mrow>N \leq \alpha &amp;\leq \min\{d_1, c_3\} - N,</mrow>
+                <mrow>N \leq \beta &amp;\leq \min\{c_1, d_3\} - N,</mrow>
+                <mrow>N - c_2 \leq \beta - \alpha &amp;\leq d_2 - N;</mrow>
+              </md>
+            </p>
+          </li>
+          <li>
+            <p>
+              <m>\vS^w_{\vc,\vd} = \varnothing</m> for all other
+              <m>w \in W_{\vc,\vd}</m> and for any <m>w \notin W_{\vc,\vd}</m>.
+            </p>
+          </li>
+        </ol>
+      </p>
+    </statement>
+    <proof>
+      <p>
+        Let us first show that none of the cosets represented by elements of
+        <m>\vR^{s_1s_2}_{\vc,\vd} \cup \vR^{s_2s_1}_{\vc,\vd} \cup
+        \vR^{w_0}_{\vc,\vd}</m> can support intertwining operators. Choose an
+        element <m>b \in \cR^\times</m> such that <m>\chi_3(b) \neq 1</m>. Set
+        <m>g = \diag(b, 1, 1)</m> and <m>g' = \diag(1, 1, b)</m>. These are
+        elements of <m>C_\vc</m> and <m>C_\vd</m> for any
+        <m>\vc, \vd \in \vT_\vm</m>. One verifies that
+        <m>g s_1s_2^{(\alpha)} = s_1s_2^{(\alpha)} g'</m>,
+        <m>gw_0 = w_0g'</m>, and
+        <m>s_2s_1^{(\alpha)} g = g' s_2s_1^{(\alpha)}</m>, but that
+        <m>\chi(g) \neq \chi(g')</m>. Consequently none of these
+        representatives are in <m>\vS_{\vc,\vd}</m>.
+      </p>
+
+      <p>
+        From now on, let us adopt the notational convention that if
+        <m>g = (g_{ij}) \in C_\vc</m>, then
+        <m>g_{21} = \gamma_{21}\pi^{c_1}</m>,
+        <m>g_{32} = \gamma_{32}\pi^{c_2}</m>, and
+        <m>g_{31} = \gamma_{31}\pi^{c_3}</m>. So <m>g' \in C_\vd</m> would have
+        <m>g'_{21} = \gamma'_{21}\pi^{d_1}</m>, and so forth. Moreover, given a
+        coset representative <m>h \in \vR_{\vc,\vd}</m> and a pair of elements
+        <m>g \in C_\vc</m> and <m>g' \in C_\vd</m> such that
+        <m>gh = hg'</m>, we will call <m>(g, g')</m> a
+        <term>coset pair</term>.
+      </p>
+
+      <p>
+        Suppose now that <m>(g, g') \in C_\vc \times C_\vd</m> are a coset pair
+        for the representative <m>s_1^{(\alpha,\beta)}</m>. We determine
+        directly that the matrix coefficients of <m>g</m> and <m>g'</m>
+        satisfy
+        <md>
+          <mrow>g_{22} &amp;= g_{33} - g_{23}\pi^\beta
+            - \gamma'_{21}\pi^{d_1 + \alpha - \beta}
+            + \gamma_{32}\pi^{c_2 - \beta}
+            - \gamma'_{31}\pi^{d_3 - \beta},</mrow>
+          <mrow>g'_{22} &amp;= g_{33} - g_{23}\pi^\beta
+            - \gamma_{21}\pi^{c_1 + \beta - \alpha}
+            - \gamma'_{32}\pi^{d_2 - \alpha}
+            + \gamma_{31}\pi^{c_3 - \alpha},</mrow>
+          <mrow>g'_{33} &amp;= g_{33} - g_{23}\pi^\beta - g'_{23}\pi^\alpha,</mrow>
+        </md>
+        with the remaining coefficients given by
+        <md>
+          <mrow>g_{11} &amp;= g'_{22} - g'_{23}\pi^\alpha, &amp;
+            g'_{11} &amp;= g_{22} + g_{23}\pi^\beta,</mrow>
+          <mrow>g_{12} &amp;= \gamma'_{21}\pi^{d_1} - g'_{23}\pi^\beta, &amp;
+            g'_{12} &amp;= g_{23}\pi^\alpha + \gamma_{21}\pi^{c_1},</mrow>
+          <mrow>g_{13} &amp;= g'_{23}, &amp; g'_{13} &amp;= g_{23}.</mrow>
+        </md>
+        This allows us to compare
+        <md>
+          \chi_\vc(g) = \chi_2(g_{22})\chi_3(g_{33})
+          = \chi_2(g_{33} - g_{23}\pi^\beta
+          - \gamma'_{21}\pi^{d_1 + \alpha - \beta}
+          + \gamma_{32}\pi^{c_2 - \beta}
+          - \gamma'_{31}\pi^{d_3 - \beta})\chi_3(g_{33})
+        </md>
+        with
+        <md>
+          <mrow>\chi_\vd(g') &amp;= \chi_2(g'_{22})\chi_3(g'_{33})</mrow>
+          <mrow>&amp;= \chi_2(g_{33} - g_{23}\pi^\beta
+            - \gamma_{21}\pi^{c_1 + \beta - \alpha}
+            - \gamma'_{32}\pi^{d_2 - \alpha}
+            + \gamma_{31}\pi^{c_3 - \alpha}) \cdot</mrow>
+          <mrow>&amp;\qquad \chi_3(g_{33} - g_{23}\pi^\beta - g'_{23}\pi^\alpha).</mrow>
+        </md>
+      </p>
+
+      <p>
+        It follows that whenever
+        <m>M \leq \min\{c_1 - \alpha + \beta, d_1 + \alpha - \beta,
+        c_2 - \beta, d_2 - \alpha, c_3 - \alpha, d_3 - \beta\}</m> and
+        <m>N \leq \min\{\alpha, \beta\}</m>, then
+        <m>\chi_\vc(g) = \chi_\vd(g')</m>, and so
+        <m>s_1^{(\alpha,\beta)} \in \vS_{\vc,\vd}</m>. Conversely, when these
+        inequalities are not satisfied, and additionally
+        <m>\alpha, \beta \geq 1</m>, then we can use the relations above to
+        construct a coset pair <m>(g, g')</m> on which the characters do not
+        agree. This proves part (ii); the proof of part (iii) is analogous and
+        is omitted.
+      </p>
+
+      <p>
+        To prove part (i) of the theorem, suppose
+        <m>t_{\va,x} \in \vR^1_{\vc,\vd}</m> and let
+        <m>(g, g') \in C_\vc \times C_\vd</m> be a coset pair such that
+        <m>gt_{\va,x} = t_{\va,x}g'</m>. To simplify notation, set
+        <m>r_x = \pi^{a_1 + a_2} - x\pi^{a_3}</m>. One calculates directly that
+        the matrix coefficients of <m>g</m> and <m>g'</m> satisfy the relation
+        <md xml:id="eq-coset-relation" number="yes">
+          \begin{aligned}
+          (g_{12}\pi^{a_1} + g_{13}\pi^{a_1 + a_2} - g_{23}\pi^{a_2})xr_x
+          = &amp;-\gamma_{21}x\pi^{c_1 + a_2}
+            - \gamma'_{21}r_x\pi^{d_1 + a_2 - a_3}\\
+          &amp;+ \gamma_{32}r_x\pi^{a_1 + c_2 - a_3}
+            + \gamma'_{32}x\pi^{a_1 + d_2}\\
+          &amp;+ \gamma_{31}\pi^{c_3 - a_3 + a_1 + a_2}
+            - \gamma'_{31}\pi^{d_3 - a_3 + a_1 + a_2},
+          \end{aligned}
+        </md>
+        and all other matrix coefficients are determined by the equations
+        <md>
+          <mrow>g'_{11} &amp;= g_{22} + g_{23}x\pi^{a_3 - a_1}
+            + \gamma_{21}\pi^{c_1 - a_1} - \gamma'_{21}\pi^{d_1 - a_1},</mrow>
+          <mrow>g_{11} &amp;= g'_{11} - g_{12}\pi^{a_1} - g_{13}x\pi^{a_3},</mrow>
+          <mrow>g'_{22} &amp;= g_{22} - g_{12}\pi^{a_1} - g_{13}\pi^{a_1 + a_2}
+            + g_{23}\pi^{a_2},</mrow>
+          <mrow>g'_{33} &amp;= g_{22} - g_{12}r_x\pi^{-a_2}
+            - \gamma_{32}\pi^{c_2 - a_2} + \gamma'_{32}\pi^{d_2 - a_2},</mrow>
+          <mrow>g_{33} &amp;= g'_{33} - g_{13}r_x + g_{23}\pi^{a_2},</mrow>
+        </md>
+        together with <m>g'_{12} = g_{12} + g_{13}\pi^{a_2}</m>,
+        <m>g'_{13} = g_{13}</m> and <m>g'_{23} = g_{23} - g_{13}\pi^{a_1}</m>.
+        Note that in this case, as opposed to the one for
+        <m>s_1^{(\alpha,\beta)}</m> above, although any solution (with
+        coefficients in <m>\cR</m>) of <xref ref="eq-coset-relation"/> gives a
+        pair of matrices <m>(g, g')</m> satisfying the relation
+        <m>gt_{\va,x} = t_{\va,x}g'</m>, it must be additionally verified that
+        <m>g</m> and <m>g'</m> are invertible in <m>K</m>.
+      </p>
+
+      <p>
+        Now, given a coset pair <m>(g, g')</m>, we have
+        <md xml:id="eq-chi-c" number="yes">
+          \chi_\vc(g) = \chi_2(g_{22})\chi_3(g_{33})
+          = \chi_2(g_{22})\chi_3(g'_{33} - g_{13}r_x + g_{23}\pi^{a_2}),
+        </md>
+        while
+        <md xml:id="eq-chi-d" number="yes">
+          \chi_\vd(g') = \chi_2(g_{22} - g_{12}\pi^{a_1}
+          - g_{13}\pi^{a_1 + a_2} + g_{23}\pi^{a_2})\chi_3(g'_{33}).
+        </md>
+        Hence these characters agree whenever <m>a_1 \geq M</m> and
+        <m>a_2 \geq N</m>, proving part (i)(1).
+      </p>
+
+      <p>
+        Now suppose <m>a_1</m> and <m>a_2</m> are both less than <m>N</m>.
+        Choose a pair <m>(g_{12}, g_{23}) \in \cR \times \cR</m> of minimum
+        valuation satisfying <m>g_{23}\pi^{a_2} = g_{12}\pi^{a_1}</m>. Set
+        <md>
+          g_{13} = \gamma_{21} = \gamma'_{21} = \gamma_{31} = \gamma'_{31}
+          = \gamma_{32} = \gamma'_{32} = 0
+        </md>
+        and set <m>g_{22} = 1</m>. These are easily seen to define a coset pair
+        <m>(g, g') \in C_\vc \times C_\vd</m>. Since
+        <m>\val(g_{12}\pi^{a_1}) = \val(g_{23}\pi^{a_2}) = \max\{a_1, a_2\}
+        \lt N = \cond(\chi_3)</m>, we have
+        <m>\chi_\vc(g) \neq \chi_\vd(g')</m> and it follows that
+        <m>t_{\va,x} \notin \vS^1_{\vc,\vd}</m>.
+      </p>
+
+      <p>
+        There are exactly two cases left to consider: when <m>a_1 \lt M</m>
+        and <m>a_2 \geq N</m>, or when <m>a_1 \geq N</m> and
+        <m>a_2 \lt N</m>. Comparing <xref ref="eq-chi-c"/> and
+        <xref ref="eq-chi-d"/>, and noting that
+        <m>\max\{a_1, a_2\} \leq \min\{a_3, \val(r_x)\}</m>, we deduce the
+        following.
+        <ol marker="(A)">
+          <li>
+            <p>
+              If <m>a_1 \lt M</m> and <m>a_2 \geq N</m>, then
+              <m>t_{\va,x} \in \vS^1_{\vc,\vd}</m> if and only if
+              <m>\val(g_{12}\pi^{a_1}) \geq M</m> for all coset pairs
+              <m>(g, g')</m>.
+            </p>
+          </li>
+          <li>
+            <p>
+              If <m>a_1 \geq N</m> and <m>a_2 \lt N</m>, then
+              <m>t_{\va,x} \in \vS^1_{\vc,\vd}</m> if and only if
+              <m>\val(g_{23}\pi^{a_2}) \geq N</m> for all coset pairs
+              <m>(g, g')</m>.
+            </p>
+          </li>
+        </ol>
+      </p>
+
+      <p>
+        Consider case (A), that is, assume that <m>a_1 \lt M</m> and
+        <m>a_2 \geq N</m>. If <m>\val(g_{12}\pi^{a_1}) \geq a_2 \geq N</m>,
+        then we are done; otherwise, the term with least valuation on the
+        left-hand side of <xref ref="eq-coset-relation"/> is
+        <m>g_{12}\pi^{a_1}xr_x</m>. Comparing with the right-hand side, we
+        deduce <m>\val(g_{12}\pi^{a_1}) + \val(r_x) \geq \alpha</m> where
+        <md>
+          <mrow>\alpha = \min\bigl\{&amp;c_1 + a_2, d_1 + a_2 - a_3 + \val(r_x),
+            a_1 + c_2 - a_3 + \val(r_x), a_1 + d_2,</mrow>
+          <mrow>&amp;c_3 - a_3 + a_1 + a_2, d_3 - a_3 + a_1 + a_2\bigr\}.</mrow>
+        </md>
+        It follows that if <m>\alpha \geq M + \val(r_x)</m>, then
+        <m>t_{\va,x} \in \vS_{\vc,\vd}</m> by (A) above. Restating this
+        condition in the three cases <m>a_1 + a_2 \lt a_3</m>,
+        <m>a_1 + a_2 \gt a_3</m>, and <m>a_1 + a_2 = a_3</m> yields the
+        conditions described in part (i)(2)(a,b,c) of the theorem.
+      </p>
+
+      <p>
+        Conversely, suppose <m>\alpha \lt M + \val(r_x)</m> and set
+        <m>g_{13} = g_{23} = 0</m>. Choose a term of least possible valuation
+        on the right-hand side of <xref ref="eq-coset-relation"/>; set its
+        coefficient (either <m>\gamma_{ij}</m> or <m>\gamma'_{ij}</m>, for some
+        <m>i \gt j</m>) to be <m>\pi^{a_1 - \alpha}</m> if
+        <m>\alpha \lt a_1 + \val(r_x)</m> and <m>1</m> otherwise. Then set the
+        remaining coefficients of the right-hand side of
+        <xref ref="eq-coset-relation"/> equal to zero and solve for
+        <m>g_{12}</m>, which is now necessarily in <m>\cR^\times</m>. Take
+        <m>g_{22} = 1</m> and solve for the remaining coefficients. This
+        results in a coset pair <m>(g, g') \in C_\vc \times C_\vd</m> such that
+        <m>\val(g_{12}\pi^{a_1}) \lt M</m>, so by (A) we conclude
+        <m>t_{\va,x} \notin \vS_{\vc,\vd}</m>, as required.
+      </p>
+
+      <p>
+        A similar argument establishes condition (i)(3) of the Theorem,
+        following case (B) above.
+      </p>
+    </proof>
+  </theorem>
+
+  <p>
+    Let us conclude this section by deriving some consequences of
+    <xref ref="thm-supporting-cosets"/>. The first, which is immediate, is a
+    convenient restatement of the theorem in a special case. Note that when
+    <m>\vc = \vd = (n, n, n)</m>, we have simply
+    <md>
+      \va(\vc, \vd) = \min\{a_1, a_2, a_3 - a_1, a_3 - a_2, n - a_3\}
+      \quad\text{and}\quad \va(\vc, \vd)' = n - a_3.
+    </md>
+  </p>
+
+  <corollary xml:id="cor-self-intertwining-n">
+    <statement>
+      <p>
+        Set <m>\vc = (n, n, n)</m> for <m>n \geq N</m>. The space of
+        intertwining operators of <m>U_\vc = V_\chi^{K_n}</m> with itself has
+        a basis parametrized by
+        <m>\vS_n = \bigcup_{w \in W} \vS^w_n</m>, where
+        <ol marker="(i)">
+          <li>
+            <p>
+              <m>\vS^1_n</m> is the set of all <m>t_{\va,x}</m> such that
+              <m>1 \leq a_1, a_2 \leq a_3 \leq n</m>,
+              <m>x \in \vX^\va_{\vc,\vc}</m> and one of conditions (a), (b), or
+              (c) is met:
+              <ol marker="(1)">
+                <li>
+                  <p>
+                    <m>\va \succeq \vm</m>; or
+                  </p>
+                </li>
+                <li>
+                  <p>
+                    <m>a_1 \lt M</m> and <m>a_2 \geq N</m> and:
+                    <ol marker="(a)">
+                      <li>
+                        <p>
+                          <m>a_1 + a_2 \lt a_3 \leq n - M</m>, or
+                        </p>
+                      </li>
+                      <li>
+                        <p>
+                          <m>a_1 + a_2 \gt a_3</m> and
+                          <m>a_1 + a_2 \geq M - n + 2a_3</m>, or
+                        </p>
+                      </li>
+                      <li>
+                        <p>
+                          <m>a_1 + a_2 = a_3 \leq n - M</m> and
+                          <m>\val(r_x) \leq n - M</m>; or
+                        </p>
+                      </li>
+                    </ol>
+                  </p>
+                </li>
+                <li>
+                  <p>
+                    <m>a_1 \geq N</m>, <m>a_2 \lt N</m> and the same conditions
+                    (a), (b), (c), with <m>M</m> replaced by <m>N</m>, are
+                    satisfied;
+                  </p>
+                </li>
+              </ol>
+            </p>
+          </li>
+          <li>
+            <p>
+              <m>\vS^{s_1}_n = \{s_1^{(\alpha,\beta)} \mid
+            N \leq \alpha, \beta \leq n - M\}</m>;
+            </p>
+          </li>
+          <li>
+            <p>
+              <m>\vS^{s_2}_n = \{s_2^{(\alpha,\beta)} \mid
+            N \leq \alpha, \beta \leq n - N\}</m>;
+            </p>
+          </li>
+          <li>
+            <p>
+              <m>\vS^{s_1s_2}_n = \vS^{s_2s_1}_n = \vS^{w_0}_n = \varnothing</m>.
+            </p>
+          </li>
+        </ol>
+      </p>
+    </statement>
+  </corollary>
+
+  <p>
+    Our second corollary will be relevant for the purposes of calculating
+    <m>\cI(V_\vc, V_\vd)</m> in <xref ref="sec-irreducibility"/>.
+  </p>
+
+  <corollary xml:id="cor-monotone">
+    <statement>
+      <p>
+        Suppose that <m>\vc, \vd, \vc', \vd' \in \vT_\vm</m> with
+        <m>\vc \preceq \vc'</m> and <m>\vd \preceq \vd'</m>. Then
+        <m>\vS_{\vc,\vd} \subseteq \vS_{\vc',\vd'}</m>.
+      </p>
+    </statement>
+    <proof>
+      <p>
+        Recall that we have identified elements of <m>\vX^\va_{\vc,\vd}</m>
+        with a set of representatives in <m>\cR^\times</m> in such a way that
+        if <m>\va(\vc, \vd) \leq \va(\vc', \vd')</m> and
+        <m>\va(\vc, \vd)' \leq \va(\vc', \vd')'</m>, then
+        <m>\vX^\va_{\vc,\vd} \subseteq \vX^\va_{\vc',\vd'}</m>. It now easily
+        follows that <m>\vR_{\vc,\vd} \subseteq \vR_{\vc',\vd'}</m>.
+        Furthermore, it is clear that the list of constraints on elements of
+        <m>\vS</m> in <xref ref="thm-supporting-cosets"/> can only become less
+        constrictive as <m>\vc</m> or <m>\vd</m> increases.
+      </p>
+    </proof>
+  </corollary>
+
+  <p>
+    In particular, it makes sense to ask, for a given distinguished double
+    coset representative <m>g \in \bigcup_{\vc,\vd} \vR_{\vc,\vd}</m>,
+    whether there exist <m>\vc, \vd \in \vT_\vm</m> for which
+    <m>g \in \vS_{\vc,\vd}</m>.
+  </p>
+
+  <theorem xml:id="thm-self-intertwining">
+    <statement>
+      <p>
+        The double cosets which support self-intertwining operators of
+        <m>U_\vc</m> for some <m>\vc \in \vT_\vm</m>, are represented by
+        <m>\vS = \vS_{\vc,\vd} = \bigcup_{w \in W} \vS^w</m>, where
+        <ol marker="(i)">
+          <li>
+            <p>
+              <m>\vS^1 = \{t_{\va,x} \mid a_3 \geq \max\{a_1, a_2\} \geq N,
+            x \in \cR^\times\}</m>;
+            </p>
+          </li>
+          <li>
+            <p>
+              <m>\vS^{s_1} = \{s_1^{(\alpha,\beta)} \mid \alpha, \beta \geq N\}</m>;
+            </p>
+          </li>
+          <li>
+            <p>
+              <m>\vS^{s_2} = \{s_2^{(\alpha,\beta)} \mid \alpha, \beta \geq N\}</m>;
+            </p>
+          </li>
+          <li>
+            <p>
+              <m>\vS^{s_1s_2} = \vS^{s_2s_1} = \vS^{w_0} = \varnothing</m>.
+            </p>
+          </li>
+        </ol>
+      </p>
+      <p>
+        Moreover, up to identifying <m>t_{\va,x}</m> and <m>t_{\va,y}</m>
+        whenever <m>x</m> and <m>y</m> have the same image in
+        <m>\vX^\va_{\vc,\vd}</m> for <m>\vc</m>, <m>\vd</m> sufficiently
+        large, these elements all represent distinct cosets.
+      </p>
+    </statement>
+    <proof>
+      <p>
+        This follows from <xref ref="cor-self-intertwining-n"/> by allowing
+        <m>n</m> to grow without bound.
+      </p>
+    </proof>
+  </theorem>
+</section>

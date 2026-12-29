@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="utf-8"?>
+<section xml:id="sec-notation">
+  <title>Notation and Background</title>
+
+  <introduction>
+    <p>
+      Let <m>\kk</m> be a local non-archimedean field of residual
+      characteristic <m>p</m>. Let <m>q</m> denote the number of elements in
+      the residue field of <m>\kk</m>. We assume throughout that
+      <m>p \gt 2</m> and <m>q \gt 3</m>. Denote the integer ring of
+      <m>\kk</m> by <m>\cR</m> and the maximal ideal of <m>\cR</m> by
+      <m>\cP</m>. Choose a uniformizer <m>\pi</m> and normalize the discrete
+      valuation on <m>\kk</m> so that <m>\val(\pi) = 1</m>. Define
+      <m>\cU^0 = \cR^\times</m> and <m>\cU^i = 1 + \cP^i</m> for
+      <m>i \gt 0</m>.
+    </p>
+
+    <p>
+      Let <m>G = \GL(3, \kk)</m> and let <m>K = \GL(3, \cR)</m>. Write
+      <m>T_G</m> for the diagonal torus in <m>G</m> and <m>B_G</m> for the
+      upper triangular Borel subgroup. Write <m>T = T_G \cap K</m> and
+      <m>B = B_G \cap K</m> for their intersections with <m>K</m>.
+    </p>
+  </introduction>
+
+  <subsection xml:id="subsec-principal-series-posets">
+    <title>Principal Series and Posets</title>
+
+    <p>
+      Let <m>\chi_G</m> be a character, not necessarily unitary, of the torus
+      <m>T_G</m> and extend it trivially over the subgroup <m>B_G</m>. Then
+      the (normalized) induced representation
+      <m>\phi_G = \Ind_{B_G}^G \chi_G</m> is a principal series
+      representation of <m>G</m>. We consider its restriction to <m>K</m>.
+      Writing <m>\chi = \chi_G|_T</m> and <m>\phi = \phi_G|_K</m>, we have
+      that <m>\phi = \Ind_B^K \chi</m>, since <m>K</m> is a good maximal
+      compact subgroup. The principal series representation is called
+      <term>ramified</term> if <m>\chi \neq \one</m>. The unramified case
+      was considered in <xref ref="bib-CN"/>.
+    </p>
+
+    <p>
+      Given a ramified character <m>\chi_G</m> of <m>T_G</m>, we may write
+      it as <m>\chi_G = (\chi_1, \chi_2, \chi_3)</m> for characters
+      <m>\chi_i \colon \kk^\times \to \C^\times</m>. Recall that the
+      <term>conductor</term> of a character <m>\chi_i</m> of
+      <m>\kk^\times</m> is the least <m>m \geq 0</m> such that
+      <m>\cU^m \subseteq \ker(\chi_i)</m>; thus we make the convention that
+      <m>\cond(\chi_i) = 0</m> if and only if
+      <m>\chi_i|_{\cR^\times} = \one</m>.
+    </p>
+
+    <p>
+      The use of normalized induction implies that
+      <m>\Ind_{B_G}^G \chi \simeq \Ind_{B_G}^G \chi^w</m> for any <m>w</m>
+      in the Weyl group of <m>G</m>, so we may reorder the characters
+      <m>\chi_i</m> in a convenient way. Moreover, if <m>\psi</m> is a
+      character of <m>\kk^\times</m> and
+      <m>\psi \cdot \chi = (\psi\chi_1, \psi\chi_2, \psi\chi_3)</m>, then
+      <md>
+        \Ind_{B_G}^G \psi \cdot \chi = (\psi \circ \det) \Ind_{B_G}^G \chi.
+      </md>
+      It follows that we may assume that <m>\chi_1 = \one</m> and that
+      <md>
+        0 \leq M = \cond(\chi_2) \leq \cond(\chi_3) = N.
+      </md>
+      Then <m>\cond(\chi_1\chi_2^{-1}) = M</m> and we may furthermore assume
+      that <m>\cond(\chi_2\chi_3^{-1}) = \cond(\chi_1\chi_3^{-1}) = N</m>.
+      Define <m>\vm = (M, N, N)</m>. We will assume throughout that
+      <m>\chi \neq \one</m>, so in particular <m>\chi_3 \neq \one</m> and
+      <m>N \gt 0</m>.
+    </p>
+
+    <p>
+      Let
+      <m>\vT = \{\vc = (c_1, c_2, c_3) \in \Z^3 \mid
+      0 \leq c_1, c_2 \leq c_3 \leq c_1 + c_2\}</m> and note that
+      <m>\vm = (M, N, N) \in \vT</m>. Then <m>\vT</m> is a poset with
+      <m>\vc \preceq \vd</m> if <m>c_i \leq d_i</m> for all <m>i</m>. Define
+      the subposet <m>\vT_\vm = \{\vc \in \vT \mid \vc \succeq \vm\}</m>.
+      Then for any <m>\vc, \vd \in \vT_\vm</m>, their greatest common
+      descendant <m>\gcd\{\vc, \vd\}</m> exists and is unique. It is defined
+      as the maximal element of the set
+      <m>\{\ve \in \vT_\vm \mid \ve \preceq \vc, \vd\}</m> and is given
+      explicitly by <m>e_i = \min\{c_i, d_i\}</m> for <m>i = 1, 2</m> and
+      <m>e_3 = \min\{c_3, d_3, e_1 + e_2\}</m>. For example, if
+      <m>\vc = (1, 3, 4)</m> and <m>\vd = (2, 2, 4)</m>, then
+      <m>\gcd\{\vc, \vd\} = (1, 2, 3) \neq \min\{\vc, \vd\}</m>.
+    </p>
+
+    <p>
+      Given <m>\vc \in \vT</m>, we define a subgroup <m>C_\vc</m> by
+      <md>
+        C_\vc =
+        \begin{bmatrix}
+          \cR &amp; \cR &amp; \cR \\
+          \cP^{c_1} &amp; \cR &amp; \cR \\
+          \cP^{c_3} &amp; \cP^{c_2} &amp; \cR
+        \end{bmatrix} \cap K.
+      </md>
+      Then <m>C_\vc \subseteq C_\vd</m> if and only if
+      <m>\vc \succeq \vd</m>.
+    </p>
+
+    <p>
+      Let <m>K_n</m> denote the <m>n</m>-th principal congruence subgroup of
+      <m>K</m>, that is, the normal subgroup of <m>K</m> consisting of all
+      those matrices which are equivalent to the identity matrix modulo
+      <m>\cP^n</m>. Then for all <m>\vc \in \vT</m> we have
+      <m>C_\vc \supset K_{c_3}</m>.
+    </p>
+
+    <paragraphs xml:id="par-subrepresentations">
+      <title>Subrepresentations</title>
+
+      <p>
+        Let <m>\chi</m> be the restriction to <m>T</m> of a character of
+        <m>T_G</m>, with the above conventions. Then, in particular,
+        <m>\chi_1 = \one</m>. If <m>\vc \in \vT_\vm</m>, then we can extend
+        <m>\chi</m> to a character of <m>C_\vc</m>, denoted <m>\chi_\vc</m> or
+        simply <m>\chi</m> if there is no possibility of confusion. Namely,
+        given <m>g = (g_{ij}) \in C_\vc</m>, we define
+        <m>\chi_\vc(g) = \chi_2(g_{22})\chi_3(g_{33})</m>. One verifies
+        directly that this is multiplicative exactly when <m>c_1 \geq M</m>
+        and <m>c_2, c_3 \geq N</m>.
+      </p>
+
+      <definition xml:id="def-U-c">
+        <statement>
+          <p>
+            For each <m>\vc \in \vT_\vm</m>, set
+            <m>U_\vc = \Ind_{C_\vc}^K \chi_\vc</m>.
+          </p>
+        </statement>
+      </definition>
+
+      <p>
+        We have from <xref ref="bib-CN"/> that
+        <m>\dim U_\vc = (q + 1)(q^2 + q + 1)q^{c_1 + c_2 + c_3 - 3}</m> if
+        <m>c_1c_2 \gt 0</m> and
+        <m>\dim U_\vc = (q^2 + q + 1)q^{2(c_1 + c_2 - 1)}</m> if exactly one
+        of <m>c_1</m> or <m>c_2</m> is zero. The representation
+        <m>U_\vc</m> is naturally a subrepresentation of <m>\phi</m>. In
+        fact, it is contained in the subspace of <m>K_{c_3}</m>-fixed vectors
+        of <m>\phi</m>, a space which itself can be identified with
+        <m>U_\vd</m>, where <m>\vd = (c_3, c_3, c_3)</m>. Consequently, one
+        may also view <m>U_\vc</m> as a representation of the finite group
+        <m>K/K_{c_3}</m>.
+      </p>
+
+      <p>
+        Note that <m>U_\vd \subseteq U_\vc</m> if and only if
+        <m>\vd \preceq \vc</m>. In fact, we can say slightly more.
+      </p>
+
+      <lemma xml:id="lem-intersection">
+        <statement>
+          <p>
+            Let <m>\vc, \vd \in \vT_\vm</m> and set
+            <m>\ve = \gcd\{\vc, \vd\}</m>. Then
+            <m>U_\vc \cap U_\vd = U_\ve</m>.
+          </p>
+        </statement>
+        <proof>
+          <p>
+            Since <m>\ve \preceq \vc, \vd</m>, we immediately have
+            <m>U_\ve \subset U_\vc \cap U_\vd</m>. The opposite inclusion
+            follows because <m>C_\ve</m> is the subgroup generated by
+            <m>C_\vc</m> and <m>C_\vd</m>.
+          </p>
+        </proof>
+      </lemma>
+
+      <p>
+        Now consider the quotient
+        <md>
+          V_\vc = U_\vc \Big/ \sum_{\vd \in \vT_\vm, \vd \prec \vc} U_\vd.
+        </md>
+        This quotient can be identified with a summand of <m>\phi</m>. These
+        summands are the building blocks of the decomposition of <m>\phi</m>
+        that we wish to study, so let us refine our description of
+        <m>V_\vc</m>.
+      </p>
+
+      <p>
+        Let <m>\vc \in \vT_\vm</m>. If <m>c_1c_2 \neq 0</m>, define for each
+        <m>i \in \{1, 2, 3\}</m> the triple
+        <md>
+          \vc_{\{i\}} = (c_1 - \delta_{i1}, c_2 - \delta_{i2}, c_3 - \delta_{i3})
+          \in \Z^3.
+        </md>
+        If <m>c_1 = 0</m>, then only consider
+        <m>\vc_{\{3\}} = (0, c_2 - 1, c_2 - 1)</m> and if <m>c_2 = 0</m>,
+        then only consider <m>\vc_{\{3\}} = (c_1 - 1, 0, c_1 - 1)</m>. Set
+        <m>\cS_\vc = \{i \mid \vc_{\{i\}} \in \vT_\vm\}</m>. Then for all
+        <m>\vd \prec \vc</m> such that <m>\vd \in \vT_\vm</m>, there is some
+        <m>i \in \cS_\vc</m> such that <m>\vd \preceq \vc_{\{i\}}</m>.
+      </p>
+
+      <p>
+        Further, let <m>\vc_\varnothing = \vc</m> and for each non-empty
+        <m>I \subseteq \cS_\vc</m> set
+        <m>\vc_I = \gcd\{\vc_{\{i\}} \mid i \in I\}</m>. Thus
+        <m>\cS_\vc</m> defines a poset
+        <m>\{U_{\vc_I} \mid I \subseteq \cS_\vc\}</m> of subrepresentations of
+        <m>U_\vc</m> with the property that, for all <m>\vd \in \vT_\vm</m>
+        such that <m>U_\vd \subseteq U_\vc</m>, if
+        <m>U_\vd \neq U_{\vc_I}</m> for any <m>I \subseteq \cS_\vc</m>, then
+        <m>U_\vd \subsetneq U_{\vc_{\cS_\vc}}</m>. The argument of
+        <xref ref="bib-CN" detail="Proposition 3.3"/> therefore applies to
+        give the following result in the Grothendieck group of <m>K</m>.
+      </p>
+
+      <theorem xml:id="thm-grothendieck">
+        <statement>
+          <p>
+            For any <m>\vc \in \vT_\vm</m> we have
+            <md>
+              [V_\vc] = \sum_{I \subseteq \cS_\vc} (-1)^{|I|} [U_{\vc_I}],
+            </md>
+            where <m>[V]</m> denotes the equivalence class of <m>V</m> in the
+            Grothendieck group of <m>K</m>.
+          </p>
+        </statement>
+      </theorem>
+
+      <p>
+        Since the <m>U_\vc</m> are essentially induced representations of
+        finite groups, the dimension <m>\cI(U_\vc, U_\vd)</m> of the space of
+        intertwining operators between <m>U_\vc</m> and <m>U_\vd</m> is equal
+        to <m>\dim \cH(\chi_\vc, \chi_\vd)</m>, where
+        <md>
+          \cH(\chi_\vc, \chi_\vd) = \{f \colon K \to \C \mid
+          f(gkg') = \chi_\vc(g)f(k)\chi_\vd(g') \quad
+          \forall g \in C_\vc, g' \in C_\vd\}.
+        </md>
+        As an immediate corollary of the above theorem we therefore have an
+        effective means of determining the number of intertwining operators
+        between the various quotients <m>V_\vc</m>.
+      </p>
+
+      <corollary xml:id="cor-intertwining-V">
+        <statement>
+          <p>
+            Let <m>\vc, \vd \in \vT_\vm</m>. Then the dimension of the space of
+            intertwining operators between <m>V_\vc</m> and <m>V_\vd</m> is
+            <md>
+              \cI(V_\vc, V_\vd) =
+              \sum_{\substack{I \subseteq \cS_\vc \\ J \subseteq \cS_\vd}}
+              (-1)^{|I| + |J|} \, \cI(U_{\vc_I}, U_{\vd_J}).
+            </md>
+          </p>
+        </statement>
+      </corollary>
+    </paragraphs>
+  </subsection>
+
+  <subsection xml:id="subsec-double-coset-reps">
+    <title>Distinguished Double Coset Representatives of <m>C_\vc\backslash K/C_\vd</m></title>
+
+    <p>
+      We recall the parametrization of representatives for the double coset
+      space <m>C_\vc\backslash K/C_\vd</m> as given in <xref ref="bib-CN"/>.
+    </p>
+
+    <p>
+      Let
+      <m>\vT^1 = \{\va = (a_1, a_2, a_3) \in \Z^3 \mid 1 \leq a_1, a_2 \leq a_3\}</m>.
+      Given <m>\vc \in \vT</m>, define
+      <m>\underline{\vc} \in \vT \cap \vT^1</m> by
+      <m>\underline{c}_i = \max\{c_i, 1\}</m> for each <m>i</m>.
+    </p>
+
+    <definition xml:id="def-T-cd">
+      <statement>
+        <p>
+          For any <m>\vc, \vd \in \vT</m>, set
+          <md>
+            \vT_{\vc,\vd} = \bigl\{\va \in \vT^1 \mid
+            \va \preceq \underline{\vc}, \va \preceq \underline{\vd}
+            \text{ and } a_3 \leq \min\{a_1 + \underline{c}_2,
+            \underline{d}_1 + a_2\}\bigr\}
+          </md>
+          with the following exceptions:
+          <md>
+            \vT_{\vc,\vd} =
+            \begin{cases}
+              \{(1, 1, 1)\} &amp; \text{if } \vc \text{ or } \vd
+                \text{ equals } (0, 0, 0),\\
+              \{(1, a, a) \mid a \leq \min\{c_2, d_2\}\} &amp;
+                \text{if } c_2d_2 \gt 0 \text{ and } c_1 = d_1 = 0,\\
+              \{(a, 1, a) \mid a \leq \min\{c_1, d_1\}\} &amp;
+                \text{if } c_1d_1 \gt 0 \text{ and } c_2 = d_2 = 0.
+            \end{cases}
+          </md>
+        </p>
+      </statement>
+    </definition>
+
+    <p>
+      Next, for <m>\va \in \vT_{\vc,\vd}</m> set
+      <m>\min\{\va\} = \min\{a_1, a_2, a_3\}</m>. Then we define
+      <md>
+        <mrow>\va(\vc, \vd) = \max\bigl\{0, \min\{
+          &amp;a_1, a_2, a_3 - a_1, a_3 - a_2, \vc - \va, \vd - \va,</mrow>
+        <mrow>&amp;a_1 + c_2 - a_3, d_1 + a_2 - a_3\}\bigr\}</mrow>
+      </md>
+      and
+      <md>
+        \va(\vc, \vd)' = \max\{0, \min\{d_3 - a_3, c_3 - a_3, c_1 - a_1,
+        d_2 - a_2\}\} \geq \va(\vc, \vd).
+      </md>
+    </p>
+
+    <p>
+      Now identify <m>\cR/\cP^i</m> with a set of representatives in
+      <m>\cR</m> chosen so that they contain the representatives corresponding
+      to <m>\cR/\cP^j</m> for all <m>j \lt i</m>, and so that the
+      representative of the zero element of <m>\cR/\cP^i</m> has valuation
+      <m>i</m>. Set <m>\cR/\cP^0 = \{1\}</m>, and for <m>i \gt 0</m> set
+      <m>(\cR/\cP^i)^\times = \{x \in \cR/\cP^i \mid \val(x) = 0\}</m>. With
+      these conventions, define
+      <md>
+        \vX^\va_{\vc,\vd} =
+        \begin{cases}
+          (\cR/\cP^{\va(\vc,\vd)})^\times &amp; \text{if } a_1 + a_2 \neq a_3,\\
+          \bigcup_{i=0}^{\va(\vc,\vd)'} (\cU^i \setminus \cU^{i+1}) \cap
+            (\cR/\cP^{\va(\vc,\vd)+i})^\times \cap
+            (\cR/\cP^{\va(\vc,\vd)'})^\times &amp;
+            \text{if } a_1 + a_2 = a_3.
+        \end{cases}
+      </md>
+      In other words, in this latter case, any two elements
+      <m>x, y \in \cU^i \setminus \cU^{i+1}</m> represent the same element of
+      <m>\vX^\va_{\vc,\vd}</m> if and only if
+      <m>\val(x - y) \geq \min\{i + \va(\vc, \vd), \va(\vc, \vd)'\}</m>.
+    </p>
+
+    <definition xml:id="def-W-cd">
+      <statement>
+        <p>
+          Let <m>\vc, \vd \in \vT</m>. Enumerate the elements of
+          <m>W \simeq S^3</m> as
+          <md>
+            W = \{1, s_1, s_2, s_1s_2, s_2s_1, w_0\},
+          </md>
+          where <m>s_i</m> is the transposition <m>(i \enspace i + 1)</m> and
+          <m>w_0</m> is the longest element. Define a subset
+          <m>W_{\vc,\vd}</m> of <m>W</m> as
+          <md>
+            W_{\vc,\vd} =
+            \begin{cases}
+              W &amp; \text{if } \vc, \vd \succeq (1, 1, 1),\\
+              \{1, s_1, w_0\} &amp; \text{if } c_1d_1(c_2 + d_2) \gt 0
+                \text{ and } c_2d_2 = 0,\\
+              \{1, s_2, w_0\} &amp; \text{if } c_1d_1 = 0
+                \text{ and } (c_1 + d_1)c_2d_2 \gt 0,\\
+              \{1, w_0\} &amp; \text{if } c_1c_2 = 0 \text{ and } d_1d_2 = 0
+                \text{ but } (c_1 + c_2)(d_1 + d_2) \gt 0,\\
+              \{1\} &amp; \text{if } \vc = (0, 0, 0) \text{ or }
+                \vd = (0, 0, 0).
+            \end{cases}
+          </md>
+        </p>
+      </statement>
+    </definition>
+
+    <p>
+      The following theorem is proved in <xref ref="bib-CN"/>.
+    </p>
+
+    <proposition xml:id="prop-coset-reps">
+      <statement>
+        <p>
+          Let <m>\vc, \vd \in \vT</m>. A complete set of distinct double coset
+          representatives <m>\vR_{\vc,\vd}</m> of
+          <m>C_\vc\backslash K/C_\vd</m> is
+          <m>\vR_{\vc,\vd} = \bigcup_{w \in W_{\vc,\vd}} \vR^w_{\vc,\vd}</m>,
+          where for <m>w \in W_{\vc,\vd}</m> we define <m>\vR^w_{\vc,\vd}</m>
+          as follows.
+          <ol marker="(i)">
+            <li>
+              <p>
+                <md>
+                  \vR^1_{\vc,\vd} = \left\{ t_{\va,x} =
+                  \begin{bmatrix}
+                    1 &amp; 0 &amp; 0 \\
+                    \pi^{a_1} &amp; 1 &amp; 0 \\
+                    x\pi^{a_3} &amp; \pi^{a_2} &amp; 1
+                  \end{bmatrix}
+                  \;\middle|\; \va \in \vT_{\vc,\vd}, x \in \vX^\va_{\vc,\vd}
+                  \right\};
+                </md>
+              </p>
+            </li>
+            <li>
+              <p>
+                <md>
+                  \vR^{s_1}_{\vc,\vd} = \left\{ s_1^{(\alpha,\beta)} =
+                  \begin{bmatrix}
+                    0 &amp; 1 &amp; 0 \\
+                    1 &amp; 0 &amp; 0 \\
+                    \pi^\beta &amp; \pi^\alpha &amp; 1
+                  \end{bmatrix}
+                  \;\middle|\;
+                  \begin{matrix}
+                    1 \leq \alpha \leq \min\{\underline{d}_2, c_3\} \\
+                    1 \leq \beta \leq \min\{\underline{c}_2, d_3\} \\
+                    -c_1 \leq \beta - \alpha \leq d_1
+                  \end{matrix}
+                  \right\};
+                </md>
+              </p>
+            </li>
+            <li>
+              <p>
+                <md>
+                  \vR^{s_2}_{\vc,\vd} = \left\{ s_2^{(\alpha,\beta)} =
+                  \begin{bmatrix}
+                    1 &amp; 0 &amp; 0 \\
+                    \pi^\beta &amp; 0 &amp; 1 \\
+                    \pi^\alpha &amp; 1 &amp; 0
+                  \end{bmatrix}
+                  \;\middle|\;
+                  \begin{matrix}
+                    1 \leq \alpha \leq \min\{\underline{d}_1, c_3\} \\
+                    1 \leq \beta \leq \min\{\underline{c}_1, d_3\} \\
+                    -c_2 \leq \beta - \alpha \leq d_2
+                  \end{matrix}
+                  \right\};
+                </md>
+              </p>
+            </li>
+            <li>
+              <p>
+                <md>
+                  \vR^{s_1s_2}_{\vc,\vd} = \left\{ s_1s_2^{(\alpha)} =
+                  \begin{bmatrix}
+                    0 &amp; 0 &amp; 1 \\
+                    1 &amp; 0 &amp; 0 \\
+                    \pi^\alpha &amp; 1 &amp; 0
+                  \end{bmatrix}
+                  \;\middle|\; 1 \leq \alpha \leq \min\{d_1, c_2\} \right\};
+                </md>
+              </p>
+            </li>
+            <li>
+              <p>
+                <md>
+                  \vR^{s_2s_1}_{\vc,\vd} = \left\{ s_2s_1^{(\alpha)} =
+                  \begin{bmatrix}
+                    0 &amp; 1 &amp; 0 \\
+                    0 &amp; \pi^\alpha &amp; 1 \\
+                    1 &amp; 0 &amp; 0
+                  \end{bmatrix}
+                  \;\middle|\; 1 \leq \alpha \leq \min\{c_1, d_2\} \right\};
+                </md>
+              </p>
+            </li>
+            <li>
+              <p>
+                <md>
+                  \vR^{w_0}_{\vc,\vd} = \left\{ w_0 =
+                  \begin{bmatrix}
+                    0 &amp; 0 &amp; 1 \\
+                    0 &amp; 1 &amp; 0 \\
+                    1 &amp; 0 &amp; 0
+                  \end{bmatrix}
+                  \right\}.
+                </md>
+              </p>
+            </li>
+          </ol>
+        </p>
+      </statement>
+    </proposition>
+  </subsection>
+</section>

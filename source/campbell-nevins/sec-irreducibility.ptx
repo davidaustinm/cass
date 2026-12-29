@@ -1,0 +1,504 @@
+<?xml version="1.0" encoding="utf-8"?>
+<section xml:id="sec-irreducibility">
+  <title>Irreducibility</title>
+
+  <p>
+    The results of the preceding section allow us to restate
+    <xref ref="cor-intertwining-V"/> in terms of the sets
+    <m>\vS_{\vc,\vd}</m>. That is, for any <m>\vc, \vd \in \vT_\vm</m>, we
+    have
+    <md>
+      \cI(V_\vc, V_\vd) =
+      \sum_{\substack{I \subseteq \cS_\vc \\ J \subseteq \cS_\vd}}
+      (-1)^{|I| + |J|} \, |\vS_{\vc_I,\vd_J}|.
+    </md>
+  </p>
+
+  <p>
+    The irreducibility of <m>U_\vm = V_\vm</m> is known from Howe's work
+    <xref ref="bib-H1" detail="Theorem 1"/>. In this section, we demonstrate
+    that this extends to many, but not all, of the quotients which are
+    <q>extremal</q> in the sense that they have few immediate descendants in
+    the poset <m>\vT_\vm</m>.
+  </p>
+
+  <p>
+    We retain the notation of the previous sections and begin with a lemma.
+  </p>
+
+  <lemma xml:id="lem-c3-differ">
+    <statement>
+      <p>
+        Let <m>\vc, \vd \in \vT_\vm</m>. Then <m>\cI(V_\vc, V_\vd) = 0</m> if
+        <m>c_3 \neq d_3</m>.
+      </p>
+    </statement>
+    <proof>
+      <p>
+        Note that
+        <m>U_\vc \subseteq U_{(c_3,c_3,c_3)} = V_\chi^{K_{c_3}}</m>. Without
+        loss of generality, assume <m>d_3 \lt c_3</m>. Then
+        <m>\ve = \gcd(\vc, (d_3, d_3, d_3)) \prec \vc</m>, so from
+        <xref ref="lem-intersection"/> we deduce
+        <md>
+          V_\vc \subset U_\vc/(U_\vc \cap V_\chi^{K_{d_3}}).
+        </md>
+        Hence although <m>V_\vd</m> consists of <m>K_{d_3}</m>-fixed vectors,
+        no subrepresentation of <m>V_\vc</m> does, so they cannot
+        intertwine.
+      </p>
+    </proof>
+  </lemma>
+
+  <theorem xml:id="thm-irred-MNn">
+    <statement>
+      <p>
+        For each <m>n \in \Z</m> with <m>N \leq n \leq N + M</m>, the
+        <m>K</m>-module <m>V_{(M,N,n)}</m> is irreducible.
+      </p>
+    </statement>
+    <proof>
+      <p>
+        Set <m>\vc = (M, N, n)</m>. If <m>n = N</m>, then
+        <m>\cS_\vc = \varnothing</m>; otherwise, <m>\cS_\vc</m> is a singleton
+        corresponding to the triple <m>(M, N, n - 1)</m>. By
+        <xref ref="cor-intertwining-V"/> and induction, it thus suffices to
+        show that <m>|\vS_{\vc,\vc}| = n - N + 1</m>.
+      </p>
+
+      <p>
+        If <m>M = 0</m>, then <m>W_{\vc,\vc} = \{1, w_0\}</m>, so
+        <m>\vS^{s_1}_{\vc,\vc} = \vS^{s_2}_{\vc,\vc} = \varnothing</m>. If
+        <m>M \gt 0</m>, then <m>\min\{c_2, c_3\} - M = N - M \lt N</m> and
+        <m>\min\{c_1, c_3\} - N = M - N \lt N</m>, so again
+        <m>\vS^{s_1}_{\vc,\vc} = \vS^{s_2}_{\vc,\vc} = \varnothing</m>,
+        regardless of the value of <m>n</m>. Thus
+        <m>\vS_{\vc,\vc} = \vS^1_{\vc,\vc}</m>.
+      </p>
+
+      <p>
+        Now let <m>t_{\va,x} \in \vS^1_{\vc,\vc}</m>, so one of
+        <xref ref="thm-supporting-cosets"/>(i)(1), (2), or (3) applies. If it
+        were (2), then <m>a_1 \lt M</m> and <m>a_2 \geq N</m> imply that
+        <m>M \gt 0</m> and <m>a_2 = N</m>, so neither case (a) nor case (c)
+        could apply, since <m>M \gt c_2 - a_2 = 0</m>. Were case (b) to apply,
+        then <m>M \leq \min\{\vc - \va^\op\}</m> would imply that
+        <m>a_2 = a_3 = N</m> and so <m>N - (a_3 - a_1) = a_1</m>, which is not
+        greater than or equal to <m>M</m>, a contradiction. We similarly
+        deduce that case (3) cannot apply. This leaves case (1), which
+        consists of the elements <m>t_{\va,x}</m> with
+        <m>\va = (M, N, m)</m>, <m>N \leq m \leq n</m> and
+        <m>x \in \vX^\va_{\vc,\vc}</m>, each of which support an intertwining
+        operator. For each such <m>\va</m>, we have
+        <m>\va(\vc, \vc) = \va(\vc, \vc)' = 0</m>, so in fact
+        <m>|\vX^\va_{\vc,\vc}| = 1</m>. The desired conclusion follows.
+      </p>
+    </proof>
+  </theorem>
+
+  <theorem xml:id="thm-irred-mn">
+    <statement>
+      <p>
+        <m>V_{(m,n,n+m)}</m> is irreducible for each <m>m \geq M</m> and
+        <m>n \geq N</m>.
+      </p>
+    </statement>
+    <proof>
+      <p>
+        We first consider the case that <m>\vc = (m, n, m + n)</m> with
+        <m>m \geq 1</m>. Then <m>\cS_\vc</m> is a singleton corresponding to
+        <m>\vd = \vc_{\{3\}} = (m, n, m + n - 1)</m>. Hence
+        <m>\cI(U_\vc, V_\vc) = \cI(U_\vc, U_\vc) - \cI(U_\vc, U_\vd)</m> and
+        it suffices to show that
+        <m>|\vS_{\vc,\vc} \setminus \vS_{\vc,\vd}| = 1</m>.
+      </p>
+
+      <p>
+        First note that since <m>c_1 = d_1</m> and <m>c_2 = d_2</m>, and that
+        both are at most <m>d_3 \lt c_3</m>, we have
+        <m>\vS^w_{\vc,\vc} = \vS^w_{\vc,\vd}</m> for each
+        <m>w \in W \setminus \{1\}</m>.
+      </p>
+
+      <p>
+        Next note that <m>\vT_{\vc,\vc} \setminus \vT_{\vc,\vd}</m> consists
+        of the single element <m>(m, n, n + m) = \vc</m>. Since
+        <m>|\vX^\vc_{\vc,\vc}| = 1</m>, there is a unique distinguished double
+        coset of the form <m>t_{\vc,x} \in \vR^1_{\vc,\vc}</m>; it is clearly
+        in <m>\vS_{\vc,\vc}</m>. We claim that this is the only element of
+        <m>\vR^1_{\vc,\vc} \setminus \vR^1_{\vc,\vd}</m>. Namely, let
+        <m>\va \in \vT_{\vc,\vd}</m>. Since
+        <m>0 \leq d_3 - a_3 = (d_1 + d_2 - 1) - a_3
+        = (d_1 + a_2 - a_3) + (d_2 - a_2) - 1</m>, it must be true that
+        <m>d_3 - a_3 \geq \min\{d_1 + a_2 - a_3, d_2 - a_2\}</m>, so
+        necessarily <m>\va(\vc, \vc) = \va(\vc, \vd)</m>. If furthermore
+        <m>a_1 + a_2 = a_3</m>, then <m>\va(\vc, \vc)' = \va(\vc, \vd)'</m> by
+        the same reasoning. Hence <m>\vX^\va_{\vc,\vc} = \vX^\va_{\vc,\vd}</m>
+        for all such <m>\va</m>, as claimed.
+      </p>
+
+      <p>
+        We next claim that
+        <m>\vS^1_{\vc,\vc} \cap \vR^1_{\vc,\vd} = \vS^1_{\vc,\vd}</m>. Namely,
+        given <m>t_{\va,x} \in \vS^1_{\vc,\vc} \cap \vR^1_{\vc,\vd}</m>, since
+        <m>d_3 - a_3 \geq \min\{d_1 + a_2 - a_3, d_2 - a_2\}
+        = \min\{c_1 + a_2 - a_3, c_2 - a_2\}</m>, we see that all of the
+        conditions set out in <xref ref="thm-supporting-cosets"/>(i) are
+        unchanged in passing from the pair <m>(\vc, \vc)</m> to the pair
+        <m>(\vc, \vd)</m>. Hence <m>t_{\va,x} \in \vS^1_{\vc,\vd}</m>.
+      </p>
+
+      <p>
+        This shows, for the case <m>m \geq 1</m>, that
+        <m>\vS_{\vc,\vc} \setminus \vS_{\vc,\vd}</m> is a singleton, from which
+        we deduce the irreducibility of <m>V_\vc</m>.
+      </p>
+
+      <p>
+        When <m>\vc = (0, n, n)</m>, we have instead <m>\cS_\vc = \{3\}</m>
+        corresponding to <m>\vd = \vc_{\{3\}} = (0, n - 1, n - 1)</m>. We have
+        <m>\vS_{\vc,\vd} = \vS^1_{\vc,\vd}</m>,
+        <m>\vS_{\vc,\vc} = \vS^1_{\vc,\vc}</m> and neither of the cases (i)(2)
+        nor (i)(3) of <xref ref="thm-supporting-cosets"/> can apply. It thus
+        follows easily that <m>|\vS_{\vc,\vc} \setminus \vS_{\vc,\vd}| = 1</m>
+        in this case as well.
+      </p>
+    </proof>
+  </theorem>
+
+  <theorem xml:id="thm-irred-mnmax">
+    <statement>
+      <p>
+        <m>V_{(m,n,\max\{n,m\})}</m> is irreducible for each <m>m \gt M</m>
+        and <m>n \gt N</m>.
+      </p>
+    </statement>
+    <proof>
+      <p>
+        Suppose first that <m>m \gt \max\{M, 1\}</m> and <m>n \gt N</m>, and
+        that <m>\max\{m, n\} = n</m>. Then <m>\vc = (m, n, n)</m> and
+        <m>\cS_\vc = \{1, 2\}</m> with the corresponding triples
+        <m>\vc_{\{1\}} = (m - 1, n, n)</m>,
+        <m>\vc_{\{2\}} = (m, n - 1, n)</m>, and
+        <m>\vc_{\{1,2\}} = (m - 1, n - 1, n)</m>. We compute the alternating
+        sum
+        <md xml:id="eq-alternating-sum" number="yes">
+          \cI(U_\vc, V_\vc) = \cI(U_\vc, U_\vc) - \cI(U_\vc, U_{\vc_{\{1\}}})
+          - \cI(U_\vc, U_{\vc_{\{2\}}}) + \cI(U_\vc, U_{\vc_{\{1,2\}}})
+        </md>
+        as a sum of differences by defining
+        <md>
+          \cA_0 = \vS_{\vc,\vc} \setminus \vS_{\vc,\vc_{\{2\}}}
+          \quad\text{and}\quad
+          \cA_1 = \vS_{\vc,\vc_{\{1\}}} \setminus \vS_{\vc,\vc_{\{1,2\}}}.
+        </md>
+        Thus we have <m>\cI(U_\vc, V_\vc) = |\cA_0| - |\cA_1|</m>. We use
+        <m>(\vd, \vd')</m> to denote either of the pairs
+        <m>(\vc, \vc_{\{2\}})</m> or <m>(\vc_{\{1\}}, \vc_{\{1,2\}})</m>, for
+        ease of notation.
+      </p>
+
+      <p>
+        Suppose first that
+        <m>s_1^{(\alpha,\beta)} \in \vS_{\vc,\vd} \setminus \vS_{\vc,\vd'}</m>.
+        Then comparing the constraints on <m>\alpha</m> and <m>\beta</m> in
+        <xref ref="thm-supporting-cosets"/>(ii) for <m>\vd</m> and
+        <m>\vd'</m>, we see that necessarily
+        <m>\alpha = d_2 - M = n - M</m> and
+        <md>
+          \max\{N, M - c_1 + \alpha\} \leq \beta
+          \leq \min\{d_1 - M + \alpha, c_2 - M\}.
+        </md>
+        Since <m>d_1 \geq M</m> by hypothesis,
+        <m>c_2 - M = n - M \leq \alpha + d_1 - M</m>, so these inequalities
+        simplify to <m>\max\{N, n - m\} \leq \beta \leq n - M</m>. This
+        constraint on the pair <m>(\alpha, \beta)</m> is independent of the
+        value of <m>d_1 \in \{m - 1, m\}</m>, so
+        <m>s_1^{(\alpha,\beta)} \in \cA_0</m> if and only if
+        <m>s_1^{(\alpha,\beta)} \in \cA_1</m>. Hence these cosets contribute
+        nothing to the overall sum <xref ref="eq-alternating-sum"/>.
+      </p>
+
+      <p>
+        Now suppose that <m>s_2^{(\alpha,\beta)} \in \vS_{\vc,\vd}</m>. Then
+        <xref ref="thm-supporting-cosets"/>(iii) implies that
+        <m>\beta - \alpha \leq (c_1 - N) - N</m>; but this bound is at most
+        <m>d'_2 - N</m>, since <m>c_1 - N = n - N \leq n - 1 = d'_2</m>.
+        Similarly, <m>d_1 \leq c_1</m> and <m>\beta \gt 0</m> together imply
+        that <m>\beta - \alpha \geq N - c_1</m>, regardless of the value of
+        <m>d_1 \in \{m - 1, m\}</m>. All other conditions on
+        <m>(\alpha, \beta)</m> being unchanged in passing from
+        <m>(\vc, \vd)</m> to <m>(\vc, \vd')</m>, we deduce that
+        <m>s_2^{(\alpha,\beta)} \in \vS_{\vc,\vd'}</m>. Hence none of these
+        cosets appear in either <m>\cA_0</m> or <m>\cA_1</m>.
+      </p>
+
+      <p>
+        Finally, consider distinguished coset representatives of the form
+        <m>t_{\va,x} \in \vR^1_{\vc,\vd}</m>. First note that
+        <m>\vT_{\vc,\vd} \setminus \vT_{\vc,\vd'}
+        = \{(a_1, n, n) \mid 1 \leq a_1 \leq \underline{d}_1\}</m>, and
+        <m>|\vX^\va_{\vc,\vd}| = |\vX^\va_{\vc,\vd'}| = 1</m>, since
+        <m>a_3 - a_2 = 0</m>. Considering which of these are in
+        <m>\vS_{\vc,\vd}</m>, we deduce that these triples give rise to
+        <m>m - M + 1</m> coset representatives in <m>\cA_0</m> and
+        <m>m - M</m> of them in <m>\cA_1</m>.
+      </p>
+
+      <p>
+        Suppose now that <m>\va \in \vT_{\vc,\vd'}</m>. Since
+        <m>0 \leq d'_2 - a_2 = d_3 - 1 - a_2 = (d_3 - a_3) + (a_3 - a_2) - 1</m>,
+        we have <m>d'_2 - a_2 \geq \min\{d_3 - a_3, a_3 - a_2\}</m> and so it
+        follows that <m>\va(\vc, \vd) = \va(\vc, \vd')</m>. Similarly, if
+        <m>a_1 + a_2 = a_3</m>, then <m>a_2 \lt a_3</m> implies that
+        <m>d'_2 - a_2 \geq d_3 - a_3</m>, so
+        <m>\va(\vc, \vd)' = \va(\vc, \vd')'</m>. Hence for all
+        <m>\va \in \vT_{\vc,\vd'}</m> we have
+        <m>\vX^\va_{\vc,\vd} = \vX^\va_{\vc,\vd'}</m>.
+      </p>
+
+      <p>
+        So suppose <m>t_{\va,x} \in \vS^1_{\vc,\vd} \cap \vR^1_{\vc,\vd'}</m>.
+        We first note that if <m>t_{\va,x}</m> falls under any of the
+        conditions (2)(a), (2)(c), (3)(a), or (3)(c) of
+        <xref ref="thm-supporting-cosets"/>, then the inequality
+        <m>a_2 \lt a_3</m> implies <m>d'_2 - a_2 \geq d_3 - a_3</m>.
+        Consequently, this condition is unchanged in passing from <m>\vd</m>
+        to <m>\vd'</m> and so <m>t_{\va,x} \in \vS_{\vc,\vd'}</m>. Similarly,
+        if <m>t_{\va,x}</m> falls under condition (3)(b), then
+        <m>a_2 \lt a_3</m> so
+        <m>d'_2 - (a_3 - a_1) \geq d_3 - (a_3 - a_1) - (a_3 - a_2)</m>; again
+        we deduce <m>t_{\va,x} \in \vS_{\vc,\vd'}</m>. So none of these occur
+        in either <m>\cA_0</m> or <m>\cA_1</m>.
+      </p>
+
+      <p>
+        On the other hand, if <m>t_{\va,x}</m> falls under condition (2)(b)
+        for the pair <m>(\vc, \vd)</m>, then it fails (2)(b) for the pair
+        <m>(\vc, \vd')</m> exactly when <m>a_3 = a_2 \geq N</m>,
+        <m>d_1 \geq M</m>, <m>d_2 - (a_3 - a_1) = M</m>, and
+        <m>1 \leq a_1 \lt M</m>. Hence, noting also that this condition is
+        independent of the choice of <m>d_1 \in \{m - 1, m\}</m>, all such
+        <m>t_{\va,x}</m> lie in both <m>\cA_0</m> and <m>\cA_1</m>.
+      </p>
+
+      <p>
+        We deduce that <m>|\cA_0| - |\cA_1| = 1</m>, so the quotient
+        <m>V_\vc</m> is indeed irreducible.
+      </p>
+
+      <p>
+        The case for <m>m \geq n</m> follows by an analogous argument, where we
+        interchange the roles of <m>\vc_{\{1\}}</m> and <m>\vc_{\{2\}}</m>
+        throughout.
+      </p>
+
+      <p>
+        It only remains to show the case where <m>m = 1</m> and <m>M = 0</m>.
+        In this case, <m>\vc = (1, n, n)</m> with <m>n \gt N \geq 1</m>, so we
+        have <m>\vc_{\{1\}} = (0, n, n)</m>,
+        <m>\vc_{\{2\}} = (1, n - 1, n)</m>, and
+        <m>\vc_{\{1,2\}} = (0, n - 1, n - 1)</m>. Define <m>\cA_0</m> and
+        <m>\cA_1</m> as above. Since <m>c_1 - a_1 = 0</m> for all
+        <m>\va \in \vT_{\vc,\vd}</m>, for any <m>\vd</m>, and since cases
+        (i)(2) and (i)(3) cannot occur, the analysis is much simplified from
+        the above. We readily see that
+        <m>\cA_0 = \{s_1^{(n,n-1)}, s_1^{(n,n)}, t_{(1,n,n),1}\}</m>, whereas
+        <m>\cA_1 = \{t_{(1,n,n),1}, t_{(1,n-1,n),1}\}</m>. Thus we conclude
+        again in this case that <m>V_\vc</m> is irreducible.
+      </p>
+    </proof>
+  </theorem>
+
+  <corollary xml:id="cor-max-dimension">
+    <statement>
+      <p>
+        If <m>n \gt N</m>, then the quotient <m>V_{(n,n,n)}</m> is the unique
+        irreducible module of maximal dimension in <m>V_\chi^{K_n}</m>.
+      </p>
+    </statement>
+    <proof>
+      <p>
+        We recall that <m>V_\chi^{K_n} \simeq U_{(n,n,n)}</m>, and that
+        <m>V_{(n,n,n)}</m> is irreducible by <xref ref="thm-irred-mnmax"/>.
+        Set <m>\alpha = (q + 1)(q^2 + q + 1)</m>; then we have
+        <m>\dim U_\vc = \alpha q^{c_1 + c_2 + c_3 - 3}</m> whenever
+        <m>c_1c_2 \neq 0</m>. Thus, for <m>n \gt N \geq 1</m>, we have by
+        <xref ref="thm-grothendieck"/> that
+        <md>
+          <mrow>\dim V_{(n,n,n)} &amp;= \dim U_{(n,n,n)} - \dim U_{(n-1,n,n)}
+            - \dim U_{(n,n-1,n)} + \dim U_{(n-1,n-1,n)}</mrow>
+          <mrow>&amp;= \alpha(q^{3n-3} - 2q^{3n-4} + q^{3n-5})</mrow>
+          <mrow>&amp;= \alpha q^{3n-5}(q - 1)^2.</mrow>
+        </md>
+        However, it now follows that the complement of <m>V_{(n,n,n)}</m> in
+        <m>U_{(n,n,n)}</m> has dimension <m>\alpha q^{3n-5}(2q - 1)</m>, which
+        is strictly less than <m>\dim V_{(n,n,n)}</m> whenever
+        <m>q \gt 3</m>.
+      </p>
+    </proof>
+  </corollary>
+
+  <p>
+    The strict inequalities in <xref ref="thm-irred-mnmax"/> are necessary as
+    the following proposition shows.
+  </p>
+
+  <proposition xml:id="prop-reducible">
+    <statement>
+      <p>
+        <ol marker="(i)">
+          <li>
+            <p>
+              Let <m>\vc = (M, n, n)</m> with <m>n \gt N</m>. Then
+              <md>
+                \cI(V_\vc, V_\vc) =
+                \begin{cases}
+                  n - N + 1 &amp; \text{if } n \lt M + N,\\
+                  M + 1 &amp; \text{if } n \geq M + N.
+                \end{cases}
+              </md>
+            </p>
+          </li>
+          <li>
+            <p>
+              Let <m>\vc = (n, N, n)</m> with <m>n \geq N</m>. Then
+              <md>
+                \cI(V_\vc, V_\vc) =
+                \begin{cases}
+                  n - N + 1 &amp; \text{if } n \lt 2N,\\
+                  N + 1 &amp; \text{if } n \geq 2N.
+                \end{cases}
+              </md>
+            </p>
+          </li>
+        </ol>
+      </p>
+    </statement>
+    <proof>
+      <p>
+        To prove part (i), let <m>\vc = (M, n, n)</m> with <m>M \gt 0</m> and
+        <m>n \gt N</m>. Then <m>\cS_\vc = \{2\}</m>, corresponding to the
+        triple <m>\vc_{\{2\}} = (M, n - 1, n)</m>. We first compute
+        <m>\cI(U_\vc, V_\vc) =
+        |\vS_{\vc,\vc} \setminus \vS_{\vc,\vc_{\{2\}}}|</m>. For ease of
+        notation, set <m>(\vd, \vd') = (\vc, \vc_{\{2\}})</m>.
+      </p>
+
+      <p>
+        It is easy to see that
+        <m>s_1^{(n-M,n-M)} \in \vS_{\vc,\vd} \setminus \vS_{\vc,\vd'}</m> if
+        <m>n - M \geq N</m>, whereas
+        <m>\vS^{s_2}_{\vc,\vd} = \vS^{s_2}_{\vc,\vd'} = \varnothing</m>.
+      </p>
+
+      <p>
+        Of the elements in
+        <m>\vT_{\vc,\vd} \setminus \vT_{\vc,\vd'}
+        = \{(a_1, n, n) \mid 1 \leq a_1 \leq M\}</m>, only <m>(M, n, n)</m>
+        gives rise to a representative in <m>\vS_{\vc,\vd}</m>, and then
+        exactly one, which we shall denote <m>t_{(M,n,n),1}</m>.
+      </p>
+
+      <p>
+        For each <m>\va \in \vT_{\vc,\vd'}</m>, we have <m>a_2 \lt n</m> and
+        <m>a_3 \leq n</m>. Since
+        <m>\va(\vc, \vd) \leq \min\{a_3 - a_2, n - a_3, d_2 - a_2\}</m> and
+        <m>a_3 \leq d_2</m>, we deduce that if
+        <m>\va(\vc, \vd) \neq \va(\vc, \vd')</m>, then necessarily
+        <m>a_3 = n</m> and <m>a_3 = a_2</m>, a contradiction. Similarly,
+        <m>\va(\vc, \vd)'</m> does not depend on the value of <m>d_2</m>.
+        Hence <m>\vX^\va_{\vc,\vd} = \vX^\va_{\vc,\vd'}</m>.
+      </p>
+
+      <p>
+        So suppose
+        <m>t_{\va,x} \in (\vS^1_{\vc,\vd} \cap \vR_{\vc,\vd'}) \setminus
+        \vS_{\vc,\vd'}</m>. It does not fall under case (i)(1) of
+        <xref ref="thm-supporting-cosets"/>, since this case is independent of
+        <m>\vd'</m>; nor can case (i)(3) occur, since <m>a_1 \leq M</m>. In
+        cases (i)(2)(a) and (c), the right-hand side can depend on the value
+        of <m>d_2 \in \{n - 1, n\}</m> if and only if <m>a_2 = a_3</m>,
+        contradicting the hypotheses. In case (i)(2)(b), which holds only if
+        <m>a_2 \geq N</m>, we must have that <m>a_3 - a_2 = 0</m> or else the
+        right-hand side is less than <m>M</m>. It follows that the right-hand
+        side depends on the value of <m>d_2</m> exactly when
+        <m>a_2 = a_3 \geq N</m> and <m>n - (a_3 - a_1) = M</m>; in each of
+        these cases <m>|\vX^\va_{\vc,\vd}| = |\vX^\va_{\vc,\vd'}| = 1</m> and
+        <m>t_{\va,1} \in \vS_{\vc,\vd} \setminus \vS_{\vc,\vd'}</m>.
+      </p>
+
+      <p>
+        We conclude that when <m>M \gt 0</m>
+        <md>
+          <mrow>\vS_{\vc,\vc} \setminus \vS_{\vc,\vc_{\{2\}}}
+            = \{t_{(M-k,n-k,n-k),1} \mid 0 \leq k \leq \min\{M - 1, n - N\}\}
+            &amp;</mrow>
+          <mrow>\cup \{s_1^{(n-M,n-M)} \mid n - M \geq N\}&amp;.</mrow>
+        </md>
+        A simpler analysis, which we consequently omit, allows us to further
+        deduce that
+        <m>\vS_{\vc_{\{2\}},\vc} = \vS_{\vc_{\{2\}},\vc_{\{2\}}}</m> and so
+        <m>\cI(U_\vc, V_\vc) = \cI(V_\vc, V_\vc)</m>, and this has the value
+        stated in the proposition.
+      </p>
+
+      <p>
+        When <m>M = 0</m>, we have instead <m>\vc = (0, n, n)</m> and
+        <m>\vc_{\{3\}} = (0, n - 1, n - 1)</m>, and
+        <m>\vS_{\vc,\vd} = \vS^1_{\vc,\vd}</m>. Since neither (i)(2) nor
+        (i)(3) of <xref ref="thm-supporting-cosets"/> can apply, and
+        <m>\va(\vd, \vd') = \va(\vd, \vd')' = 0</m> for all choices of
+        <m>\vd, \vd' \in \{\vc, \vc_{\{3\}}\}</m> and for all
+        <m>\va \in \vT_{\vd,\vd'}</m>, we readily conclude that
+        <m>\vS_{\vc,\vc} \setminus \vS_{\vc,\vc_{\{3\}}}
+        = \{t_{(1,n,n),1}\}</m>. Hence the quotient <m>V_\vc</m> is
+        irreducible in this case.
+      </p>
+
+      <p>
+        To prove part (ii), let <m>\vc = (n, N, n)</m> with <m>n \geq N</m>.
+        Then <m>\cS_\vc = \{1\}</m> with corresponding triple
+        <m>(n - 1, N, n)</m>. Reasoning as above, we deduce readily that
+        <m>s_2^{(n-N,n-N)} \in \vS_{\vc,\vc} \setminus
+        \vS_{\vc,\vc_{\{1\}}}</m> whenever <m>n \geq 2N</m> and that
+        <m>\vS^{s_1}_{\vc,\vc} = \vS^{s_1}_{\vc,\vc_{\{1\}}} = \varnothing</m>.
+      </p>
+
+      <p>
+        Set <m>(\vd, \vd') = (\vc, \vc_{\{1\}})</m>. Note that
+        <m>\vT_{\vc,\vd} \setminus \vT_{\vc,\vd'}
+        = \{(n, a_2, n) \mid 1 \leq a_2 \leq N\}</m> and each of these has
+        <m>|\vX^\va_{\vc,\vd}| = 1</m>. These triples thus give rise to only
+        one coset in <m>\vS^1_{\vc,\vd}</m>, namely that represented by
+        <m>t_{(n,N,n),1}</m>.
+      </p>
+
+      <p>
+        Of those <m>\va \in \vT_{\vc,\vd'}</m>, one sees as above that
+        <m>\vX^\va_{\vc,\vd} = \vX^\va_{\vc,\vd'}</m>. For such a triple
+        <m>\va</m>, if
+        <m>t_{\va,x} \in \vS_{\vc,\vd} \setminus \vS_{\vc,\vd'}</m>, then it
+        falls under case (i)(3)(b) of <xref ref="thm-supporting-cosets"/> and
+        we deduce as above that <m>N \leq a_1 = a_3 \leq n</m> and
+        <m>n - a_3 = N - a_2</m>. These conditions further imply that
+        <m>|\vX^\va_{\vc,\vd}| = 1</m> meaning each such triple gives rise to
+        a unique double coset.
+      </p>
+
+      <p>
+        We conclude that
+        <md>
+          <mrow>\vS_{\vc,\vc} \setminus \vS_{\vc,\vc_{\{1\}}}
+            = \{t_{(n-k,N-k,n-k),1} \mid 0 \leq k \leq \min\{n - N, N - 1\}\}
+            &amp;</mrow>
+          <mrow>\cup \{s_2^{(n-N,n-N)} \mid \text{if } n - N \geq N\}&amp;.</mrow>
+        </md>
+        It is readily verified that
+        <m>\vS_{\vc_{\{1\}},\vc} = \vS_{\vc_{\{1\}},\vc_{\{1\}}}</m>, and so
+        <m>\cI(U_\vc, V_\vc) = \cI(V_\vc, V_\vc)</m>. Counting the double
+        cosets in the expression above yields part (ii) of the proposition.
+      </p>
+    </proof>
+  </proposition>
+</section>

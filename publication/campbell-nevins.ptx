@@ -14,7 +14,7 @@
     <!-- companion external directory is a fact of your source and is     -->
     <!-- declared with directories/@external inside docinfo, not here.    -->
     <source>
-        <directories generated="../../generated-assets"/>
+        <directories generated="../../generated-assets/campbell-nevins"/>
 
         <!-- Set which marked elements are included in this version.  The -->
         <!-- value is a space-separated list of component names of your   -->
@@ -22,11 +22,13 @@
         <!--<version include="videos labs"/>-->
     </source>
 
-    <!-- Number theorems, lemmas and equations consecutively through -->
-    <!-- the article (1, 2, 3, ...).                             -->
+    <!-- Number theorems, equations, figures and tables within each  -->
+    <!-- section (Theorem 2.3, equation (3.1), Figure 5.1), as in the -->
+    <!-- original paper.  Figures and tables share their own counter. -->
     <numbering>
-        <blocks level="0"/>
-        <equations level="0"/>
+        <blocks level="1"/>
+        <equations level="1"/>
+        <figures level="1" distinct="yes"/>
     </numbering>
     <common>
         <!-- When writing an article for a specific journal, you can   -->

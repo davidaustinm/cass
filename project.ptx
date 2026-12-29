@@ -7,8 +7,14 @@
   <targets>
     <!-- One pair of targets per paper; each paper's HTML is deployed -->
     <!-- to its own directory on GitHub Pages.                        -->
-    <target name="howe" format="html" source="howe/main.ptx" deploy-dir="howe" />
-    <target name="howe-print" format="pdf" source="howe/main.ptx" />
+    <target name="howe" format="html" source="howe/main.ptx"
+            publication="howe.ptx" deploy-dir="howe" />
+    <target name="howe-print" format="pdf" source="howe/main.ptx"
+            publication="howe.ptx" />
+    <target name="campbell-nevins" format="html" source="campbell-nevins/main.ptx"
+            publication="campbell-nevins.ptx" deploy-dir="campbell-nevins" />
+    <target name="campbell-nevins-print" format="pdf" source="campbell-nevins/main.ptx"
+            publication="campbell-nevins.ptx" />
   </targets>
 </project>
 

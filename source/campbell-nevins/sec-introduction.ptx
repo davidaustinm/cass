@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<section xml:id="sec-introduction">
+  <title>Introduction</title>
+
+  <p>
+    The complex representations of <m>p</m>-adic algebraic groups are of
+    great interest, both in their own right and in what they can reveal
+    through the Langlands program in number theory. The representation theory
+    of <m>p</m>-adic groups also often mirrors the theory for real Lie groups,
+    and it is especially interesting to see how analogous results will
+    develop.
+  </p>
+
+  <p>
+    To this end, one goal is to examine the finer structure of
+    representations by considering their restrictions to compact open
+    subgroups. The theory of types promises that one can classify
+    representations in the Bernstein decomposition by identifying, among
+    certain representations of compact open subgroups, which ones they
+    contain. In contrast, in the theory of real Lie groups, the maximal
+    compact subgroups have a crucial role, encoding as they do all the
+    topology of the group, and one classifies irreducible unitary
+    representations by classifying the irreducible Harish-Chandra modules. Our
+    interest is to explore the extent to which information about the
+    representations of the <m>p</m>-adic group resides in the maximal compact
+    subgroup.
+  </p>
+
+  <p>
+    Representations of compact subgroups of <m>p</m>-adic groups are very
+    tangible at a number of levels. First, the representations of
+    sufficiently small (exponentiable) compact open subgroups can all be
+    constructed using Kirillov theory, as shown by Howe
+    <xref ref="bib-H2"/>. Secondly, each compact open subgroup is pro-finite
+    and consequently its representation theory is largely determined by the
+    representation theory of Lie groups over finite local rings. Finally, any
+    admissible representation of a <m>p</m>-adic group decomposes with finite
+    multiplicity upon restriction to a compact open subgroup and so one can
+    expect to recover information about the original representation by
+    examining these constituents.
+  </p>
+
+  <p>
+    That said, the maximal compact subgroups are not exponentiable so Howe's
+    theory does not apply. Furthermore the representation theory of Lie
+    groups over local rings is just beginning to see significant progress
+    (see, for example, <xref ref="bib-L"/>). Therefore one objective of this
+    study is to provide some interchange between the representation theories
+    of <m>p</m>-adic groups and of Lie groups over local rings.
+  </p>
+
+  <p>
+    Let <m>\kk</m> be a <m>p</m>-adic field (that is, a local
+    non-archimedean field) and denote by <m>\cR</m> its integer ring. In this
+    paper we consider the group <m>G = \GL(3, \kk)</m> and let
+    <m>K = \GL(3, \cR)</m> be a maximal compact subgroup. In
+    <xref ref="bib-CN"/>, the authors considered unramified principal series
+    representations and showed how their restriction to <m>K</m> decomposed
+    as per the double cosets in <m>K</m> of smaller compact open subgroups
+    <m>C_\vc</m> (defined in <xref ref="sec-notation"/>). In
+    <xref ref="bib-CN"/>, the added assumption that the inducing character
+    was trivial on the compact part of the torus implied that every double
+    coset supported an intertwining operator of the representation, an
+    assumption we relax here.
+  </p>
+
+  <p>
+    This paper is organized as follows. In <xref ref="sec-notation"/> we set
+    our notation and recall some necessary results from
+    <xref ref="bib-CN"/>. The key calculation for determining the
+    decomposition is the determination of the double cosets in
+    <m>C_\vc\backslash K/C_\vd</m> which support intertwining operators for
+    the restricted principal series representation; this is the main result
+    in <xref ref="sec-double-cosets"/>. We go on to consider questions of
+    irreducibility in <xref ref="sec-irreducibility"/> and conclude with
+    several examples to illustrate these decompositions in
+    <xref ref="sec-examples"/>.
+  </p>
+
+  <p>
+    The question of parameterizing double cosets of the upper triangular
+    subgroup <m>B</m> in <m>K</m>, and more generally of the subgroups
+    <m>C_{(n,n,n)}</m> in <m>K</m>, has been visited and solved by several
+    authors with various goals in mind. In <xref ref="bib-OPV"/> the goal was
+    to look at which Bruhat decompositions would be independent of the
+    characteristic of the residue field; the answer was that only
+    <m>\GL(2, \kk)</m> has this property. This implies, in particular, that
+    the decomposition of principal series is essentially independent of
+    <m>p</m> for <m>\GL(2, \kk)</m> (see
+    <xref ref="bib-N bib-Si"/>) but will depend on the properties of
+    the residue field in all other cases.
+  </p>
+
+  <p>
+    Several authors have considered related questions on the decomposition of
+    representations of <m>p</m>-adic groups upon restriction to a maximal
+    compact subgroup. These include the work of Silberger on
+    <m>\GL(2, \kk)</m> <xref ref="bib-Si"/>, Nevins on <m>\SL(2, \kk)</m>
+    <xref ref="bib-N"/>, and Bader and Onn <xref ref="bib-BO"/> on the
+    Grassmann representation of <m>\GL(n, \kk)</m>. Paskunas proved that
+    every irreducible supercuspidal representation of <m>\GL(n, \kk)</m> has
+    a unique Bushnell<ndash/>Kutzko type appearing as a multiplicity
+    <m>1</m> component of the restriction to the maximal compact subgroup
+    <m>\GL(n, \cR)</m> <xref ref="bib-P"/>. Gregory Hill has also
+    constructed classes of representations of <m>\GL(n, \cR)</m>
+    <xref ref="bib-Hi"/>; a key part of his results was the determination of
+    the double cosets of the subgroups <m>C_{(0,j,j)}</m> in <m>K</m>.
+  </p>
+</section>
