@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<references xml:id="references">
+  <title>References</title>
+
+  <biblio type="raw" xml:id="bib-bruhat-distributions">
+    F. Bruhat, <title>Distributions sur un groupe localement compact et
+    applications à l'étude des représentations des groupes
+    <m>\mathfrak{p}</m>-adiques</title>, <journal>Bull. Soc. Math.
+    France</journal> <volume>89</volume> <year>1961</year>,
+    43<ndash/>75. MR 25 #4354.
+  </biblio>
+
+  <biblio type="raw" xml:id="bib-bruhat-representations">
+    F. Bruhat, <title>Sur les représentations des groupes classiques
+    <m>\mathfrak{p}</m>-adiques. I</title>, <journal>Amer. J.
+    Math.</journal> <volume>83</volume> <year>1961</year>,
+    321<ndash/>338. MR 23 #A3184.
+  </biblio>
+
+  <biblio type="raw" xml:id="bib-iwahori-matsumoto">
+    N. Iwahori and H. Matsumoto, <title>On some Bruhat decomposition and
+    the structure of the Hecke rings of <m>\mathfrak{p}</m>-adic Chevalley
+    groups</title>, <journal>Inst. Hautes Études Sci. Publ.
+    Math.</journal> <number>25</number> <year>1965</year>,
+    5<ndash/>48. MR 32 #2486.
+  </biblio>
+
+  <biblio type="raw" xml:id="bib-macdonald">
+    I. G. MacDonald, <title>Spherical functions on a
+    <m>\mathfrak{p}</m>-adic Chevalley group</title>, <journal>Bull.
+    Amer. Math. Soc.</journal> <volume>74</volume>
+    <year>1968</year>, 520<ndash/>525.
+    MR 36 #5141.
+  </biblio>
+
+  <biblio type="raw" xml:id="bib-satake">
+    I. Satake, <title>Theory of spherical functions on reductive algebraic
+    groups over <m>p</m>-adic fields</title>, <journal>Inst. Hautes Études
+    Sci. Publ. Math.</journal> <number>18</number>
+    <year>1963</year>, 5<ndash/>69.
+    MR 33 #4059.
+  </biblio>
+</references>

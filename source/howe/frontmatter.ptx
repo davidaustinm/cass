@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<frontmatter>
+  <bibinfo>
+    <author>
+      <personname>Roger E. Howe</personname>
+      <department>Department of Mathematics</department>
+      <institution>State University of New York at Stony Brook</institution>
+      <location>Stony Brook, New York 11790</location>
+      <support>
+        Work partially supported by NSF grants GP-7952X3 and GP-19587, and
+        the State University of New York Research Foundation.
+      </support>
+    </author>
+    <date>
+      Received by the editors February 14, 1972. Published in
+      Transactions of the American Mathematical Society, Volume 177,
+      March 1973, pages 275<ndash/>286.
+    </date>
+    <keywords authority="msc" variant="1970">
+      <keyword primary="yes">22E50</keyword>
+    </keywords>
+    <keywords>
+      <keyword>p-adic field</keyword>
+      <keyword>Gl(n)</keyword>
+      <keyword>principal series</keyword>
+      <keyword>spherical functions</keyword>
+      <keyword>intertwining operator</keyword>
+    </keywords>
+  </bibinfo>
+
+  <titlepage>
+    <titlepage-items/>
+  </titlepage>
+
+  <abstract>
+    <p>
+      The entire principal series of <m>G = \Gl_n(F)</m>, for a
+      <m>p</m>-adic field <m>F</m>, is analyzed after the manner of the
+      analysis of Bruhat and Satake for the spherical principal series.
+      If <m>K</m> is the group of integral matrices in <m>\Gl_n(F)</m>,
+      then a <q>principal series</q> of representations of <m>K</m> is
+      defined. It is shown that precisely one of these occurs, and only
+      once, in a given principal series representation of <m>G</m>.
+      Further, the spherical function algebras attached to these
+      representations of <m>K</m> are all shown to be abelian, and their
+      explicit spectral decomposition is accomplished using the principal
+      series of <m>G</m>. Computation of the Plancherel measure is reduced
+      to MacDonald's computation for the spherical principal series, as is
+      computation of the spherical functions themselves.
+    </p>
+  </abstract>
+</frontmatter>

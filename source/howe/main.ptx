@@ -1,0 +1,1094 @@
+<?xml version='1.0' encoding='utf-8'?>
+<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+
+  <docinfo>
+    <directories external="../../assets"/>
+    <document-id>howe-GlnPrincipalSeries</document-id>
+
+    <macros>
+      \newcommand{\Gl}{\mathit{Gl}}
+      \newcommand{\Sl}{\mathit{Sl}}
+      \newcommand{\Sph}{\mathcal{S}}
+      \newcommand{\Poin}{\mathcal{P}}
+      \newcommand{\Ad}{\operatorname{Ad}}
+      \newcommand{\ord}{\operatorname{ord}}
+      \newcommand{\diag}{\operatorname{diag}}
+      \newcommand{\C}{\mathbf{C}}
+      \newcommand{\PS}{\mathrm{P.S.}}
+    </macros>
+  </docinfo>
+
+  <article xml:id="howe-principal-series">
+    <title>On the principal series of <m>\mathit{Gl}_n</m> over <m>p</m>-adic fields</title>
+
+    <xi:include href="./frontmatter.ptx" />
+
+    <p>
+      Here we seek to illustrate, in the simplest case, the principal series
+      of <m>\Gl_n</m>, some facts which should be general features of
+      harmonic analysis on semisimple <m>p</m>-adic groups; that is, they
+      should hold to a large extent both for other series of representations
+      of <m>\Gl_n</m>, and for other semisimple groups. The main point I wish
+      to clarify is the relation between harmonic analysis on <m>\Gl_n</m>
+      itself and on certain compact subgroups.
+    </p>
+
+    <p>
+      We will begin with a review of the construction and basic facts of
+      irreducibility and equivalence of the principal series. Then we will
+      define the principal series for the standard maximal compact subgroup,
+      and show the relation between the two by the study of the associated
+      algebras of spherical functions.
+    </p>
+
+    <p>
+      We will need notation. Let <m>F</m> be a <m>p</m>-adic field,
+      <m>R</m> its ring of integers, <m>\pi</m> a prime element. Let
+      <m>\overline{F} = R/\pi R</m> be the residue class field, of order
+      <m>q = p^a</m>.
+    </p>
+
+    <p>
+      Write <m>G = \Gl_n(F)</m>. <m>B</m> is the Borel subgroup of upper
+      triangular matrices, <m>N</m> the group of unipotent upper triangular
+      matrices, <m>A</m> the diagonal matrices, <m>W</m> the Weyl group of
+      permutation matrices, <m>P</m> any parabolic subgroup containing
+      <m>B</m>, <m>N_P</m> the unipotent radical of <m>P</m>,
+      <m>N_P'</m> the opposite group to <m>N_P</m>, and <m>M_P</m> the
+      standard (block diagonal) levi component of <m>P</m>.
+    </p>
+
+    <p>
+      Let <m>G_0 = K = \Gl_n(R)</m> be the standard maximal compact subgroup
+      of <m>G</m>. Write <m>B_0, N_0, A_0</m>, etc., for <m>B \cap K</m>,
+      <m>N \cap K</m>, <m>A \cap K</m>, etc.
+    </p>
+
+    <p>
+      Let <m>K_i = 1 + \pi^i M_n(R)</m> for <m>i \geq 1</m>. Then
+      <m>\overline{G} = K/K_1 = \Gl_n(\overline{F})</m>. Write
+      <m>\overline{B}, \overline{N}, \overline{A}</m>, etc., for
+      <m>B_0/B_0 \cap K_1</m>, <m>N_0/N_0 \cap K_1</m>, etc. Write
+      <m>\widetilde{B}, \widetilde{N}, \widetilde{A}</m>, etc., for the
+      inverse image of <m>\overline{B}, \overline{N}, \overline{A}</m>, etc.,
+      in <m>K</m>. Note <m>\widetilde{N}</m> is a maximal pro-<m>p</m>
+      subgroup of <m>G</m>.
+    </p>
+
+    <p>
+      As is well known, we have the decompositions <m>G = KB</m>,
+      <m>B = A \cdot N</m>, with <m>N</m> normal in <m>B</m>. <m>N</m> is
+      also the derived subgroup of <m>B</m>. Somewhat more precisely, if
+      <m>D</m> denotes the group of diagonal matrices whose entries are
+      powers of <m>\pi</m>, then <m>A = D \cdot A_0</m>, and
+      <m>G = KDN</m>, and any <m>g \in G</m> may be written
+      <m>g = kdn</m>, with <m>d \in D</m> and unique, and <m>k</m>
+      determined up to right multiplication by <m>n \in N_0</m>.
+    </p>
+
+    <p>
+      Let <m>dg, dk, db, da, dn</m> denote left Haar measures on <m>G</m>,
+      <m>K</m>, <m>B</m>, <m>A</m>, and <m>N</m> respectively. We suppose
+      the total measures of <m>K, A_0, B_0, N_0</m> are all <m>1</m>.
+      Define a function <m>\delta</m> on <m>D</m> by
+      <m>\delta(d) = q^{2\rho(d)}</m>, where
+      <md>
+        <mrow>2\rho(d) = \sum_{i > j} m_i - m_j \quad\text{and}\quad
+          d = \diag(\pi^{m_i}) =
+          \begin{pmatrix}
+            \pi^{m_1} &amp; &amp; 0 \\
+            &amp; \ddots &amp; \\
+            0 &amp; &amp; \pi^{m_n}
+          \end{pmatrix}.</mrow>
+      </md>
+      Note <m>\delta</m> is multiplicative. Extend it to a multiplicative
+      function on <m>A</m> by letting it be <m>1</m> on <m>A_0</m>. Then
+      <m>d(ana^{-1}) = \delta(a)\,dn</m>, and with the above normalizations
+      <m>db = da\,dn</m> and <m>dg = dk\,\delta(a)\,db</m>. That is,
+      <m>\int_B f(b)\,db = \int_{A \times N} f(an)\,da\,dn</m>, and
+      <m>\int_G f(g)\,dg = \int_{K \times A \times N} f(kan)\delta(a)\,dk\,da\,dn</m>.
+    </p>
+
+    <p>
+      From the formula, it follows that, on the space of continuous functions
+      on <m>G</m> such that <m>f(gan) = f(g)\delta^{-1}(a)</m>, the integral
+      <m>\int_K f(k)\,dk</m> defines a functional invariant under left
+      translations.
+    </p>
+
+    <p>
+      The principal series may be defined as the collection of (unitary)
+      representations of <m>G</m> induced from linear characters on
+      <m>B</m>. To be explicit, let <m>\psi</m> be a unitary character of
+      <m>A</m>. Define <m>\psi</m> on <m>B</m> by
+      <m>\psi(an) = \psi(a)</m>. This yields all linear characters of
+      <m>B</m>. Consider the continuous functions <m>f</m> on <m>G</m> such
+      that <m>f(gan) = f(g)\psi(a)\delta(a)^{-1/2}</m>. <m>G</m> acts on the
+      left on this space: <m>L_g(f)(h) = f(g^{-1}h)</m>. According to the
+      remark above the bilinear form
+      <m>\langle f_1, f_2\rangle = \int_K f_1(k)\overline{f_2(k)}\,dk</m> is
+      invariant under the action of <m>G</m>. (Note the <m>f_i</m> are
+      determined by their restrictions to <m>K</m>.) Completing in the norm
+      attached to this inner product, we get a unitary representation
+      <m>U(\psi)</m><mdash/>the principal series representation attached to
+      <m>\psi</m>. As <m>\psi</m> varies over <m>\widehat{A}</m> (the
+      Pontryagin dual of <m>A</m>) we get the principal series. (One may also
+      consider <m>\psi</m> nonunitary. Then one gets the <q>analytically
+      continued principal series</q>, a series of nonunitary representations.
+      Of these <m>U(\psi)</m> and <m>U(\psi^{-1})</m> are contragredient to
+      one another.)
+    </p>
+
+    <p>
+      The basic facts on irreducibility and equivalence of the principal
+      series are summarized by the following theorem.
+    </p>
+
+    <theorem xml:id="thm-A">
+      <statement>
+        <p>
+          If <m>\psi</m> is nondegenerate, that is, stabilized by no element
+          of the Weyl group acting on <m>\widehat{A}</m>, then
+          <m>U(\psi)</m> is irreducible. If <m>\psi_1, \psi_2</m> belong to
+          the same orbit of the Weyl group, and <m>U(\psi_1)</m>,
+          <m>U(\psi_2)</m> are irreducible, then they are equivalent. If
+          <m>\psi_1, \psi_2</m> are in different orbits <m>U(\psi_1)</m>,
+          <m>U(\psi_2)</m> are disjoint.
+        </p>
+      </statement>
+    </theorem>
+
+    <p>
+      About the proof, see <xref ref="bib-bruhat-distributions"/>.
+    </p>
+
+    <p>
+      Since <m>A = D \times A_0</m>,
+      <m>\widehat{A} = \widehat{D} \times \widehat{A}_0</m>.
+      <m>\widehat{D}</m> is a torus, and <m>\widehat{A}_0</m> is a discrete
+      torsion group. Thus the cosets of <m>\widehat{D}</m>, the sets of
+      <m>\psi</m> which restrict to a given fixed <m>\psi_0</m> on
+      <m>A_0</m>, are the connected components of <m>\widehat{A}</m>, and
+      <m>\widehat{A}</m> is the discrete union of them. Thus the principal
+      series breaks up naturally into subseries
+      <m>\PS(\psi_0) = \{U(\psi),\ \psi|_{A_0} = \psi_0\}</m>. We will call
+      <m>\PS(\psi_0)</m> the principal series attached to <m>\psi_0</m>.
+    </p>
+
+    <p>
+      Now we wish also to attach to <m>\psi_0</m> a representation of
+      <m>K</m>, and we will refer to the collection of representations of
+      <m>K</m> so constructed as the principal series for <m>K</m>.
+      (Actually, there are several ways to realize these representations. We
+      want to define them in such a way as to emphasize the similarity and
+      relation to the principal series of <m>G</m>. It is convenient to do
+      this only for certain <m>\psi_0</m>; however, these <m>\psi_0</m> do
+      represent every <m>W</m>-orbit in <m>\widehat{A}_0</m>, and so
+      <xref ref="thm-A"/> shows they are enough.)
+    </p>
+
+    <p>
+      Let <m>S = R^{\times}</m> denote the multiplicative group of units of
+      <m>R</m>. Define <m>S_i \subseteq S</m> for <m>i \geq 1</m> by
+      <m>S_i = 1 + \pi^i R</m>. For <m>\phi \in \widehat{S}</m>, define the
+      conductor of <m>\phi</m> to be the largest <m>S_i</m> contained in
+      <m>\ker\phi</m>. Put <m>|\phi|_{\widehat{S}} = q^i</m> (and
+      <m>|1|_{\widehat{S}} = 0</m>). Then
+      <m>d_{\widehat{S}}(\phi_1, \phi_2) = |\phi_1\phi_2^{-1}|_{\widehat{S}}</m>
+      is a symmetric, invariant ultrametric distance on <m>\widehat{S}</m>.
+    </p>
+
+    <p>
+      We have <m>A_0 \simeq S^n</m> in the obvious way, so a character
+      <m>\psi_0</m> of <m>A_0</m> is specified by an <m>n</m>-tuple of
+      characters <m>(\phi_1, \ldots, \phi_n)</m> of <m>S</m>. The action of
+      the Weyl group in these coordinates is simply given by permuting the
+      <m>\phi_j</m>'s. Hence, modulo conjugation by <m>W</m>, we may assume
+      the <m>\phi_j</m>'s are arranged in some specified order. The order in
+      which we are interested is that of the following lemma.
+    </p>
+
+    <lemma xml:id="lem-ultrametric-order">
+      <statement>
+        <p>
+          Let <m>X</m> be an ultrametric space, with metric
+          <m>d(\ ,\ )</m>, and let <m>Y \subseteq X</m> finite subset. Then
+          the elements of <m>Y</m> may be arranged in an order
+          <m>y_1, \ldots, y_n</m> such that if <m>i \lt j \lt k</m>, then
+          <m>d(y_i, y_j) \leq d(y_i, y_k) \geq d(y_j, y_k)</m>.
+        </p>
+      </statement>
+      <proof>
+        <p>
+          Choose, among the elements of <m>Y</m>, two whose mutual distance
+          is maximum. Call them <m>a, b</m>. Define
+          <m>Z_1 = \{y \in Y,\ d(a, y) \lt d(a, b)\}</m> and
+          <m>Z_2 = Y - Z_1 = \{y \in Y,\ d(a, y) = d(a, b)\}</m>. Then if
+          <m>x_i \in Z_i</m>, <m>d(x_1, x_2) = d(a, b)</m>. For, if
+          <m>d(x_1, x_2) \lt d(a, b)</m>, then
+          <m>d(a, x_2) \leq \max(d(a, x_1), d(x_1, x_2)) \lt d(a, b)</m>,
+          and <m>x_2 \in Z_1</m>. Since <m>Z_1, Z_2</m> are nonempty, we may
+          by induction assume they may be ordered according to the lemma.
+          Then juxtaposing the two orderings orders <m>Y</m> in the proper
+          way.
+        </p>
+      </proof>
+    </lemma>
+
+    <p>
+      Suppose now the <m>\phi_i</m> are arranged according to
+      <xref ref="lem-ultrametric-order"/>. Then in particular, if
+      <m>\phi_i = \phi_k</m>, <m>\phi_j = \phi_k</m> for
+      <m>i \leq j \leq k</m>. Put
+      <m>d_{ij} = d_{\widehat{S}}(\phi_i, \phi_j)</m>. Then
+      <m>d_{ik} = \max(d_{ij}, d_{jk})</m> for <m>i \leq j \leq k</m>. Let
+      <m>|\ |_F</m> be the usual ultrametric absolute value on <m>F</m>.
+      Consider the set <m>Y</m> of matrices <m>M = \{m_{ij}\}</m> such that
+      <m>|m_{ij}| \leq 1</m>, and <m>|m_{ij}|d_{ij} \leq 1</m> for
+      <m>i \gt j</m>. Then if <m>M, N \in Y</m>, we have <m>MN = O</m>, with
+      <m>o_{ik} = \sum_{l=1}^n m_{il}n_{lk}</m>. Obviously
+      <m>|o_{ij}| \leq 1</m> for all <m>i, j</m>. Moreover, if
+      <m>i \gt j</m>, and <m>l \leq j</m>,
+      <m>|m_{il}n_{lj}| \leq |d_{il}|^{-1} \leq |d_{ij}|^{-1}</m>; if
+      <m>j \lt l \leq i</m>, then
+      <m>|m_{il}n_{lj}| \leq \min(d_{il}^{-1}, d_{lj}^{-1}) = d_{ij}^{-1}</m>;
+      if <m>i \lt l</m>, then
+      <m>|m_{il}n_{lj}| \leq |n_{lj}| \leq d_{lj}^{-1} \leq d_{ij}^{-1}</m>.
+      Hence <m>|o_{ij}|d_{ij} \leq 1</m> also, and <m>Y</m> is closed under
+      multiplication. Put <m>H = H_{\psi_0} = K \cap Y</m>. <m>H</m> is
+      clearly an open subgroup of <m>K</m>, containing <m>B_0</m>.
+    </p>
+
+    <p>
+      Now consider the subset <m>Z</m> of <m>Y</m> consisting of matrices
+      <m>M</m> such that <m>m_{ij} = 0</m> if <m>i \gt j</m> and
+      <m>d_{ij} \gt 0</m>. Then <m>M</m> is closed under multiplication also,
+      and <m>M \cap H = P_0 = P \cap K</m> for some parabolic subgroup
+      <m>P</m> of <m>G</m>. (We note that, in the framework of <m>B</m>-<m>N</m>
+      pairs, <m>P</m> is the parabolic subgroup associated to the isotropy
+      group in <m>W</m> of <m>\psi_0</m>. In particular, if <m>\psi_0</m> is
+      nondegenerate, i.e., if <m>\phi_i \neq \phi_j</m> for
+      <m>i \neq j</m>, then <m>P = B</m>.)
+    </p>
+
+    <p>
+      Next, let <m>J</m> be the subgroup of <m>H</m> consisting of matrices
+      of the form <m>1 + N</m>, where <m>n_{ij} = 0</m> unless
+      <m>i \gt j</m> and <m>d_{ij} \gt 0</m>. Clearly
+      <m>P_0 \cap J = \{1\}</m>, and the decomposition <m>H = JP_0</m>, that
+      is, every <m>h \in H</m> may be uniquely written <m>h = jp</m>,
+      <m>j \in J</m>, <m>p \in P_0</m>, is a special case of the following
+      lemma, which is proved by a very simple approximation argument.
+    </p>
+
+    <lemma xml:id="lem-JP0">
+      <statement>
+        <p>
+          Suppose <m>\widetilde{P} \supseteq H \supseteq P_0</m> for some
+          open compact subgroup <m>H</m>, and some <m>P \supseteq B</m>.
+          Then if <m>J = H \cap N_P'</m>, we have <m>H = JP_0</m>, and also,
+          since <m>P_0 = (M_P)_0(N_P)_0</m>,
+          <m>H = J(M_P)_0(N_P)_0</m>. Any permutation of the factors is
+          permissible.
+        </p>
+      </statement>
+    </lemma>
+
+    <p>
+      By construction, it is clear that <m>\psi_0</m> defines a character on
+      <m>P_0</m>. I claim that in fact <m>\psi_0</m> extends to a character
+      of <m>H</m>, trivial on <m>J</m>. To show this suppose
+      <m>P = P^1 \subseteq P^2 \subseteq \cdots \subseteq P^l = G</m> is the
+      sequence of parabolics defined as follows. Let
+      <m>i_1, \ldots, i_l</m> be determined by the criteria:
+      <m>\phi_{i_j} \neq \phi_{i_k}</m> if <m>j \neq k</m>, but
+      <m>\phi_j = \phi_{i_k}</m> if <m>i_{k-1} \lt j \leq i_k</m>. Then
+      <m>P^k</m> is the parabolic consisting of elements
+      <m>M = (m_{ij})</m> with <m>m_{ij} = 0</m> if <m>i \gt i_k</m>,
+      <m>i \gt j</m> and <m>d_{ij} \gt 0</m>; <m>P^{l-1} = Q</m> is a
+      maximal parabolic, and we may assume by induction that <m>\psi_0</m>
+      may be extended to <m>Q \cap H</m>. Put <m>H \cap M_Q = Y</m>,
+      <m>H \cap N_Q = Z</m>, and <m>H \cap N_Q' = J \cap N_Q' = X</m>. Then
+      <m>H = XYZ</m> and <m>Y</m> normalizes <m>X</m> and <m>Z</m>, and
+      <m>YZ = Q \cap H</m>, and <m>X</m> and <m>Z</m> are abelian. Extend
+      <m>\psi_0</m> to <m>H</m> by the formula
+      <m>\psi_0(xyz) = \psi_0(yz)</m>. We must verify that <m>\psi_0</m> is
+      still multiplicative. We have
+      <md>
+        \psi_0(x_1y_1z_1x_2y_2z_2)
+        = \psi_0(x_1y_1x_2y_1^{-1}y_1x_2^{-1}z_1x_2y_2z_2)
+        = \psi_0(y_1x_2^{-1}z_1x_2y_2).
+      </md>
+      Now if <m>x_2 = 1 + a</m>, then <m>x_2^{-1} = 1 - a</m>. Also, let
+      <m>z_1 = 1 + b</m>. Then
+      <m>x_2^{-1}z_1x_2 = (1 - a)(1 + b)(1 + a) = 1 + b + [b, a] - aba</m>.
+      Put <m>\alpha = -aba</m>, <m>\beta = [b, a]</m>, <m>\gamma = b</m>.
+      Then
+      <md>
+        x_2^{-1}z_1x_2 = 1 + \alpha + \beta + \gamma
+        = (1 + \alpha(1 + \beta)^{-1})
+          (1 + \beta - \alpha(1 + \beta)^{-1}\gamma)
+          (1 + (1 + \beta)^{-1}\gamma),
+      </md>
+      the factors being in <m>X</m>, <m>Y</m>, <m>Z</m> respectively. Call
+      the middle one <m>y_3</m>. Then
+      <md>
+        \psi_0(y_1x_2^{-1}z_1x_2y_2) = \psi_0(y_1y_3y_2)
+        = \psi_0(y_1)\psi_0(y_2)\psi_0(y_3)
+        = \psi_0(x_1y_1z_1)\psi_0(x_2y_2z_2)\psi_0(y_3).
+      </md>
+      Thus we must show <m>\psi_0(y_3) = 1</m>. Multiplying <m>\psi_0</m> by
+      a character of <m>K</m> if necessary, which will not affect our
+      arguments, allows us to assume <m>\phi_n = \phi_{i_l} = 1</m>. Now
+      <m>y_3 = (1 + \beta)(1 - (1 + \beta)^{-1}\alpha(1 + \beta)^{-1}\gamma)</m>,
+      and a brief calculation shows, if
+      <m>(1 + \beta)^{-1}\alpha(1 + \beta)^{-1}\gamma = \{a_{ij}\}</m> then
+      <m>a_{ij} = 0</m> unless <m>i \gt i_{l-1}</m>,
+      <m>j \gt i_{l-1}</m>. Hence, by our normalization of <m>\phi_n</m>,
+      <m>\psi_0(y_3) = \psi_0(1 + \beta)</m>. Now <m>\beta = ba - ab</m>,
+      and by the same reasoning as just above
+      <m>\psi_0(y_3) = \psi_0(1 + ba)</m>. Write <m>ba = \{c_{ij}\}</m>. Then
+      direct computation shows <m>|c_{ij}| \lt d_{nj}^{-1}</m>. From this, it
+      is a simple matter to see that <m>1 + ba = n_1'dn_2</m>, with
+      <m>n_1' \in N_0'</m>, <m>d \in A_0</m>, <m>n_2 \in N_0</m>, and
+      <m>d = \diag(d_1 \cdots d_n)</m>, with
+      <m>|d_j - 1| \lt d_{nj}^{-1}</m>. Then
+      <m>\psi_0(y_3) = \psi_0(d)</m>. But from the definition of the
+      <m>d_{nj}</m>'s, and since <m>\phi_n = 1</m>, we finally see
+      <m>\psi_0(d) = 1</m>.
+    </p>
+
+    <p>
+      Let now <m>V(\psi_0)</m> be the representation of <m>K</m> induced
+      from <m>\psi_0</m> on <m>H</m>. We call the collection of these
+      representations the principal series of <m>K</m>.
+    </p>
+
+    <theorem xml:id="thm-1">
+      <statement>
+        <p>
+          <m>V(\psi_0)</m> is irreducible. For
+          <m>U(\psi) \in \PS(\psi_0)</m>, <m>Y(\psi_0)</m>, the restriction
+          of <m>U(\psi)</m> to <m>K</m>, contains <m>V(\psi_0)</m> exactly
+          once. If <m>\psi_0'</m> is not in the <m>W</m>-orbit of
+          <m>\psi_0</m>, then <m>U(\psi')</m> restricted to <m>K</m> does not
+          contain <m>V(\psi_0)</m>. If <m>V(\psi_0)</m>,
+          <m>V(\psi_0')</m> are defined, then they are equivalent if and
+          only if <m>\psi_0</m> and <m>\psi_0'</m> belong to the same
+          <m>W</m>-orbit.
+        </p>
+      </statement>
+      <proof>
+        <p>
+          It is easily seen from the definition of <m>U(\psi)</m>, that the
+          restriction of <m>U(\psi)</m> to <m>K</m> is just the
+          representation of <m>K</m> induced from <m>\psi_0</m> on
+          <m>B_0</m>. Clearly then <m>V(\psi_0)</m> is a subrepresentation of
+          <m>Y(\psi_0)</m>. Thus, if we can show the intertwining number of
+          <m>Y(\psi_0)</m> and <m>V(\psi_0)</m> is one, then
+          <m>V(\psi_0)</m> is a fortiori irreducible, as well as being
+          contained in <m>Y(\psi_0)</m> only once. Similarly, if
+          <m>V(\psi_0)</m> is not contained in <m>Y(\psi_0')</m>,
+          <m>V(\psi_0)</m> must be different from <m>V(\psi_0')</m>. Also
+          noting that it is obvious that if <m>\psi_0, \psi_0'</m> are in the
+          same <m>W</m>-orbit, then <m>V(\psi_0)</m> and <m>V(\psi_0')</m>
+          intertwine at least once, we see that to prove all statements, we
+          need only compute the intertwining number of <m>V(\psi_0)</m> and
+          <m>Y(\psi_0')</m>.
+        </p>
+
+        <p>
+          For <m>k \in K</m>, let <m>\Ad(k)(H) = kHk^{-1}</m>, and
+          <m>\Ad^*(k)(\psi_0)(khk^{-1}) = \psi_0(h)</m>. It is well known
+          that the intertwining number of <m>V(\psi_0)</m> and
+          <m>Y(\psi_0')</m> is given by the number of <m>(B_0, H)</m> double
+          cosets <m>B_0kH</m>, such that <m>\psi_0'</m> and
+          <m>\Ad^*k(\psi_0)</m> agree on <m>B_0 \cap kHk^{-1}</m>. From
+          <xref ref="bib-iwahori-matsumoto"/>, we know that, if
+          <m>\{w_i\}</m> are a set of coset representatives of <m>W</m> mod
+          <m>W_P</m>, where <m>W_P</m> is the isotropy group of
+          <m>\psi_0</m>, then
+          <m>K = \bigcup_i B_0w_i\widetilde{P}</m>. Hence, if <m>\{x_j\}</m>
+          are a set of coset representatives for <m>J</m> in
+          <m>N_P' \cap K_1</m> we certainly have
+          <m>K = \bigcup_{i,j} B_0w_ix_jH</m>.
+        </p>
+
+        <p>
+          Write <m>\psi_0 = (\phi_1, \ldots, \phi_n)</m> and
+          <m>\psi_0' = (\phi_1', \ldots, \phi_n')</m>, and define
+          <m>d_{A_0}(\psi_0, \psi_0') = \max d_{\widehat{S}}(\phi_i, \phi_i')</m>.
+          Since <m>Y(\psi_0')</m> is, by <xref ref="thm-A"/>, a function only
+          of the <m>W</m>-orbit of <m>\psi_0'</m>, we may choose
+          <m>\psi_0'</m> in that orbit so that
+          <m>d_{A_0}(\psi_0, \psi_0') \leq d_{A_0}(\psi_0, \Ad^*w(\psi_0'))</m>
+          for any <m>w \in W</m>.
+        </p>
+
+        <p>
+          Since <m>x_j \in K_1</m>, and <m>K_a \subseteq H</m>, where
+          <m>q^a = d_{1n} = \max d_{ij}</m>, we see that
+          <m>A_0 \cap K_{a-1} \in B_0 \cap kHk^{-1}</m> for any
+          <m>k = w_ix_j</m>. Hence, if <m>B_0kH</m> is to support an
+          intertwining operator <m>\psi_0'</m> and <m>\Ad^*w(\psi_0)</m> must
+          agree on <m>A_0 \cap K_{a-1}</m>. By our choice of <m>\psi_0'</m>,
+          it follows that in particular <m>\psi_0</m> and <m>\psi_0'</m>
+          agree on <m>A_0 \cap K_{a-1}</m>.
+        </p>
+
+        <p>
+          Now if <m>\theta</m> is any linear character of <m>K</m>, then
+          clearly, the intertwining number of <m>V(\psi_0)</m> and
+          <m>Y(\psi_0')</m> is the same as that of
+          <m>V(\psi_0 \cdot \theta)</m> and <m>Y(\psi_0' \cdot \theta)</m>.
+          Moreover,
+          <m>d_{A_0}(\psi_0, \psi_0') \leq d_{A_0}(\psi_0, \Ad^*w(\psi_0'))</m>
+          if and only if the same holds for <m>\psi_0 \cdot \theta</m> and
+          <m>\psi_0' \cdot \theta</m>. Therefore, we may normalize
+          <m>\psi_0</m> so that, for example, <m>\phi_1 = 1</m>, without loss
+          of generality. From now on, therefore, we take <m>\phi_1 = 1</m>.
+        </p>
+
+        <p>
+          Now let <m>j_0 = \max\{j : d_{1j} \lt d_{1n}\}</m>. Then, for
+          <m>j \leq j_0</m>, <m>\phi_j</m> is trivial on <m>S_{a-1}</m>,
+          because of our normalization, while <m>\phi_j</m> is nontrivial on
+          <m>S_{a-1}</m> for all <m>j \gt j_0</m>. It follows from our
+          previous observations that if <m>B_0w_ix_jH</m> supports an
+          intertwining operator, then <m>w_i</m> cannot interchange
+          <m>\phi_l</m> and <m>\phi_m</m> if <m>l \leq j_0 \lt m</m>.
+        </p>
+
+        <p>
+          Let <m>P_1</m> be the (maximal) parabolic consisting of elements
+          <m>M = \{m_{ij}\}</m> such that <m>m_{ij} = 0</m> if
+          <m>j \leq j_0 \lt i</m>. We have seen just above that
+          <m>B_0w_ix_jH</m> can support an intertwining operator only if
+          <m>w_i \in W_{P_1}</m>. Now we will show that, unless <m>x_j</m>
+          can also be chosen to be in <m>P_1</m>, then <m>B_0w_ix_jH</m>
+          cannot support an intertwining operator. Then the problem will be
+          reduced to two problems of lower rank, and by an obvious induction,
+          the result is proved.
+        </p>
+
+        <p>
+          Write <m>x_j = n_2n_1</m>, with <m>n_1 \in P_1</m> and
+          <m>n_2 \in N_{P_1}'</m>. Then <m>x_j</m> is determined modulo
+          <m>J</m>, so it can be taken in <m>P_1</m> if and only if
+          <m>n_2 \in J</m> if and only if <m>n_2 \in K_a</m>. If
+          <m>n_2 \notin K_a</m>, write <m>n_2 = 1 + T</m>,
+          <m>T = \{t_{ij}\}</m>. Put <m>b = \min_{i,j} \ord_F(t_{ij})</m>,
+          where <m>\ord_F</m> is the usual valuation on <m>F</m>, and choose
+          <m>l, m</m> such that <m>\ord_F(t_{lm}) = b</m>, but
+          <m>\ord_F(t_{ij}) \gt b</m> if either <m>i \gt l</m>,
+          <m>j = m</m> or <m>i = l</m>, <m>j \lt m</m>. Let
+          <m>E_{ml} = \{\delta_{im}\delta_{jl}\}</m> be the
+          <m>(m, l)</m>th matrix unit. Note that <m>b \lt a</m>. Put
+          <m>z = 1 + \pi^{a-b-1}rE_{ml}</m>, <m>r \in R</m>. Then
+          <m>z \in (N_{P_1})_0</m>.
+        </p>
+
+        <p>
+          Now <m>n_1</m> normalizes <m>(N_{P_1})_0</m>. Therefore we can find
+          <m>z_1 \in (N_{P_1})_0</m> such that <m>n_1z_1n_1^{-1} = z</m>.
+          Then
+          <md>
+            <mrow>x_jz_1x_j^{-1} = n_2zn_2^{-1}
+              &amp;= z + \pi^{a-b-1}r([T, E_{ml}] - TE_{ml}T)</mrow>
+            <mrow>&amp;= z(1 + z^{-1}(\pi^{a-b-1}r([T, E_{ml}] - TE_{ml}T)))
+              = z\alpha.</mrow>
+          </md>
+          From the properties of <m>T</m> listed above, it follows that
+          <m>\alpha</m> is in <m>(B_0 \cap K_{a-1}) \cdot K_a</m> and that it
+          has diagonal entries in <m>S_{a-1}</m> at the <m>l</m>th and
+          <m>m</m>th diagonal places. Since <m>x_j</m> normalizes
+          <m>(N_0 \cap K_{a-1}) \cdot K_a</m>, we can alter <m>z_1</m> by
+          some <m>y</m> in this group, so that
+          <m>x_jz_1yx_j^{-1} = \delta z</m>, where <m>\delta</m> is a
+          diagonal matrix with entries in <m>S_{a-1}</m> at the <m>l</m>th
+          and <m>m</m>th spots and <m>1</m>'s elsewhere. Moreover, by varying
+          <m>r</m> in the definition of <m>z</m>, we may make the <m>l</m>th
+          entry of <m>\delta</m> arbitrary in <m>S_{a-1}</m>. Thus, in
+          particular, by definition of <m>P_1</m>, and since
+          <m>w_i = w \in W_{\widetilde{P}_1}</m>, we have
+          <m>S_{a-1} \subseteq \ker\phi_{w(m)}</m> but
+          <m>S_{a-1} \not\subseteq \ker\phi_{w(l)}</m>. Thus, we may assume
+          that <m>\Ad^*w^{-1}(\psi_0)(\delta) \neq 1</m>.
+        </p>
+
+        <p>
+          Again, since <m>w_i \in W_{\widetilde{P}_1}</m>, we have
+          <m>\Ad w_ix_j(z_1y) = b \in B_0</m>. And since <m>\psi_0'</m> and
+          <m>\psi_0</m> agree on <m>A_0 \cap K_{a-1}</m>, we have
+          <m>\psi_0'(b) = \Ad^*w^{-1}(\psi_0)(\Ad x_j(z_1y))
+          = \Ad^*w^{-1}(\psi_0)(\delta z) \neq 1</m>. On the other hand, we
+          clearly have <m>\Ad^*w_ix_j\psi_0(b) = \psi_0(z_1y) = 1</m>, since
+          <m>z_1</m> and <m>y</m> are each in <m>\ker\psi_0</m> (for
+          different reasons). Thus <m>\psi_0'</m> and <m>\Ad^*\psi_0</m> do
+          not agree on <m>B_0 \cap \Ad w_ix_j(H)</m> unless <m>w_i</m> and
+          <m>x_j</m> can be taken in <m>P_1</m>, and <xref ref="thm-1"/> is
+          proved.
+        </p>
+      </proof>
+    </theorem>
+
+    <p>
+      Now let <m>\Sph(\psi_0)</m> denote the space of compactly supported
+      functions <m>f</m> on <m>G</m> such that
+      <m>f(h_1gh_2) = \psi_0(h_1)f(g)\psi_0(h_2)</m>, for
+      <m>h_1, h_2 \in H</m>. <m>\Sph(\psi_0)</m> is an algebra under
+      convolution, and the function which is <m>\psi_0</m> on <m>H</m> and
+      <m>0</m> elsewhere is the identity of <m>\Sph(\psi_0)</m> (if Haar
+      measure is renormalized so <m>H</m> has measure <m>1</m>). We refer to
+      <m>\Sph(\psi_0)</m> as the <m>\psi_0</m>-spherical function algebra.
+      Clearly each <m>(H, H)</m> double coset in <m>G</m> supports at most
+      one element of <m>\Sph(\psi_0)</m> up to scalar multiples. We want to
+      determine the <m>(H, H)</m> double cosets which actually do support
+      nonzero elements of <m>\Sph(\psi_0)</m>.
+    </p>
+
+    <p>
+      Let <m>P</m> again be the parabolic subgroup associated to
+      <m>\psi_0</m>. Let <m>\overline{W}</m> be the affine Weyl group, which
+      in our case is the semidirect product <m>W \times_s D</m>. Then, again
+      by <xref ref="bib-iwahori-matsumoto"/>, if <m>\{\overline{w}_i\}</m>
+      are representatives of the <m>(W_P, W_P)</m> double cosets in
+      <m>\overline{W}</m>, then also
+      <m>G = \bigcup_i \widetilde{P}\,\overline{w}_i\widetilde{P}</m>, the
+      union being disjoint. Hence, <m>\{x_j\}</m> again being a set of
+      representatives for <m>J</m> in <m>N_P' \cap K_1</m>, we see
+      <m>G = \bigcup_{i,j,k} Hx_j^{-1}\overline{w}_ix_kH</m>.
+    </p>
+
+    <p>
+      It is clear that, for any <m>d \in D</m>, <m>\psi_0</m> and
+      <m>\Ad^*d(\psi_0)</m> agree on <m>H \cap dHd^{-1}</m>. Therefore all
+      double cosets <m>HdH</m> support nontrivial elements of
+      <m>\Sph(\psi_0)</m>.
+    </p>
+
+    <lemma xml:id="lem-support">
+      <statement>
+        <p>
+          The cosets <m>HdH</m> are precisely the <m>(H, H)</m> double cosets
+          which support nontrivial elements of <m>\Sph(\psi_0)</m>.
+        </p>
+      </statement>
+      <proof>
+        <p>
+          This calculation is very similar in spirit and detail to the
+          calculation of <xref ref="thm-1"/>. First, we note that
+          <m>A_0 \cap K_{a-1}</m> is contained in
+          <m>(x_jHx_j^{-1}) \cap \overline{w}_ix_kHx_k^{-1}\overline{w}_i^{-1}</m>.
+          Furthermore, conjugation by <m>x_j</m>, <m>x_k</m> and the diagonal
+          part of <m>\overline{w}_i</m> does not change the values of
+          <m>\psi_0</m> on <m>A_0 \cap K_{a-1}</m>. Therefore, if <m>P_1</m>
+          is defined as before, we must once again have
+          <m>\overline{w}_i \in P_1</m>. Now put <m>x_j = n_1n_2</m>,
+          <m>x_k = m_1m_2</m>, with <m>n_1, m_1 \in (N_{P_1}')_0</m>, and
+          <m>n_2, m_2 \in P_1</m>. We see that if we can show if
+          <m>Hx_j^{-1}\overline{w}_ix_kH</m> supports an intertwining
+          operator, then <m>n_1^{-1}w_im_1 \in J_1\overline{w}_iJ_1</m>,
+          where <m>J_1 = N_{P_1}' \cap J</m>, then we will be done, by the
+          same sort of induction argument as in <xref ref="thm-1"/>.
+        </p>
+
+        <p>
+          There are essentially two cases. First, suppose <m>n_1 = 1</m>.
+          This covers the case when, although <m>n_1 \neq 1</m>,
+          <m>n_1^{-1}w_im_1 \in J_1\overline{w}_i(N_{P_1}' \cap K_1)</m>. By
+          symmetry, this also covers the case when <m>m_1 = 1</m>. Write
+          <m>m_1 = 1 + T</m>, with <m>T = \{t_{ij}\}</m>. Let
+          <m>E_{kl} = \{\delta_{ik}\delta_{jl}\}</m> be the
+          <m>(k, l)</m>th matrix coefficient. Then
+          <m>m_1 = \prod_{i,j}(1 + t_{ij}E_{ij})</m> (order is immaterial).
+          Since <m>m_1</m> is determined only up to an element of
+          <m>(\overline{w}_i^{-1}J_1\overline{w}_i) \cdot J_1 = X</m>, we may
+          and do assume that <m>t_{ij} = 0</m> unless
+          <m>1 + t_{ij}E_{ij} \notin X</m>. Now choose <m>(k, l)</m> such that
+          <m>|t_{kl}|_F \geq |t_{ij}|_F</m> for all <m>i, j</m>, and
+          <m>|t_{kl}|_F \gt |t_{ij}|_F</m> if <m>i \lt k</m>, <m>j = l</m>, or
+          <m>i = k</m>, <m>j \gt l</m>. We have seen in <xref ref="thm-1"/>
+          that we may find <m>z \in H</m>, such that
+          <m>z' = x_kzx_k^{-1} = 1 + rE_{lk} + rt_{kl}(E_{kk} - E_{ll})</m>,
+          with <m>\ord_F(r) + \ord_F(t_{kl}) = a - 1</m>. Moreover,
+          <m>z \in \ker\psi_0</m>, but <m>z' \notin \ker\psi_0</m> for
+          appropriate <m>r</m>. Now we see that if
+          <m>\overline{w}_iz'\overline{w}_i^{-1} \in H</m>, then it still does
+          not belong to <m>\ker\psi_0</m> for appropriate <m>r</m>. But if
+          <m>\overline{w}_iE_{kl}\overline{w}_i^{-1} = sE_{k'l'}</m>, then
+          <m>\overline{w}_iE_{lk}\overline{w}_i^{-1} = s^{-1}E_{l'k'}</m>,
+          since <m>E_{lk}E_{kl} = E_{ll}</m>. But we have
+          <m>\ord_F(t_{kl}) \geq 1</m>, but
+          <m>\overline{w}_i(1 + t_{kl}E_{kl})\overline{w}_i^{-1} \notin J_1</m>.
+          Hence <m>\ord_F s + \ord_F(t_{kl}) \lt a</m>. Thus
+          <m>\ord_F(s^{-1}r) = \ord_F(r) - \ord_F(s)
+          = a - 1 - \ord_F(s) - \ord_F(t_{kl}) \gt -1</m>. Thus
+          <m>\overline{w}_iz'\overline{w}_i^{-1} \in H</m>, and this case is
+          proved.
+        </p>
+
+        <p>
+          Next we assume we cannot take <m>m_1</m> to be <m>1</m>. Again
+          writing <m>m_1 = 1 + T = \prod_{i,j}(1 + t_{ij}E_{ij})</m>, suppose
+          <m>\overline{w}_i(1 + t_{kl}E_{kl})\overline{w}_i^{-1}
+          \in (N_{P_1})' \cap K_1</m>. Then
+          <m>n_1^{-1}\overline{w}_im_1 = n_1'^{-1}\overline{w}_im_1'</m>,
+          where <m>m_1' = (1 - t_{kl}E_{kl})m_1</m> and
+          <m>n_1' = n_1\overline{w}_i(1 - t_{kl}E_{kl})\overline{w}_i^{-1}</m>.
+          Thus we may and do assume that for all <m>t_{ij} \neq 0</m>
+          appearing in the expansion of <m>m_1</m> as a product,
+          <m>\overline{w}_i(1 + t_{ij}E_{ij})\overline{w}_i^{-1} \notin K_1</m>.
+          This being so, pick <m>(k, l)</m> by the same criteria as before,
+          and again pick <m>z</m>, so that
+          <m>z' = 1 + rE_{lk} + rt_{kl}(E_{kk} - E_{ll})</m>, and
+          <m>z \in \ker\psi_0</m>, but <m>z' \notin \ker\psi_0</m>. Now, by
+          our normalization of <m>m_1</m>, we have, if
+          <m>\overline{w}_iE_{kl}\overline{w}_i^{-1} = sE_{k'l'}</m>,
+          <m>\ord_F(t_{ij}) + \ord_F(s) \leq 0</m>. Thus
+          <m>\ord_F(rs^{-1}) = a - 1 - (\ord_F(t_{ij}) + \ord_F(s))
+          \geq a - 1</m>. Therefore
+          <m>\overline{w}_iz'\overline{w}_i^{-1} \in K_{a-1} \cap H</m>, but
+          <m>\overline{w}_iz'\overline{w}_i^{-1} \notin \ker\psi_0</m> for
+          appropriate <m>r</m>. Thus we see
+          <m>x_j^{-1}\overline{w}_iz'\overline{w}_i^{-1}x_j \in H</m>, and
+          still is not in <m>\ker\psi_0</m>, since <m>\Ad^*x_j</m> leaves
+          <m>\psi_0</m> invariant on <m>K_{a-1} \cap H</m>.
+          <xref ref="lem-support" text="type-global"/> is now complete.
+        </p>
+      </proof>
+    </lemma>
+
+    <p>
+      We are now prepared to do the harmonic analysis of
+      <m>\Sph(\psi_0)</m>. In this, we follow the lines of investigation of
+      Bruhat <xref ref="bib-bruhat-representations"/> and Satake
+      <xref ref="bib-satake"/>. We begin by recalling some of the basic
+      notions about spherical functions.
+    </p>
+
+    <p>
+      Anticipating the result that <m>\Sph(\psi_0)</m> is abelian, we define
+      a <m>\psi_0</m>-spherical function on <m>G</m> to be a function
+      <m>\Sigma</m> such that
+      <m>\Sigma(h_1gh_2) = \psi_0(h_1)\Sigma(g)\psi_0(h_2)</m> for
+      <m>h_i \in H</m>, and such that, for all <m>f \in \Sph(\psi_0)</m>,
+      <m>f * \Sigma = \mu(f)\Sigma</m>, where <m>*</m> denotes convolution,
+      and <m>\mu(f) \in \C</m>. Clearly <m>f \to \mu(f)</m> defines an
+      algebra homomorphism from <m>\Sph(\psi_0)</m> to <m>\C</m>.
+    </p>
+
+    <p>
+      The best way to find spherical functions is via representation theory.
+      Let <m>U</m> be a representation of <m>G</m> whose restriction to
+      <m>H</m> contains <m>\psi_0</m> exactly once. If <m>v</m> is a vector
+      in the representation space which transforms under <m>H</m> according
+      to <m>\psi_0</m>, and <m>l</m> is a linear functional such that
+      <m>l(v) = 1</m> and <m>l</m> vanishes on all other isotopic components
+      of <m>H</m>, then <m>\Sigma(g) = l(U(g)(v))</m> defines a
+      <m>\psi_0</m>-spherical function on <m>G</m>, such that the associated
+      linear functional <m>\mu</m> is given by <m>U(f)(v) = \mu(f)(v)</m>.
+    </p>
+
+    <p>
+      Thus in particular, for any <m>U(\psi) \in \PS(\psi_0)</m>, we may by
+      <xref ref="thm-1"/> associate a spherical function
+      <m>\Sigma_{\psi}</m>. By <xref ref="lem-support"/>, the support of
+      <m>\Sigma_{\psi}</m> is contained in <m>HDH</m>. On this set, it may be
+      realized as follows. There is a unique function <m>\sigma_{\psi}</m>
+      such that, for <m>b = an \in B</m>, <m>h \in H</m>, we have
+      <m>\sigma_{\psi}(han) = \psi_0(h)\psi(a)\delta(a)^{-1/2}</m>. (This
+      formula clearly determines <m>\sigma_{\psi}</m> on <m>HB</m>, while
+      <xref ref="thm-1"/> essentially shows <m>\sigma_{\psi}</m> must vanish
+      off <m>HB</m>.) There is a well-known integral formula expressing
+      <m>\Sigma_{\psi}</m> in terms of <m>\psi</m>. Recall that the space of
+      <m>U(\psi)</m> is the space of functions <m>f</m> on <m>G</m> such that
+      <m>f(gan) = f(g)\psi(a)\delta^{-1/2}(a)</m>. In particular,
+      <m>\sigma_{\psi}</m> is in the space. By abuse of notation, let
+      <m>\psi_0^{-1}</m> be the function whose restriction to <m>H</m> is
+      <m>\psi_0^{-1}</m>, and which is zero off of <m>H</m>. Then we see that
+      integration against <m>\psi_0^{-1}</m> is an appropriate linear
+      functional, and so we define
+      <m>\Sigma_{\psi}(g) = \int_H \sigma_{\psi}(gh)\psi_0^{-1}(h)\,dh</m>.
+    </p>
+
+    <p>
+      In view of <xref ref="lem-support"/>, in order to know
+      <m>\Sigma_{\psi}</m>, it suffices to know it on <m>D</m>. (In fact, it
+      suffices to know it on one member from each <m>\Ad W_P</m> orbit in
+      <m>D</m>.)
+    </p>
+
+    <p>
+      Let <m>\Delta(d, H) = \Delta(d)</m> be the number of <m>H</m>-cosets in
+      <m>HdH</m>, that is, <m>\Delta(d)</m> is the index of
+      <m>H \cap d^{-1}Hd</m> in <m>H</m>. Let <m>\{h_i\}</m> be a set of
+      representatives for <m>H \cap d^{-1}Hd</m> in <m>H</m> so that
+      <m>HdH = \bigcup_i Hdh_i</m>. Then we see
+      <m>\Sigma_{\psi}(d)
+      = \Delta(d)^{-1}\left(\sum_i \sigma_{\psi}(dh_i)\psi_0^{-1}(h_i)\right)</m>.
+      (I hope this notation will not cause confusion.) Moreover, we need only
+      sum over those <m>h_i</m> such that <m>dh_i \in Hd'N</m> for
+      <m>d' \in D</m>. Let <m>I(d, d', H) = I(d, d')</m> be the number of
+      <m>h_i</m> such that <m>dh_i \in Hd'N</m>.
+    </p>
+
+    <p>
+      Now we may write <m>M_P \simeq \prod_i \Gl_{n_i}(F)</m>, where
+      <m>n_i</m> is the rank of the <m>i</m>th diagonal block of <m>M_P</m>.
+      If <m>K^{(i)} = \Gl_{n_i}(R) = \Gl_{n_i}(F) \cap K</m>, then
+      <m>H \cap M_P = \prod_i K^{(i)} = (M_P)_0</m>.
+    </p>
+
+    <lemma xml:id="lem-counting">
+      <statement>
+        <p>
+          We have <m>\Delta(d, H) = \Delta(d, \widetilde{P})</m>, and
+          <md>
+            I(d, d', H) = I(d, d', \widetilde{P})
+            = \Lambda(d)\left(\prod_i I(d_i, d_i', K^{(i)})\right),
+          </md>
+          where <m>d = \prod_i d_i</m>, <m>d_i \in \Gl_{n_i}(F)</m>, is the
+          decomposition of <m>d</m> according to the factors of <m>M_P</m>,
+          and
+          <m>\Lambda(d) = \#((N_P)_0/(N_P)_0 \cap d^{-1}(N_P)_0d)</m>
+          (<m>\#</m> denotes cardinality). Also
+          <md>
+            \Delta(d, \widetilde{P}) = \Lambda(d)\Lambda(d^{-1})\Delta(d, (M_P)_0)
+            = \Lambda(d)\Lambda(d^{-1})\left(\prod_i \Delta(d_i, K^{(i)})\right).
+          </md>
+          Moreover, one may always choose the representatives <m>\{h_i\}</m>
+          of <m>H \cap d^{-1}Hd</m> in <m>H</m> so that
+          <m>\psi_0(h_i) = 1</m>, and <m>\sigma_{\psi}(dh_i) = \sigma_{\psi}(d')</m>
+          if <m>dh_i \in Hd'N</m>.
+        </p>
+      </statement>
+      <proof>
+        <p>
+          Write <m>\widetilde{B}^{(i)} = \widetilde{B} \cap K^{(i)}</m>. Write
+          <m>C = \widetilde{B} \cap H</m>. Then
+          <m>H/C \simeq \widetilde{P}/\widetilde{B}
+          \simeq \prod_i K^{(i)}/\widetilde{B}^{(i)}</m>. Therefore
+          <m>H = \bigcup CwC = \bigcup Cw(\prod_i \widetilde{B}^{(i)})</m>,
+          where <m>w</m> runs through <m>W_P</m>. Therefore
+          <m>HdH = \bigcup Cw_1h_1dh_2w_2C</m> with
+          <m>w_1, w_2 \in W_P</m>,
+          <m>h_1, h_2 \in \prod_i \widetilde{B}^{(i)}</m>. In particular the
+          <m>(C, C)</m> double cosets in <m>HdH</m> all have representatives
+          in <m>M_P</m>. Now, as we have said,
+          <m>G = \bigcup \widetilde{P}\overline{w}\widetilde{P}</m> (disjoint
+          union) where the <m>\overline{w}</m> run through a set of
+          <m>(W_P, W_P)</m> double coset representatives in
+          <m>\overline{W}</m>. Also
+          <m>M_P = \bigcup (M_P)_0d(M_P)_0</m>, where
+          <m>(M_P)_0 = \prod_i K^{(i)}</m>, and <m>d</m> runs through a set of
+          representatives for the <m>\Ad W_P</m>-orbits in <m>D</m>. Since
+          <m>\overline{W} \cap M_P = W_P \cdot D</m>, we see <m>d</m> is also
+          running through a set of <m>(W_P, W_P)</m> double coset
+          representatives in <m>\overline{W} \cap M_P</m>. Therefore, since
+          <m>\widetilde{P} \cap M_P = (M_P)_0</m>,
+          <m>(\widetilde{P}d\widetilde{P}) \cap M_P = (M_P)_0d(M_P)_0</m>, and
+          since <m>\widetilde{P} \supseteq H \supseteq (M_P)_0</m>,
+          <m>HdH \cap M_P = (M_P)_0d(M_P)_0</m>. Now if
+          <m>\widetilde{B}_P = \widetilde{B} \cap M_P</m>, then
+          <m>(M_P)_0d(M_P)_0 = \bigcup \widetilde{B}_Pv\widetilde{B}_P</m>,
+          where <m>v \in W_PdW_P</m>. Similarly
+          <m>\widetilde{P}d\widetilde{P} = \bigcup \widetilde{B}v\widetilde{B}</m>.
+          Hence
+          <m>(\widetilde{B}v\widetilde{B}) \cap M_P = \widetilde{B}_Pv\widetilde{B}_P</m>.
+          Therefore, since
+          <m>\widetilde{B} \supseteq C \supseteq \widetilde{B}_P</m>,
+          <m>(CvC) \cap M_P = \widetilde{B}_Pv\widetilde{B}_P</m>. Hence
+          <m>(HdH) \cap M_P = \bigcup ((CvC) \cap M_P)</m>. Since every
+          <m>(C, C)</m> double coset in <m>HdH</m> intersects <m>M_P</m>, we
+          conclude <m>HdH = \bigcup CvC</m>. Since
+          <m>C \subseteq \widetilde{B}</m>, this union is disjoint. Now one may
+          compute directly, remembering that <m>v \in W_P \cdot D</m>, that
+          <m>\#(C/C \cap vCv^{-1})
+          = \#(\widetilde{B}/\widetilde{B} \cap v\widetilde{B}v^{-1})</m>.
+          Since also <m>\#(H/C) = \#(\widetilde{P}/\widetilde{B})</m>, we
+          conclude <m>\Delta(d, H) = \Delta(d, \widetilde{P})</m>.
+        </p>
+
+        <p>
+          Next suppose <m>dh_i \in Hd'N</m>. Then <m>dh_i = h'd'n</m>. Write
+          <m>h_i = j_im_in_i</m>, where <m>j_i \in J</m>,
+          <m>m_i \in (M_P)_0</m> and <m>n_i \in (N_P)_0</m>. Similarly, write
+          <m>h' = j'm'n'</m>. Then we see that
+          <m>(m'^{-1}j'^{-1}dj_id^{-1}m')m'^{-1}dm_i
+          = d'(d'^{-1}n'd')nn_i^{-1}</m>. For this equation to hold, we must
+          have <m>j' = dj_id^{-1}</m>. This shows in particular that when such
+          an equation holds, we may always choose <m>h_i \in P_0</m>. We now
+          see further, that if <m>n = ab</m>, with <m>a \in M_P</m>,
+          <m>b \in N_P</m>, then <m>(d'a)^{-1}n'(d'a)b = n_i</m>, and we are
+          left with the equation <m>dm_i = m'd'a</m>. The number of solutions
+          of this equation is clearly <m>\prod_i I(d_i, d_i', K^{(i)})</m>.
+          Moreover, at this point we may note that since
+          <m>A_0 \subseteq (M_P)_0</m>, and <m>d</m> commutes with
+          <m>A_0</m>, and <m>dm_i = m'd'a</m> can have a solution only if
+          <m>d'd^{-1} \in \Sl_n(F)</m>, and since <m>\sigma_{\psi}</m> is right
+          invariant by <m>N</m>, and since
+          <m>(N_P)_0 \subseteq \ker\psi_0</m>, and since the restriction of
+          <m>\psi_0</m> is a character on <m>K^{(i)}</m>, we may assume
+          <m>m_i, m' \in \prod_j \Sl_{n_j}(F)</m>, and the last statement of
+          the lemma is verified.
+        </p>
+
+        <p>
+          Now I claim that, if <m>\{m_j\}</m> are a set of representatives of
+          <m>(M_P)_0 \cap d^{-1}(M_P)_0d</m> in <m>(M_P)_0</m>, and if
+          <m>\{n_l\}</m> are a set of representatives of
+          <m>(N_P)_0 \cap d^{-1}(N_P)_0d</m> in <m>(N_P)_0</m>, then a set of
+          representatives for those <m>H</m> cosets in <m>HdH</m> which have
+          representatives in <m>P_0</m> is exactly the set
+          <m>\{n_jm_l\}</m>. For suppose <m>Hdx = Hdy</m>, with
+          <m>y \in P_0</m>. Then <m>dx = hdy</m>. Write
+          <m>x = j_1n_1m_1</m>, <m>y = n_2m_2</m> and <m>h = jnm</m>. Then
+          <m>dj_1n_1m_1 = jnmdn_2m_2</m>, or
+          <m>dj_1d^{-1}dn_1d^{-1}dm_1 = jn(md)n_2(md)^{-1}mdm_2</m>, and we
+          conclude <m>dj_1d^{-1} = j</m>, <m>dm_1 = mdm_2</m>, and
+          <m>dn_1d^{-1} = nd(mn_2m^{-1})d^{-1}</m>. Thus
+          <m>j_1 \in J \cap dJd^{-1}</m>,
+          <m>m_1m_2^{-1} \in (M_P)_0 \cap d^{-1}(M_P)_0d</m>, and finally
+          <m>n_1mn_2^{-1}m^{-1} \in (N_P)_0 \cap d^{-1}(N_P)_0d</m>. This
+          establishes the claim.
+        </p>
+
+        <p>
+          From this, we see that the total number of solutions to
+          <m>dh_i = d'n</m> is indeed equal to
+          <m>(\prod_i I(d_i, d_i', K^{(i)}))\Lambda(d)</m>. Since precisely
+          the same reasoning applies to <m>\widetilde{P}</m> (in fact,
+          <m>\widetilde{P}</m> is a special case of <m>H</m>), the second
+          statement of the lemma is proved.
+        </p>
+
+        <p>
+          It remains to compare <m>\Delta(d, \widetilde{P})</m> and
+          <m>\Delta(d, (M_P)_0)</m>. Here we may apply formulas developed in
+          <xref ref="bib-iwahori-matsumoto"/>. <m>W</m> being a Coxeter
+          group, it has defined on it a length <m>l</m>, derived from word
+          length of expressions in the canonical generators (see
+          <xref ref="bib-iwahori-matsumoto"/>). The Poincaré polynomial of
+          <m>W</m> is defined by <m>\Poin(t, W) = \sum a_mt^m</m>, where
+          <m>a_m</m> is the number of elements of <m>W</m> of length
+          <m>m</m>.
+        </p>
+
+        <p>
+          Now take <m>d \in D</m>, and write <m>d = \prod_i d_i</m>,
+          <m>d_i \in \Gl_{n_i}</m>. Let <m>d_i</m> have diagonal elements
+          <m>(\pi^{m_\alpha}, \ldots, \pi^{m_\beta})</m>, where
+          <m>\alpha = \alpha_i = 1 + \sum_{j \lt i} n_j</m> and
+          <m>\beta = \beta_i = \sum_{j \leq i} n_j</m>. Then in any
+          <m>\Ad W_P</m> orbit, there is a unique <m>d</m> such that
+          <m>m_\alpha \leq m_{\alpha+1} \leq \cdots \leq m_\beta</m>.
+        </p>
+
+        <p>
+          Let <m>V</m> be the isotropy group of <m>d</m> under
+          <m>\Ad W_P</m>. Then
+          <md>
+            \Delta(d, \widetilde{P})
+            = q^{\mu(d)}\Poin(q^{-1}, W_P)\Poin(q^{-1}, V)^{-1}
+            \quad\text{where}\quad
+            \mu(d) = \sum_{i \lt j} |m_i - m_j|,
+          </md>
+          and
+          <md>
+            \Delta(d, (M_P)_0)
+            = q^{\nu(d)}\Poin(q^{-1}, W_P)\Poin(q^{-1}, V)^{-1}
+            \quad\text{where}\quad
+            \nu(d) = \sum_{\alpha_i \leq k \leq l \leq \beta_i} m_l - m_k.
+          </md>
+          Here <m>d</m> is assumed chosen as above. It is also easy to
+          convince oneself that <m>\Lambda(d) = q^{\lambda(d)}</m>, with
+          <m>\lambda(d) = \sum \max(m_l - m_k, 0)</m>, where this summation
+          runs over <m>k, l</m> satisfying
+          <m>k \leq \beta_i \lt \alpha_j \leq l</m>, for some <m>i, j</m>.
+          Now we see easily that
+          <m>\mu(d) = \nu(d) + \lambda(d) + \lambda(d^{-1})</m>, and this
+          finishes the lemma.
+        </p>
+      </proof>
+    </lemma>
+
+    <p>
+      Returning to our formula for the <m>\psi_0</m>-spherical function
+      <m>\Sigma_{\psi}</m>, we find <xref ref="lem-counting"/> allows us to
+      rewrite it as follows. Put
+      <m>\psi'(d) = \psi(d)\delta^{-1/2}(d)</m>. Then
+      <md>
+        <mrow>\Sigma_{\psi}(d)
+          &amp;= \Delta(d, H)^{-1}
+          \left(\sum_i \sigma_{\psi}(dh_i)\psi_0^{-1}(h_i)\right)</mrow>
+        <mrow>&amp;= \Delta(d, \widetilde{P})^{-1}
+          \left(\sum \sigma_{\psi}(d')I(d, d', \widetilde{P})\right)</mrow>
+        <mrow>&amp;= \Lambda(d)^{-1}\Lambda(d^{-1})^{-1}
+          \left(\prod_i \Delta(d_i, K^{(i)})\right)^{-1}
+          \left(\sum \psi'(d')\Lambda(d)
+          \left(\prod_i I(d_i, d_i', K^{(i)})\right)\right)</mrow>
+        <mrow>&amp;= \Lambda(d^{-1})^{-1}
+          \left(\prod_i \Delta(d_i, K^{(i)})^{-1}
+          \sum \prod_i \psi'(d_i')I(d_i, d_i', K^{(i)})\right).</mrow>
+      </md>
+      Now, if <m>E_i</m> is the set of <m>d_i'</m> such that
+      <m>I(d_i, d_i', K^{(i)})</m> is not zero, and if <m>E</m> is the set of
+      <m>d'</m> such that <m>I(d, d', \widetilde{P})</m> is not zero, it is
+      clear from the analysis in <xref ref="lem-counting"/> that <m>E</m> is
+      the direct product of the <m>E_i</m>'s. Thus, we finally have
+      <md xml:id="eq-spherical-function" number="yes">
+        \Sigma_{\psi}(d) = \Lambda(d^{-1})^{-1}\prod_i
+        \left[\Delta(d_i, K^{(i)})^{-1}
+        \left(\sum \psi'(d_i')I(d_i, d_i', K^{(i)})\right)\right].
+      </md>
+    </p>
+
+    <p>
+      Now, <m>\psi_0</m> is a character on <m>(M_P)_0</m>. Let
+      <m>\widetilde{\psi}_0</m> be any extension of it to a character of
+      <m>M_P</m>. Then the map <m>f \to \widetilde{\psi}_0f</m> is an
+      isomorphism of the convolution algebra (of locally constant functions)
+      of <m>M_P</m> onto itself, and it takes the <m>1</m>-spherical (or
+      <m>(M_P)_0</m>-spherical) functions to the <m>\psi_0</m>-spherical
+      functions on <m>M_P</m>. Moreover, we observe that the remaining
+      summation in the expression for <m>\Sigma</m> is just a
+      <m>\psi_0^{(i)}</m> spherical function on <m>\Gl_{n_i}(F)</m>, where
+      <m>\psi_0^{(i)}</m> is the restriction of <m>\psi_0</m> to
+      <m>K^{(i)}</m>.
+    </p>
+
+    <p>
+      Now let <m>\widetilde{\psi}_0</m> be the character of <m>A</m> which
+      extends <m>\psi_0</m> and is trivial on <m>D</m>. Denote by
+      <m>\widehat{D}^{\C}</m> the group of all quasi (e.g., complex-valued,
+      not necessarily unitary) characters of <m>D</m>. Then
+      <m>\widehat{D}^{\C}</m> is a complex torus of dimension <m>n</m>. The
+      map <m>\gamma\colon \psi \to \psi\widetilde{\psi}_0^{-1}</m> defines a
+      homeomorphism from the coset of quasicharacters of <m>A</m> extending
+      <m>\psi_0</m> to <m>\widehat{D}^{\C}</m>. We use it to identify the
+      two, and write <m>\Sigma_{\psi} = \Sigma_{\gamma(\psi)}</m>, so that
+      the spherical functions are parametrized by <m>\widehat{D}^{\C}</m>. We
+      denote an element of <m>\widehat{D}^{\C}</m> by <m>\lambda</m>. We fix
+      an isomorphism <m>\alpha\colon \widehat{D}^{\C} \to \C^{\times n}</m>
+      by the formula
+      <m>\alpha(\lambda) = (\lambda(d_1), \ldots, \lambda(d_n))</m> where
+      <m>d_j</m> has diagonal entries all <m>1</m>'s, except for <m>\pi</m>
+      at the <m>j</m>th spot. <m>W_P</m>, the isotropy group of
+      <m>\psi_0</m>, acts on the <m>\psi</m>'s, and this action transfers by
+      <m>\gamma</m> and <m>\alpha</m> to <m>\widehat{D}^{\C}</m> and
+      <m>\C^{\times n}</m>. On <m>\C^{\times n}</m>, <m>W_P</m> acts by
+      permuting the blocks of factors between <m>\alpha_i</m> and
+      <m>\beta_i</m>, for each <m>i</m> in the decomposition of
+      <m>M_P</m>.
+    </p>
+
+    <p>
+      For <m>f \in \Sph(\psi_0)</m>, <m>\lambda \in \widehat{D}^{\C}</m>, we
+      define <m>\widehat{f}(\lambda) = \int_G f(g)\Sigma_{\lambda}(g^{-1})\,dg</m>.
+      The map <m>\widehat{\ }\colon f \to \widehat{f}</m> is a linear map from
+      <m>\Sph(\psi_0)</m> to a space of functions on <m>\widehat{D}^{\C}</m>.
+      Since the <m>\Sigma_{\lambda}</m> are <m>\psi_0</m>-spherical,
+      <m>f \to \widehat{f}</m> is an algebra homomorphism, taking convolution
+      in <m>\Sph(\psi_0)</m> and pointwise multiplication on
+      <m>\widehat{D}^{\C}</m> as products. <m>\widehat{\ }</m> is called the
+      <m>\psi_0</m>-spherical Fourier transform.
+    </p>
+
+    <p>
+      We recall that for an algebra <m>\mathfrak{A}</m>, a family
+      <m>\{U_i\}</m> of representations is called sufficient if they
+      separate points of <m>\mathfrak{A}</m><mdash/>e.g., if
+      <m>\bigcap_i \ker U_i = 0</m>.
+    </p>
+
+    <theorem xml:id="thm-2">
+      <statement>
+        <p>
+          <ol marker="(i)">
+            <li>
+              <p>
+                The characters of <m>\Sph(\psi_0)</m> associated to the
+                spherical functions <m>\Sigma_{\psi}</m>, for
+                <m>U(\psi) \in \PS(\psi_0)</m> form a sufficient set of
+                representations for <m>\Sph(\psi_0)</m>. In fact, they
+                comprise all complex homomorphisms of <m>\Sph(\psi_0)</m>.
+              </p>
+            </li>
+            <li>
+              <p>
+                <m>\Sph(\psi_0)</m> is abelian.
+              </p>
+            </li>
+            <li>
+              <p>
+                The <m>\psi_0</m>-spherical Fourier transform is an
+                isomorphism of <m>\Sph(\psi_0)</m> onto the subalgebra of
+                <m>\alpha^*(\C(z_1, \ldots, z_n, z_1^{-1}, \ldots, z_n^{-1}))</m>
+                consisting of <m>W_P</m>-invariant functions.
+                (<m>\alpha^*</m> denotes pullback by <m>\alpha</m>.)
+              </p>
+            </li>
+            <li>
+              <p>
+                The <m>\psi_0</m>-spherical functions are, as functions on
+                <m>D</m>, equal to a function independent of <m>\psi</m>
+                times the product of spherical functions
+                <m>\Sigma^{(i)}_{\psi'^{(i)}}</m> of the algebras
+                <m>\Sph(\psi_0^{(i)})</m>.
+              </p>
+            </li>
+            <li>
+              <p>
+                <m>\Sph(\psi_0)</m> is naturally isomorphic to the tensor
+                product <m>\bigotimes_i \Sph(\psi_0^{(i)})</m>.
+              </p>
+            </li>
+          </ol>
+        </p>
+      </statement>
+      <proof>
+        <p>
+          (iv) is clear from the explicit formula
+          <xref ref="eq-spherical-function"/> for <m>\Sigma_{\psi}</m> which
+          we developed. This shows then, that if one identifies
+          <m>\widehat{D}^{\C} \simeq \prod_i \widehat{D}^{(i)\C}</m>, where
+          <m>D^{(i)} = D \cap \Gl_{n_i}(F) \supseteq M_P</m>, the
+          <m>\psi_0</m>-spherical Fourier transform of the element of
+          <m>\Sph(\psi_0)</m> living on <m>HdH</m> is, up to a multiple, the
+          same as the product of the <m>\psi_0^{(i)}</m>-spherical Fourier
+          transforms of the elements of <m>\Sph(\psi_0^{(i)})</m> living on
+          <m>Kd_iK</m>. Since <m>D \simeq \prod_i D^i</m>, this establishes
+          (v) on the Fourier transformed side, and we see (i) is reduced to
+          the case when <m>\psi_0</m> is a character, which case, as we
+          remarked above, is equivalent to the case of trivial
+          <m>\psi_0</m>. But in this case, the first part of (i) has been
+          proved by Bruhat <xref ref="bib-bruhat-representations"/>, and is
+          therefore true in general. From (i), (ii) follows, since
+          <m>\mu(f_1 * f_2) = \mu(f_2 * f_1)</m> for any character
+          <m>\mu</m> associated to some <m>\Sigma_{\psi}</m>, and the
+          completeness of the <m>\mu</m>'s then gives
+          <m>f_1 * f_2 = f_2 * f_1</m>, for all
+          <m>f_1, f_2 \in \Sph(\psi_0)</m>. Similarly from (i), the fact that
+          <m>\widehat{\ }</m> is an isomorphism onto its image follows, so (v)
+          is true, and the whole of (iii) is reduced again to the case of
+          trivial <m>\psi_0</m>, where it has been established by Satake.
+          Thus (iii) is true, and from (iii) the second half of (i) follows,
+          and <xref ref="thm-2"/> is proved.
+        </p>
+      </proof>
+    </theorem>
+
+    <remark xml:id="rem-plancherel">
+      <p>
+        The formula <xref ref="eq-spherical-function"/> also allows reduction
+        of the computation of the Plancherel measure to the case of trivial
+        <m>\psi_0</m>, and this case has been explicitly worked out by
+        MacDonald <xref ref="bib-macdonald"/>.
+      </p>
+    </remark>
+
+    <xi:include href="./references.ptx" />
+  </article>
+
+</pretext>
