@@ -86,8 +86,8 @@
     <!-- color attributes.  See                                           -->
     <!-- https://pretextbook.org/doc/guide/html/publication-file-online.html#online-style-options -->
     <html>
-        <!-- Show proofs in full rather than hidden in knowls -->
-        <knowl proof="no"/>
+        <!-- Show proofs and examples in full rather than hidden in knowls -->
+        <knowl proof="no" example="no"/>
     </html>
     <!--
       <html>
